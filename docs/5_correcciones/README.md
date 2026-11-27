@@ -11,10 +11,12 @@ Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemin
 | 27/11/2026 | Gemini | Informe con 24 hallazgos |
 | 27/11/2026 | Claude | Valoración (real, parcial o malentendido), soluciones y versión 2 |
 | 27/11/2026 | Roi | Decide la cuerda de goma elástica (E03) |
-| — | Codex | Revisión de la versión 2 ([encargo](07_prompt_para_codex.md)) |
+| 27/11/2026 | Codex | Revisión E01–E31 y 18 hallazgos nuevos; correcciones evidentes aplicadas; [informe 08](08_revision_codex.md) |
 | — | Roi | Cierre de la versión 2 |
 
-**Resumen:** 31 puntos (29 de Gemini, separados, y 2 nuevos). 26 resueltos en la v2 y 5 pendientes de Roi o de la prueba en el visor (E07 y E08 se validan en la fase 0; E23, E25 y E28 son tareas de Roi).
+**Estado tras Codex:** hay problemas abiertos de geometría, progresión y controles; consultar la reauditoría de 01 y el informe 08. La v2 no está certificada como libre de errores.
+
+**Resumen original de Claude:** 31 puntos (29 de Gemini, separados, y 2 nuevos). 26 resueltos en la v2 y 5 pendientes de Roi o de la prueba en el visor (E07 y E08 se validan en la fase 0; E23, E25 y E28 son tareas de Roi).
 
 ## Archivos (por orden de lectura)
 
@@ -28,6 +30,7 @@ Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemin
 | 05 | [flujo_corregido.md](05_flujo_corregido.md) | **Flujo v2** sin los errores |
 | 06 | [guia_objetos_corregida.md](06_guia_objetos_corregida.md) | **Guía de objetos v2** |
 | 07 | [prompt_para_codex.md](07_prompt_para_codex.md) | Encargo para que Codex revise y lleve la v2 a la versión final |
+| 08 | [revision_codex.md](08_revision_codex.md) | Reauditoría, correcciones aplicadas y preguntas para Roi |
 
 ## Cómo se trabaja aquí
 

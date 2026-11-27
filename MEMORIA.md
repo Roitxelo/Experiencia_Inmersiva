@@ -34,6 +34,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 20 | 27/11/2026 | Arco provisional: clip que se abre con las dos manos | `docs/4_historico/flujo_definitivo_provisional.md` |
 | 21 | 27/11/2026 | Flujo definitivo, guía de objetos y reorganización de la carpeta | `docs/3_diseno/flujo_definitivo.md`, `docs/3_diseno/guia_objetos.md`, `README.md`, `docs/README.md` |
 | 22 | 27/11/2026 | Valoración del informe de Gemini, cuerda de goma elástica y flujo corregido (versión 2) | `docs/5_correcciones/` |
+| 23 | 27/11/2026 | Auditoría exhaustiva de Codex del flujo v2 y correcciones de coherencia | `docs/5_correcciones/08_revision_codex.md` |
 
 ---
 
@@ -387,3 +388,19 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **No se ha modificado** `docs/3_diseno/`: la versión 2 lo sustituirá cuando Roi la cierre.
 
 **Pendiente:** revisión de Codex; cierre de la versión 2 por Roi; Roi confirma el modelo de visor y el idioma de la entrega y personaliza la investigación guiada; fase 0 en el visor.
+
+---
+
+## Entrada 23 · 27/11/2026 · Auditoría exhaustiva del flujo v2
+
+**Participan:** Roi + Codex
+
+**Encargo de Roi:** contrastar E01–E31, cotas, topología, recursos, estados, guía, mandos y viabilidad técnica de la v2. Aplicar solo correcciones evidentes que respeten decisiones; conservar `docs/3_diseno/`, preparar preguntas de cierre y commits locales como Roitxelo, sin push.
+
+**Trabajo realizado:** se leyeron por orden README y 00–06 de `docs/5_correcciones/`, el diseño anterior y las entradas 12–22. Se redactó `08_revision_codex.md` con una fila por cada E01–E31 y 18 hallazgos nuevos N01–N18, gravedad, solución propuesta y necesidad de decisión de Roi. Se recalcularon escala ×15, masa ficticia, cartón a 35°, apoyos de la regla, peldaños y caída balística de la plomada. Se consultó documentación primaria de React Three XR, React Three Fiber y Meta, enlazada en el informe.
+
+**Correcciones aplicadas:** en 03–06 se precisaron cálculos y unidades, estados de inspección frente a uso, recogida de canicas frente a aparición, bloqueo de cambios de munición durante tensión, recuperación sin duplicados, mensajes de canicas y charco, condiciones de puntos seguros y medición parcial frente a completa de duración. Se actualizó la lista maestra 01 mediante una tabla de reauditoría que sustituye las conclusiones antiguas sin borrar su historial. README enlaza el informe. No se modificaron los documentos de `docs/3_diseno/` ni se añadieron mecánicas sin aprobación.
+
+**Resultado:** la v2 mejora la anterior pero no está lista para declararse libre de errores. Persisten problemas de paso con robot detenido, ausencia de cotas que prueben que no hay atajos, enganche de aguja en asa y garantía de recepción de la plomada tras cortar un hilo en movimiento. El control de montaje y el modo zurdo requieren concreción y prueba. El cartón de 50 cm sí alcanza la mesa de 25 cm a 35°: sobran 6,41 cm sobre el cartón, solo 3,68 cm en vertical. Los 8 cm de un cajón equivalen a un salto de 1,20 m percibidos. No se ha probado en Quest 3 ni medido el recorrido con usuarios.
+
+**Pendiente de Roi:** preguntas de cierre en el apartado 7 del informe: paso del robot, consumo/retorno de portales, enganche de aguja con hilo, trayectoria de plomada, geometría y confort de cajones, secuencia de montaje/mandos y condición del botón final. Fuera del flujo quedan fecha y acceso a visor, idioma y personalización de la investigación. Los commits se dejan únicamente en local según el encargo.

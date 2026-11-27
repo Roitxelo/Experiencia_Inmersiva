@@ -68,3 +68,44 @@ Gemini contó 24 hallazgos. Aquí se separan los que mezclaban varios problemas 
 - **E02, E03 y E08 (parciales):** Gemini supone medidas o materiales que el diseño no fijaba (un cartón tan largo como la altura de la mesa, un clip sin ningún efecto muelle), o pide teletransporte cuando Roi ya decidió que llega al final.
 
 **Lo que sigue pendiente de Roi:** E23 (confirmar el modelo de visor y hacer la fase 0), E25 (investigación con sus palabras) y E28 (idioma). Ninguno bloquea el mapa.
+
+
+## Reauditoría de Codex · 27/11/2026
+
+Los ✅ de la tabla anterior describen la valoración original de Claude. **No certifican la v2 actual.** El estado actualizado es el siguiente; el informe completo y los hallazgos nuevos están en [08_revision_codex.md](08_revision_codex.md).
+
+| ID | Estado actualizado | Motivo / cambio aplicado |
+|---|---|---|
+| E01 | Abierto: cotas insuficientes | La repisa resuelve el nivel de llegada, pero falta la huella escalonada, el cierre de 49→0 cm y evitar acceso por la bajada. |
+| E02 | Parcial: cálculo corregido; anclaje pendiente | 43,59 cm hasta el canto y 6,41 cm sobrantes sobre el cartón; falta explicar cómo una aguja recta se traba en un asa. |
+| E03 | Resuelto en texto; ajuste de goma pendiente | La goma cumple la decisión de Roi, pero 10 cm de longitud libre frente a 9 cm entre puntas no define pretensión. |
+| E04 | Abierto de validación | Culata de canica mantenida; no está probada la unión con chicle, agarre y aceleración. “Malentendido” era demasiado concluyente. |
+| E05 | Parcial; unidades corregidas | Conversión 33 cm=4,95 m; 150 g se expresa como fuerza equivalente ≈1,47 N; falta geometría y respuesta del botón. |
+| E06 | Abierto, crítico | Estar encima de la bandeja no garantiza caer dentro al cortar con velocidad horizontal. |
+| E07 | Propuesta corregida; prueba Quest | X solo alterna desbloqueados, no transforma proyectiles especiales ni actúa durante tensión. Faltan rayos/manos/modo zurdo. |
+| E08 | Pendiente Roi + prueba Quest | 8 cm son 1,2 m percibidos; ayuda con parábola no garantiza confort. Se elimina la presunción de que un fundido temprano respeta la decisión de Roi. |
+| E09 | Parcial; reglas corregidas | Excepción de 8 cm restringida a recorrido autorizado; puntos seguros requieren apoyo y requisitos. Falta dimensionar volúmenes. |
+| E10 | Decisión respetada; anclaje pendiente | Uso único autorizado; línea animada económica. No resuelve por sí sola el enganche del asa. |
+| E11 | Abierto, crítico | El pasillo no prueba bloqueo durante patrulla y el robot parado también lo tapa. |
+| E12 | Resuelto documentalmente; prueba Quest | Base fija y ficha fija. Añadida distinción entre inspección y acción. |
+| E13 | Corregido documentalmente | La ficha especifica recorrido normal frente a descontrolado; desaparece “nunca llega” absoluto. |
+| E14 | Pendiente decisión de Roi | Un par reutilizable no equivale necesariamente a un solo salto. PS7 permite recuperación sin exigir viajes adicionales. |
+| E15 | Parcial; reglas sincronizadas | Anclajes limitados a patas Z6 y diana, ambos niveles contemplados; recogida atómica y bloqueo durante fundido. Falta cota del acceso inferior. |
+| E16 | Corregido documentalmente | Se puede inspeccionar sin poder combinar. Clip incompleto no acepta goma; ovillo exige arco y Z1. |
+| E17 | Conforme | Sin flecha base. “No hay flechas” es una negación explícita, no un resto funcional. |
+| E18 | Conforme | Solo aguja en botella; regla explícita de juego, no afirmación de física universal. |
+| E19 | Conforme | Acerico activa agujas; arco permite dispararlas. |
+| E20 | Conforme | Chicle fijo, no recompensa de cortar bandejita. |
+| E21 | Conforme | Ovillo, chicle y diana están en escenario. |
+| E22 | Parcial; medición corregida | Objetivo y estimación distintos; la capa 2 no mide 8 zonas ni el primer recorte, que es Z6. |
+| E23 | Pendiente prueba, crítico de planificación | Modelo Quest 3 ya declarado por Roi; falta unidad/navegador reales. Un mínimo de Z0 debe incluir sesión XR y respuesta de selección. |
+| E24 | Parcial; prioridades de entrada añadidas | React incluye interfaz, pero faltan gestos completos y reinicio/suspensión de sesión. |
+| E25 | Pendiente Roi | Investigación con palabras propias. |
+| E26 | Conforme con reserva | Clip fijado por cierre de Roi y mantenido; ejecución depende del prototipo. |
+| E27 | Conforme | Objetivo 2 incluye aprender a usar clavos, Z2–4. |
+| E28 | Pendiente Roi | Idioma de entrega. |
+| E29 | Conforme | Enlace actual comprobado. |
+| E30 | Conforme | Tres hilos; dos solo como segundo recorte. |
+| E31 | Abierto, crítico | Rincones y zonas de caída sin dimensiones ni alcance de saltos no demuestran que no haya atajos. |
+
+Las correcciones de este turno se aplican a 03–06; 00 y 02 conservan la propuesta auditada. Cuando 02 contradiga esta tabla o 08, la discrepancia está señalada para su reconciliación tras las decisiones de Roi.
