@@ -22,6 +22,7 @@ Despiertas diminuto en el taller de un inventor. Con un arco hecho de un clip y 
 | **Flujo definitivo del juego** | [`docs/3_diseno/flujo_definitivo.md`](docs/3_diseno/flujo_definitivo.md) |
 | **Guía de objetos** | [`docs/3_diseno/guia_objetos.md`](docs/3_diseno/guia_objetos.md) |
 | **Correcciones del informe de Gemini (flujo v2)** | [`docs/5_correcciones/`](docs/5_correcciones/README.md) |
+| Mecánica de fusión a dos manos (exploración) | [`docs/6_mecanicas/fusion.md`](docs/6_mecanicas/fusion.md) |
 | Histórico de borradores y propuestas | [`docs/4_historico/`](docs/4_historico/README.md) |
 | Registro paso a paso | [`MEMORIA.md`](MEMORIA.md) |
 

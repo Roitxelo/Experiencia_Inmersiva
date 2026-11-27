@@ -35,6 +35,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 21 | 27/11/2026 | Flujo definitivo, guía de objetos y reorganización de la carpeta | `docs/3_diseno/flujo_definitivo.md`, `docs/3_diseno/guia_objetos.md`, `README.md`, `docs/README.md` |
 | 22 | 27/11/2026 | Valoración del informe de Gemini, cuerda de goma elástica y flujo corregido (versión 2) | `docs/5_correcciones/` |
 | 23 | 27/11/2026 | Auditoría exhaustiva de Codex del flujo v2 y correcciones de coherencia | `docs/5_correcciones/08_revision_codex.md` |
+| 24 | 27/11/2026 | Mecánica de fusión a dos manos: investigación en otros juegos VR y opciones | `docs/6_mecanicas/fusion.md` |
 
 ---
 
@@ -404,3 +405,22 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **Resultado:** la v2 mejora la anterior pero no está lista para declararse libre de errores. Persisten problemas de paso con robot detenido, ausencia de cotas que prueben que no hay atajos, enganche de aguja en asa y garantía de recepción de la plomada tras cortar un hilo en movimiento. El control de montaje y el modo zurdo requieren concreción y prueba. El cartón de 50 cm sí alcanza la mesa de 25 cm a 35°: sobran 6,41 cm sobre el cartón, solo 3,68 cm en vertical. Los 8 cm de un cajón equivalen a un salto de 1,20 m percibidos. No se ha probado en Quest 3 ni medido el recorrido con usuarios.
 
 **Pendiente de Roi:** preguntas de cierre en el apartado 7 del informe: paso del robot, consumo/retorno de portales, enganche de aguja con hilo, trayectoria de plomada, geometría y confort de cajones, secuencia de montaje/mandos y condición del botón final. Fuera del flujo quedan fecha y acceso a visor, idioma y personalización de la investigación. Los commits se dejan únicamente en local según el encargo.
+
+---
+
+## Entrada 24 · 27/11/2026 · Mecánica de fusión a dos manos (exploración)
+
+**Participan:** Roi + Claude
+
+**Idea de Roi:** para crear el arco (clip + goma elástica) y el clavo con canica (clavo + canica pegada con chicle), el jugador agarra un objeto con cada mano, junta las manos y mantiene unos 3 segundos mientras una pequeña animación los transforma en el objeto resultante, de forma parecida a encajar el proyectil en el arco. Pide investigar cómo lo hacen otros juegos VR y abordar posibilidades, sin cerrar el diseño. Lanzar otros objetos queda como última consideración.
+
+**Trabajo realizado:** Claude creó `docs/6_mecanicas/fusion.md` con:
+- Cómo lo resuelven Half-Life: Alyx, The Lab (Longbow), In Death, Elven Assassin, Job Simulator, Green Hell VR, tutoriales de arco en Unity y guías de Meta y Microsoft, con fuentes.
+- Cuatro opciones de fusión: A (mantener, la idea de Roi), B (mantener + gesto final), C (instantánea) y D (sobre una superficie, como alternativa de accesibilidad). Recomendación: A con duración por receta (3 s el arco; 2 s y luego 1 s la canica) y D como alternativa.
+- Aplicación al arco (recomendado: la animación de fusión abre el clip y engancha la goma, lo que sustituiría el gesto de abrir el clip) y al clavo-canica (recomendado: tocar el chicle con el clavo y fusionar después con la canica).
+- Diferencia entre fusión (espera, resultado permanente) y encaje del proyectil (instantáneo), reglas, casos de fallo e implementación orientativa en React Three Fiber + `@react-three/xr` (recetas como datos, bucle en `useFrame`, hápticos y efectos).
+- Apartado secundario sobre lanzar otros objetos.
+
+**No se ha modificado** `docs/5_correcciones/` (en revisión por Codex y Gemini) ni `docs/3_diseno/`.
+
+**Pendiente de Roi:** las cinco decisiones del apartado 10 de `fusion.md` (base de la fusión, variante del arco, variante del clavo-canica, duraciones y lanzar otros objetos). El código es un esquema sin probar: hápticos, distancia de unión y duración se validan en la fase 0.
