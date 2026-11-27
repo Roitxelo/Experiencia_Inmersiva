@@ -36,7 +36,7 @@ Para jugadores diestros. En las opciones hay un modo para zurdos que intercambia
 | Saltos asistidos | Desactivados | Al apuntar a un borde y pulsar A, el salto sigue una parábola fija hasta él |
 | Postura | De pie | Sentado (sube la cámara) |
 
-**Pregunta abierta para después de la fase 0:** si los saltos siguen mareando con la viñeta y la ayuda, ¿se ofrece un modo de confort que convierta los saltos entre cajones en un desplazamiento corto con fundido? No contradice la decisión de Roi, porque no es el teletransporte de las canicas, pero Roi tendrá que aprobarlo.
+**Pregunta abierta para después de la fase 0:** si los saltos siguen mareando con la viñeta y la ayuda, ¿se ofrece un modo de confort que convierta los saltos entre cajones en un desplazamiento corto con fundido? Cambiaría la forma de desplazarse antes de las canicas y requiere aprobación explícita de Roi; no se considera compatible por defecto ni se implementa sin esa decisión.
 
 ---
 
@@ -60,8 +60,17 @@ Lo que exige la prueba 3 del enunciado ("Resposta da interface React"):
 |---|---|---|
 | **Inicio** | Navegador, en 2D | Título, comprobación de compatibilidad (`navigator.xr.isSessionSupported('immersive-vr')`) con un mensaje claro si falla, botón **Entrar en VR** y opciones de confort |
 | **Opciones** | Inicio y menú de muñeca | Las medidas del apartado 2, modo zurdo y volumen |
-| **Menú de muñeca** | En VR | Libreta de objetos descubiertos (con sus fichas), "Recoger canicas" (solo antes del salto), "Volver al último punto seguro", opciones y salir |
+| **Menú de muñeca** | En VR | Libreta de objetos descubiertos (con sus fichas), "Recoger canicas" (solo antes del salto; durante el fundido se bloquea), "Volver al último punto seguro", opciones y salir |
 | **Final** | En VR y en 2D al salir | Tiempo total, botón "Jugar otra vez" |
 | **Depuración** | Solo en desarrollo | FPS, ir a una zona, mostrar colisionadores y puntos seguros |
 
 El estado del juego (zona, desbloqueos, punto seguro, opciones) vive en un único almacén de React, como `zustand`. Lo leen tanto la interfaz 2D como la escena 3D.
+
+## 5. Condiciones de entrada y estados corregidos por Codex
+
+- X solo alterna tipos ya desbloqueados. Antes de obtener clavos deja seleccionada la aguja. Cambiar la selección para el siguiente disparo no transforma ni elimina una canica ya unida a un clavo, ni una aguja con hilo. Durante el tensado no cambia el proyectil en curso.
+- Soltar grip solo dispara si el proyectil está encajado y tensado en el arco. Fuera de ese estado, soltar significa dejar el objeto. Tirar del hilo del cartón no carga ni dispara el arco.
+- Inspeccionar tiene dos niveles: un objeto puede ser inspeccionable aunque no admita todavía una combinación o activación. El hilo de la plomada retenida no admite corte, aunque un proyectil lo atraviese visualmente. Su falta de resalte nunca sustituye esa condición de estado.
+- Los menús consumen su entrada antes que la escena; cerrarlos no dispara, salta ni cambia munición. Si se abre una ficha, B la cierra antes de intentar inspeccionar otro objeto. Deben validarse por separado cierre de ficha y cierre de menú.
+- Falta probar el agarre de la goma con dos manos mientras se sostiene el clip y cómo se agarra el hilo tras soltar la aguja. Falta definir la mano que aporta el rayo al sostener arco y proyectil, y qué cambia realmente en el modo zurdo. No se presentan estas secuencias como controles ya validados.
+- El ajuste sentado conserva la altura ficticia de 12 cm y la misma progresión. No debe elevar la cámara por encima de obstáculos ni adelantar un punto seguro. Mirar la muñeca no debe abrir el menú durante montaje, tensión o tirón de hilo sin una regla explícita de activación.
