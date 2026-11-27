@@ -17,8 +17,8 @@ Escala: el jugador mide 12 cm y pesa unos 20 g; todo se ve **15 veces más grand
 | [Arco](#clip-goma-y-arco) | Herramienta | 0 | Clip abierto + goma | Cinto |
 | [Aguja con hilo](#aguja-con-hilo) | Munición especial | 1 | Atar una aguja al ovillo, con el arco montado | Solo en la zona 1 |
 | [Clavos](#clavos) | Munición | 2 | Al caer la bolsa | Carcaj (ilimitados) |
-| [Canica 1](#canicas) | Recurso | 5 | Al parar el robot | Cinto |
-| [Canica 2](#canicas) | Recurso | 6 | Al cortar el hilo de la bandejita | Cinto |
+| [Canica 1](#canicas) | Recurso | 5 | Al recogerla tras parar el robot | Cinto |
+| [Canica 2](#canicas) | Recurso | 6 | Al recogerla tras cortar el hilo de la bandejita | Cinto |
 | [Ovillo de hilo](#ovillo-de-hilo) | Escenario (material fijo) | 1 | — | No |
 | [Cartón](#cartón-rampa) | Escenario | 1 | — | — |
 | [Bolsa de clavos](#bolsa-de-clavos) | Escenario | 2 | — | — |
@@ -53,7 +53,7 @@ Escala: el jugador mide 12 cm y pesa unos 20 g; todo se ve **15 veces más grand
   3. **Para disparar:** una mano sujeta el arco y la otra coloca el proyectil, tensa la goma y suelta.
   4. Cuando no se usa, se cuelga en la cadera.
 - **Fichas:** clip: *"Clip. Ábrelo tirando de sus puntas hacia los lados."* · goma: *"Goma elástica. Estírala entre dos puntas."* · arco: *"Arco. Dispara agujas y clavos del carcaj."*
-- **Si fallas:** si sueltas el clip antes de tiempo, se queda a medio abrir y puedes seguir.
+- **Si fallas:** si sueltas el clip antes de tiempo, se queda a medio abrir y puedes seguir. Clip y goma que caigan fuera de alcance vuelven a su posición accesible, conservando ese estado y sin duplicarse.
 
 ### Aguja con hilo
 - **Qué es:** una aguja con el hilo del ovillo atado, que funciona como un arpón.
@@ -77,14 +77,14 @@ Escala: el jugador mide 12 cm y pesa unos 20 g; todo se ve **15 veces más grand
 - **Dónde están:**
   - Canica 1: dentro del robot. Sale al cortocircuitarlo (zona 5).
   - Canica 2: en una bandejita colgada de un hilo bajo el canto de la mesa de trabajo, encima de una esponja (zona 6).
-- **Se desbloquean:** la canica 1 al parar el robot; la canica 2 al cortar con una aguja el hilo de la bandejita.
+- **Se desbloquean:** aparecen al parar el robot o cortar el hilo de la bandejita; entran al cinto al recogerlas.
 - **Cómo se usan:**
   1. Con un clavo en la mano, tocas el **chicle** y después la canica: queda pegada en la **cabeza del clavo**. Al tensar, la goma empuja la canica, que hace de culata.
   2. Disparas una canica a una **pata de madera** de la mesa y la otra a la **diana de corcho**, en cualquier orden.
   3. Con las dos colocadas (una abajo y otra arriba), los portales **se enlazan**.
   4. Caminas hacia el portal de la pata: fundido y apareces sobre la mesa. **Así se desbloquea el teletransporte.**
-- **Ficha:** *"Canicas enlazadas. Pégalas a un clavo con chicle y dispáralas a madera o corcho. Con una abajo y otra arriba, se abre un paso entre ellas."*
-- **Si fallas:** si no se anclan, vuelven al cinto a los 2 s. Si las dos quedan abajo, no se enlazan. "Recoger canicas" (menú de muñeca) las devuelve **hasta el salto**. Después del salto, el enlace se mantiene.
+- **Ficha:** *"Canicas enlazadas. Pégalas a un clavo con chicle y dispáralas a una pata de la mesa y a la diana de arriba. Con una abajo y otra arriba, se abre un paso entre ellas."*
+- **Si fallas:** si no se anclan, vuelven al cinto a los 2 s. Si las dos quedan en el mismo nivel, no se enlazan. "Recoger canicas" (menú de muñeca) las devuelve **hasta el salto**. Después del salto se guarda PS7; el posible retorno por el enlace sigue pendiente de Roi (E14).
 
 ---
 
@@ -130,7 +130,7 @@ Escala: el jugador mide 12 cm y pesa unos 20 g; todo se ve **15 veces más grand
 ### Botella de líquido de color
 - **Zona 5.** Botellín de plástico en una balda, más allá del final de la franja limpia, sobre el recorrido largo del robot. Tiene un punto frágil marcado.
 - **Cómo se resuelve:** **aguja** al punto frágil: chorro de color y un charco que se queda. El clavo rebota.
-- **Ficha:** *"Botella de plástico. Su pared es fina por un lado."* Si se perfora antes del OFF, la ficha del charco dice: *"El robot nunca llega hasta aquí."*
+- **Ficha:** *"Botella de plástico. Su pared es fina por un lado."* Si se perfora antes del OFF, la ficha del charco dice: *"El recorrido normal no llega al charco; en el modo descontrolado sí."*
 
 ### Chicle
 - **Zona 6.** Paquete de chicles abierto junto a una pata de la mesa de trabajo. Es material fijo: se usa allí y no hay que llevarlo.
@@ -146,10 +146,21 @@ Escala: el jugador mide 12 cm y pesa unos 20 g; todo se ve **15 veces más grand
 - **Zona 7.** Plomada metálica de 200 g colgada de un hilo del brazo de un flexo. Un **pestillo** la retiene **levantada y apartada a un lado**.
 - **Cómo se resuelve:** **clavo al pestillo**, y la plomada oscila despacio en línea recta por encima de la bandeja de la máquina. Entonces el hilo se resalta. **Aguja al hilo**: cae en la bandeja, rueda al centro y pulsa el botón. El botón se ilumina cuando la plomada pasa por el centro.
 - **Fichas:** plomada: *"Plomada. Pesa diez veces más que tú."* · pestillo: *"Pestillo. Retiene la plomada."*
-- **Si fallas:** antes de soltar el pestillo, el hilo no se puede seleccionar. Si fallas el hilo, sigue oscilando y vuelves a disparar. Toda la oscilación pasa sobre la bandeja, así que la plomada no puede caer fuera.
+- **Si fallas:** antes de soltar el pestillo, el hilo no se puede seleccionar. Si fallas el hilo, sigue oscilando y vuelves a disparar. Se pretende que cualquier corte termine dentro de la bandeja, pero esa garantía sigue pendiente: hay que cubrir también la trayectoria tras el corte, no solo el balanceo (E06, revisión 08).
 
 ### La máquina
 - **Zona 7.** Máquina del inventor con un **pulsador de seta grande** en el centro de una **bandeja en embudo**. Se ve desde el inicio, la mesa baja y lo alto de la cajonera.
 - **Cómo se activa:** con la plomada (ver arriba).
-- **Ficha:** *"Máquina de tamaño. Botón de seguridad: requiere 150 g de presión."*
+- **Ficha:** *"Máquina de tamaño. Botón de seguridad: requiere una fuerza equivalente al peso de 150 g (aprox. 1,47 N)."*
 - **Al activarse:** destello blanco, el taller encoge a tu alrededor y recuperas tu tamaño. **Fin.**
+
+## 4. Estados y objetos auxiliares precisados por Codex
+
+- **Clip y goma:** el clip a medio abrir conserva su forma. La goma se inspecciona desde el principio, pero solo se combina con el clip completamente abierto. La cuerda del arco siempre es goma; el ovillo sirve exclusivamente a la aguja con hilo de Z1.
+- **Aguja con hilo y ovillo:** solo con arco montado y en Z1. Al fallar, el hilo y la aguja se recogen para reintentar; tras formar la rampa termina el modo de tirón y el ovillo queda abajo.
+- **Carrete vacío de práctica (Z0):** blanco ya descrito en el flujo; no se recoge ni repone plomadas. Ficha: *"Carrete vacío. Prueba aquí tu primer disparo."* Su función es tutorial, sin introducir otro desbloqueo.
+- **Bolsa:** conserva los cortes de cada uno de sus tres hilos. Los clavos solo se habilitan cuando se abre; no antes ni repetidamente.
+- **Canicas:** aparecen al detener el robot o liberar la bandeja; pasan al cinto al recogerlas. Si quedan fuera de alcance antes de anclarse, se devuelven al cinto. Los únicos anclajes son los puntos accesibles de las patas en Z6 y la diana superior, no cualquier material de madera. Orden libre; dos extremos del mismo nivel no enlazan. Mensaje: *"Necesitas una canica en la pata y otra en la diana."* Recuperar antes del salto cancela también los disparos en vuelo sin duplicarlas. Durante el fundido no se permite recoger ni disparar; al llegar se guarda PS7. El posible viaje de vuelta requiere decisión de Roi (E14).
+- **Charco (Z5):** efecto persistente de la botella y objeto inspeccionable. Ficha: *"El recorrido normal no llega al charco; en el modo descontrolado sí."* Perforar antes del OFF no pierde el progreso.
+- **Pestillo e hilo de la plomada:** un impacto de aguja antes de liberar el pestillo no corta el hilo. Tras liberarlo, se habilita el corte; un acierto activa el final una sola vez. La trayectoria tras el corte debe quedar dentro de la bandeja (E06 pendiente de validar).
+- **Inspección y uso:** un objeto puede seguir mostrando su ficha cuando su acción todavía está bloqueada o ya está resuelta. La goma sin clip abierto, el ovillo sin arco y el hilo retenido no admiten sus respectivas acciones por el mero hecho de ser inspeccionables.

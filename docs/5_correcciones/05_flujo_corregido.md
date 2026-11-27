@@ -16,8 +16,8 @@ Despiertas **diminuto (12 cm)** en el **taller de un inventor**. Todo se ve **15
 
 Para llegar a ella fabricarás un **arco** con lo que encuentres en el suelo y usarás los objetos del taller a tu favor: cortar, tirar, pulsar y, al final, teletransportarte.
 
-- **Duración objetivo:** 10–12 minutos. La estimación sin medir es de 10–14; se mide en la capa 2 (apartado 8, E22).
-- **Un solo salto espacial**, al final: un único par de portales en todo el juego (E14).
+- **Duración objetivo:** 10–12 minutos. La estimación sin medir es de 10–14; habrá una medición parcial en la capa 2 y otra completa al terminar las ocho zonas (apartado 8, E22).
+- **Un solo salto espacial**, al final: un único par de portales en todo el juego; permitir o no retorno sigue pendiente de Roi (E14).
 - La máquina se ve desde el inicio, la mesa baja y lo alto de la cajonera.
 
 ---
@@ -60,12 +60,12 @@ Para llegar a ella fabricarás un **arco** con lo que encuentres en el suelo y u
 ### 3.4 Ayudas
 - Al apuntar a un objeto interactuable, **se resalta** y una **línea fina** lo une a su **nombre**.
 - Con B lo **inspeccionas**: aparece una ficha breve, fija en el espacio, con qué hace, cómo se usa y con qué se combina (E12).
-- Solo se resalta lo que se puede usar en ese momento (E06, E16).
+- El resalte distingue inspección de activación: se puede inspeccionar un objeto todavía no combinable. Solo se ofrece la acción que corresponde a su estado. No mostrar resalte de corte no basta para bloquear un corte inválido (E06, E16).
 
 ### 3.5 Fallos y caídas (E09)
 - Nunca se pierde munición ni progreso. Todo puzle se puede reintentar sin límite.
 - Lo que se abre o cae (rampa, regla, cajones) **se queda así**.
-- **Si caes fuera del recorrido** o el robot te alcanza: fundido de 0,5 s y vuelves al **último punto seguro**. Bajar un solo peldaño no cuenta como caída.
+- **Si caes fuera del recorrido** o el robot te alcanza: fundido de 0,5 s y vuelves al **último punto seguro**. Bajar un solo peldaño entre superficies autorizadas no cuenta como caída; aterrizar fuera del recorrido sí.
 
 ---
 
@@ -138,7 +138,7 @@ Medidas, planta y reglas de conexión en [03_cotas_y_mapa.md](03_cotas_y_mapa.md
 5. El robot pisa el charco: **saltan chispas y se para para siempre**. Su tapa salta y rueda fuera la **canica 1**, que era su fuente de energía.
 6. **Bajas** al pasillo por la **escalera de cajones abiertos** del otro lado de la cajonera y recoges la canica 1 (E01).
 
-*Orden libre:* si perforas la botella antes de pulsar OFF, el charco se queda **fuera de la franja limpia**, y la ficha dice *"El robot nunca llega hasta aquí"* (E13).
+*Orden libre:* si perforas la botella antes de pulsar OFF, el charco se queda **fuera de la franja limpia**, y la ficha dice *"El recorrido normal no llega al charco; en el modo descontrolado sí."* (E13).
 *Si bajas antes de pararlo:* el robot te alcanza y vuelves a lo alto de la cajonera.
 
 ### Zona 6 · La base de la mesa: las canicas (Objetivo 4)
@@ -148,10 +148,10 @@ Medidas, planta y reglas de conexión en [03_cotas_y_mapa.md](03_cotas_y_mapa.md
 4. **Disparas una canica a una pata de madera** de la mesa y **otra a la diana**, en cualquier orden. La primera abre un portal **inactivo**. Con la segunda, los portales **se enlazan**: **se desbloquea el teletransporte** (E15).
 5. **Caminas hacia el portal** (un disco vertical en la pata): fundido y apareces en una zona segura y amplia del tablero, mirando a la máquina.
 
-*Si las dos canicas quedan abajo:* brillan pero no se enlazan, y la ficha dice *"Una tiene que quedar arriba"*. "Recoger canicas" las devuelve.
+*Si las dos canicas quedan en el mismo nivel:* brillan pero no se enlazan, y la ficha dice *"Necesitas una canica en la pata y otra en la diana."*. "Recoger canicas" las devuelve.
 
 ### Zona 7 · La máquina y la plomada: final (Objetivo 4)
-1. La máquina tiene un **pulsador de seta grande** en el centro de una **bandeja en embudo**. Su ficha: *"Botón de seguridad. Requiere 150 g de presión."* Tú pesas unos 20 g (E05).
+1. La máquina tiene un **pulsador de seta grande** en el centro de una **bandeja en embudo**. Su ficha: *"Máquina de tamaño. Botón de seguridad: requiere una fuerza equivalente al peso de 150 g (aprox. 1,47 N)."* Tú pesas unos 20 g (E05).
 2. Del brazo de un flexo cuelga una **plomada** de 200 g. Un **pestillo** la retiene **levantada y apartada a un lado** (E06).
 3. **Clavo al pestillo:** la plomada se suelta y se balancea despacio, siempre en la misma línea, **por encima de la bandeja**.
 4. Ahora el hilo se resalta. **Aguja al hilo** mientras oscila. El botón se ilumina cuando la plomada pasa por el centro, como ayuda. La plomada cae en la bandeja, rueda al centro y **pulsa el botón**.
@@ -170,9 +170,9 @@ Medidas, planta y reglas de conexión en [03_cotas_y_mapa.md](03_cotas_y_mapa.md
 | Zona 0 · clip abierto + goma | **Arco**: ya se pueden disparar agujas (cortar) | Final |
 | Zona 1 · atar una aguja al ovillo (con arco) | **Aguja con hilo** (tirar) | Fin de la zona 1 |
 | Zona 2 · caída de la bolsa | **Clavos** (pulsar / empujar) | Final |
-| Zona 5 · cortocircuito del robot | **Canica 1** | Final (recuperable) |
-| Zona 6 · cortar la bandejita | **Canica 2** | Final (recuperable hasta el salto) |
-| Zona 6 · enlazar las canicas | **Teletransporte** (un salto) | Final |
+| Zona 5 · recoger la canica que libera el cortocircuito | **Canica 1** | Recuperable antes del salto; después queda anclada |
+| Zona 6 · recoger la canica que cae de la bandejita | **Canica 2** | Recuperable antes del salto; después queda anclada |
+| Zona 6 · enlazar las canicas | **Teletransporte** (un salto) | Consumo y posible retorno pendientes de Roi (E14) |
 
 El chicle no se desbloquea: es material fijo de la zona 6 (E20).
 
@@ -194,8 +194,8 @@ El chicle no se desbloquea: es material fijo de la zona 6 (E20).
 | Perforas la botella antes de pulsar OFF | El charco se queda fuera de la franja limpia; funciona igual después del OFF (E13). |
 | El clavo da en la botella | Rebota sin efecto (E18). |
 | Una canica no se ancla | Vuelve al cinto a los 2 s. |
-| Las dos canicas quedan abajo | No se enlazan; "Recoger canicas" las devuelve (E15). |
-| Después del salto | El enlace se mantiene, pero ya no se pueden recoger las canicas: nunca quedas atrapado (E14). |
+| Las dos canicas quedan en el mismo nivel | No se enlazan; "Recoger canicas" las devuelve (E15). |
+| Después del salto | Se guarda PS7 y la recuperación de caídas vuelve a la mesa. El posible retorno por el enlace requiere decisión de Roi (E14); no se garantizan viajes adicionales. |
 | Disparas al hilo de la plomada antes de soltar el pestillo | No se resalta ni se corta (E06). |
 | Fallas el hilo mientras oscila | Sigue oscilando; vuelves a disparar. |
 
@@ -215,7 +215,7 @@ El chicle no se desbloquea: es material fijo de la zona 6 (E20).
 | 7 · Máquina | Puntería con el momento justo | 1,0 – 1,5 |
 | **Total** | | **10 – 14** |
 
-**Cuándo medir:** al terminar la capa 2 (zonas 0–3) con dos o tres personas. Si esas zonas ya pasan de 5 min, se aplican recortes.
+**Cuándo medir:** al terminar la capa 2 (zonas 0–3) con dos o tres personas. Si esas zonas pasan de 5 min, se identifica el atasco y se prepara la evaluación del recorrido completo. Los recortes mantienen el orden aprobado: el primero afecta a la zona 6 y no se puede medir todavía en la capa 2. El objetivo de 10–12 min se verifica sobre las ocho zonas, incluyendo reintentos y exploración.
 
 **Recortes si nos pasamos** (orden aprobado por Roi):
 1. La canica 2 ya está en el suelo (sin bandejita).
@@ -249,7 +249,20 @@ El chicle no se desbloquea: es material fijo de la zona 6 (E20).
 
 ## 11. Siguiente paso: fase 0 antes del mapa (E23)
 
-1. Confirmar con el profesor el modelo de visor y si la memoria va en gallego (E28).
+1. Comprobar el navegador y la unidad física de las Meta Quest 3 ya indicadas por Roi; confirmar con el profesor si la memoria va en gallego (E28).
 2. Prototipo mínimo en el visor: escena con 3 objetos seleccionables, arco a dos manos contra una diana, caminar y saltar entre dos plataformas con viñeta, y medir los FPS.
 3. Con el resultado, cerrar el mapa de mandos y el confort y pasar al mapa con medidas ([03](03_cotas_y_mapa.md)).
 4. Construir por capas: capa 1 = zona 0 · capa 2 = zonas 1–3 · capa 3 = zonas 4–5 · capa 4 = zonas 6–7.
+
+## 12. Condiciones de coherencia añadidas en la revisión de Codex
+
+- Materiales soltados antes del montaje: si clip o goma quedan fuera del área alcanzable, vuelven a su posición accesible, conservando el estado parcial y sin crear copias.
+- Clip a medio abrir: el progreso del gesto se conserva. Antes de completarlo, la goma se puede inspeccionar pero no se combina con el clip. Obtener agujas no exige ya tener arco; dispararlas sí exige arco y agarre del acerico. La unión de goma y clip debe validarse como gesto a dos manos en fase 0.
+- Aguja con hilo: solo se prepara y utiliza en Z1 con arco montado. Fallar recoge la aguja y el hilo. Resolver la rampa termina esa acción; el ovillo permanece en Z1. La longitud visual del hilo no puede permitir atravesar puertas o arrastrar otros objetos.
+- Los tres hilos de la bolsa tienen estados independientes: cortar uno no borra los otros y un reintento no restaura los ya cortados. Los clavos se habilitan al abrirse la bolsa, una sola vez.
+- Cortocircuitar el robot hace aparecer la canica 1; esta pasa al cinto al recogerla. Cortar la bandejita hace caer la canica 2 a la esponja; pasa al cinto al recogerla. Soltar una canica antes de anclarla no la consume: debe volver al cinto si queda fuera de alcance. No existen copias por recogerla o recuperarla varias veces.
+- Las superficies de anclaje no son toda madera o corcho del taller: son los puntos alcanzables de las patas en Z6 y la diana superior. La ficha de canicas es: *"Canicas enlazadas. Pégalas a un clavo con chicle y dispáralas a una pata de la mesa y a la diana de arriba. Con una abajo y otra arriba, se abre un paso entre ellas."* El orden es libre; dos puntos del mismo nivel no conectan. El mensaje general es *"Necesitas una canica en la pata y otra en la diana."* La pata elegida debe tener una zona de entrada accesible a pie; no se activa un portal detrás de una pared.
+- Antes del salto, “Recoger canicas” retira ambos anclajes y cualquier canica en vuelo de forma atómica, sin producir duplicados. Durante el fundido se bloquean lanzamientos y recuperación; al terminar se registra PS7. Sigue pendiente de Roi si el enlace permite volver: la revisión no redefine “un solo salto” como viajes ilimitados.
+- Hilo de la plomada: su estado retenido impide físicamente la acción de corte del juego, no solo el resalte. Tras accionar el pestillo se habilita el corte. Acertar termina el balanceo y activa una sola secuencia final. El volumen de recepción tras el corte sigue pendiente de verificar (E06).
+- Estado de objetos: la botella perforada no vuelve a perforarse; el charco permanece inspeccionable. El texto del charco es *"El recorrido normal no llega al charco; en el modo descontrolado sí."* Los mecanismos ya resueltos se pueden inspeccionar sin ofrecer otra activación.
+- Esta versión no cierra todavía el paso tras el robot detenido ni las cotas de saltos. Consultar [08_revision_codex.md](08_revision_codex.md) antes de declararla libre de errores.
