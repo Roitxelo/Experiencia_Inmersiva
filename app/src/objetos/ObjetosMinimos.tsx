@@ -1,9 +1,12 @@
 import { useMemo, type RefObject } from 'react'
+import type { ThreeEvent } from '@react-three/fiber'
 import { CatmullRomCurve3, Group, Vector3 } from 'three'
 import { ANCHO_CLIP_CERRADO_GRIS, DIAMETRO_ACERICO_GRIS, ESCALA_VISUAL_MINIMO, LONGITUD_GOMA } from '../datos/cotas'
 import { OBJETOS_MINIMOS, type IdentificadorObjeto } from '../datos/objetos'
+import { cambiarResalte } from '../sistemas/resalte'
 
 export type ReferenciasObjetos = Record<IdentificadorObjeto, RefObject<Group | null>>
+export type PulsarObjeto = (identificador: IdentificadorObjeto, evento: ThreeEvent<PointerEvent>) => void
 
 function FormaClip() {
   const curva = useMemo(() => new CatmullRomCurve3([
@@ -47,7 +50,7 @@ function FormaAcerico() {
   )
 }
 
-export function ObjetosMinimos({ referencias }: { referencias: ReferenciasObjetos }) {
+export function ObjetosMinimos({ referencias, alPulsar }: { referencias: ReferenciasObjetos, alPulsar: PulsarObjeto }) {
   return <>{OBJETOS_MINIMOS.map(({ identificador, posicion }) => (
     <group
       key={identificador}
@@ -56,6 +59,15 @@ export function ObjetosMinimos({ referencias }: { referencias: ReferenciasObjeto
       position={[...posicion]}
       scale={ESCALA_VISUAL_MINIMO}
       userData={{ identificador }}
+      onPointerOver={(evento) => {
+        evento.stopPropagation()
+        cambiarResalte(referencias[identificador].current, true)
+      }}
+      onPointerOut={() => cambiarResalte(referencias[identificador].current, false)}
+      onPointerDown={(evento) => {
+        evento.stopPropagation()
+        alPulsar(identificador, evento)
+      }}
     >
       {identificador === 'Acerico' ? <FormaAcerico /> : identificador === 'Goma' ? <FormaGoma /> : <FormaClip />}
     </group>

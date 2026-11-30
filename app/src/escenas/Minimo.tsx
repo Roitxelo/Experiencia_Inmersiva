@@ -1,6 +1,6 @@
 import { useMemo, useRef } from 'react'
 import { Group } from 'three'
-import { ObjetosMinimos, type ReferenciasObjetos } from '../objetos/ObjetosMinimos'
+import { ObjetosMinimos, type PulsarObjeto, type ReferenciasObjetos } from '../objetos/ObjetosMinimos'
 import { MandosMinimos } from '../xr/MandosMinimos'
 
 export function Minimo() {
@@ -8,6 +8,7 @@ export function Minimo() {
   const goma = useRef<Group>(null)
   const clip = useRef<Group>(null)
   const referencias: ReferenciasObjetos = useMemo(() => ({ Acerico: acerico, Goma: goma, Clip: clip }), [])
+  const pulsarObjeto = useRef<PulsarObjeto>(() => {})
 
   return <>
     <ambientLight intensity={1.4} />
@@ -16,7 +17,7 @@ export function Minimo() {
       <planeGeometry args={[8, 8]} />
       <meshStandardMaterial color="#4a4a4a" roughness={1} />
     </mesh>
-    <ObjetosMinimos referencias={referencias} />
-    <MandosMinimos referencias={referencias} />
+    <ObjetosMinimos referencias={referencias} alPulsar={(identificador, evento) => pulsarObjeto.current(identificador, evento)} />
+    <MandosMinimos referencias={referencias} pulsarObjeto={pulsarObjeto} />
   </>
 }
