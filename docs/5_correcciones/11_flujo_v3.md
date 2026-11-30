@@ -5,7 +5,7 @@
 **Estado:** **propuesta, pendiente de cierre por Roi.** Parte de la [v2](05_flujo_corregido.md) (que se conserva) e incorpora las revisiones de Codex ([08](08_revision_codex.md)) y Gemini ([09](09_segunda_auditor_a_de_coherencia_flujo_v2.md)), unificadas en la [lista C01–C23](10_lista_unificada_v3.md). Sustituirá a `docs/3_diseno/flujo_definitivo.md` cuando Roi la cierre.
 **Documentos de apoyo:** [guía v3](12_guia_objetos_v3.md) · [cotas v3](13_cotas_y_mapa_v3.md) · [controles v3](14_controles_confort_interfaz_v3.md).
 
-**Marcas:** 👤 pendiente de una decisión de Roi · 🔀 depende de [`fusion.md`](../6_mecanicas/fusion.md) (5 decisiones abiertas) · 🧪 se valida en la fase 0.
+**Marcas:** 👤 pendiente de una decisión de Roi · 🧪 se valida en la fase 0. La mecánica de **fusión** sigue las decisiones de Roi del 30/11/2026 en [`fusion.md`](../6_mecanicas/fusion.md).
 
 ---
 
@@ -13,7 +13,7 @@
 
 Despiertas **diminuto (12 cm)** en el **taller de un inventor**. Todo se ve **15 veces más grande**. Al fondo, sobre la mesa de trabajo, una **máquina** con una antena luminosa brilla y zumba: es la que te devolverá tu tamaño.
 
-Para llegar a ella fabricarás un **arco** con lo que encuentres en el suelo y usarás los objetos del taller a tu favor: cortar, tirar, pulsar y, al final, teletransportarte.
+Para llegar a ella fabricarás un **arco** fusionando lo que encuentres en el suelo y usarás los objetos del taller a tu favor: cortar, tirar, pulsar y, al final, teletransportarte.
 
 - **Duración objetivo:** 10–12 min. La estimación sin medir es de 10–14. Se mide primero con las zonas 0–3 y después el recorrido completo.
 - **Un solo salto espacial**, al final: el portal se apaga al llegar arriba (decisión de Roi, 30/11/2026, C07).
@@ -39,9 +39,9 @@ Para llegar a ella fabricarás un **arco** con lo que encuentres en el suelo y u
 | Acción | Con qué | Se desbloquea en | Se usa en |
 |---|---|---|---|
 | **Cortar / perforar** | Aguja | Zona 0 | Zonas 2, 5, 6 y 7 (y pista en la 3) |
-| **Tirar** | Aguja con hilo atado al ovillo | Zona 1 | Solo zona 1: el ovillo no se transporta |
+| **Tirar** | Aguja con hilo (fusión de aguja + hilo del ovillo) | Zona 1 | Solo zona 1: el ovillo no se transporta |
 | **Pulsar / empujar** | Clavo | Zona 2 | Zonas 3, 4, 5 y 7 |
-| **Teletransportarse** | Clavo-canica (canica pegada con chicle en la cabeza de un clavo) | Zona 6 | Solo zona 6 (un salto) |
+| **Teletransportarse** | Clavo-canica (fusión de un clavo con chicle + canica) | Zona 6 | Solo zona 6 (un salto) |
 
 **Proyectil** es el nombre general de lo que se dispara: aguja, clavo o clavo-canica.
 
@@ -62,6 +62,23 @@ Para llegar a ella fabricarás un **arco** con lo que encuentres en el suelo y u
 ### 3.5 Fallos y caídas
 - Nunca se pierde munición ni progreso. Todo puzle se puede reintentar sin límite. Lo que se abre o cae **se queda así**.
 - **Caer** (aterrizar fuera del recorrido o bajar más de 6,5 cm de golpe) o **tocar el robot en marcha**: fundido de 0,5 s y vuelves al último punto seguro (C15).
+
+### 3.6 Fusión (decisión de Roi, 30/11/2026)
+Los objetos combinados se crean **fusionando**: agarras un objeto con cada mano, **juntas las manos** (a menos de 10 cm entre los puntos de unión, sin chocar los mandos) y **mantienes**. Un anillo se llena entre las manos, los objetos brillan, saltan chispas y la vibración sube en los dos mandos. Al completarse, destello y el resultado aparece en la mano del objeto base. Detalle en [`fusion.md`](../6_mecanicas/fusion.md).
+
+| Receta | Zona | Duración | Condición |
+|---|---|---|---|
+| Clip + goma → **arco** | 0 | 3 s | — |
+| Aguja + cabo del hilo del ovillo → **aguja con hilo** | 1 | 2 s | Tener el arco |
+| Clavo con chicle + canica → **clavo-canica** | 6 | 2 s la primera vez, 1 s las siguientes | El clavo ha tocado el chicle |
+
+- Solo funcionan estas parejas. Una pareja que no combina tiembla y suena "no encaja", sin anillo.
+- Si separas las manos menos de 0,3 s no pasa nada; si las separas más, el anillo baja despacio y sigue al volver a juntarlas. Soltar cualquiera de los dos objetos cancela la fusión.
+- Hacen falta las dos manos libres: el arco va colgado en el cinto. Lo fusionado no se desmonta ni se duplica.
+
+### 3.7 Lanzar a mano (decisión de Roi, 30/11/2026)
+- Soltar un objeto pequeño con la mano en movimiento lo **lanza**; con la mano quieta, cae.
+- **Lanzar a mano nunca resuelve un puzle:** lo lanzado rebota, rueda o hace ruido, pero no corta, no perfora, no pulsa y no empuja mecanismos. Una canica o un clavo-canica lanzados no se anclan y vuelven al cinto a los 2 s.
 
 ---
 
@@ -89,7 +106,7 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 1. **Fundido desde negro.** Estás entre botones como platos grandes y un dedal como una papelera. Por encima de los muros brilla la antena de la máquina.
 2. **Aprendes a mirar, caminar, saltar, apuntar, inspeccionar y agarrar** con tres objetos cercanos: **acerico**, **goma elástica** y **clip**.
 3. **Agarras el acerico:** las agujas pasan al carcaj.
-4. 🔀 **Montas el arco con el clip y la goma.** En la v2: abres el clip tirando de sus puntas con las dos manos (un contorno muestra la forma final) y estiras la goma entre ellas. La forma definitiva depende de `fusion.md` (opciones 5.1.a, b y c).
+4. **Fusionas el clip y la goma:** el clip (cerrado) en una mano y la goma en la otra; juntas las manos y mantienes **3 s**. Al acercarlos aparece sobre el clip el contorno del arco. Durante el anillo, el clip cruje y se abre solo, y la goma se estira y se engancha en sus puntas. Destello, "tuing" de goma y vibración fuerte: **ya tienes el arco** en la mano del clip.
 5. **Primer disparo** a un **carrete vacío** de práctica (opcional).
 
 *Obtienes:* arco y agujas.
@@ -97,7 +114,7 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 ### Zona 1 · La rampa de cartón (Objetivo 1)
 1. Un **cartón** casi vertical, apoyado en el canto de la mesa baja, sobresale por encima como una valla. Abajo tiene un **ojal**.
 2. Al pie está el **ovillo**. Con el arco montado, su ficha sugiere: *"Atado a una aguja, podrías tirar de algo."*
-3. **Atas el hilo por el centro de una aguja:** aguja con hilo.
+3. **Fusionas una aguja con el hilo:** cuelgas el arco, sacas una aguja del carcaj con una mano y con la otra agarras el **cabo suelto** del ovillo. Juntas las manos y mantienes **2 s**: el hilo se anuda en el centro de la aguja. Obtienes la **aguja con hilo**, todavía unida al ovillo. Coges el arco y la encajas.
 4. **Disparas al ojal:** la aguja lo atraviesa y, al tensarse el hilo, **gira y se traba de través**, como un pasador (C06).
 5. **Agarras el hilo y tiras** hacia ti con un gesto firme: la base se desliza hasta un tope y el cartón queda a 35°. Si sueltas el hilo antes, queda colgando y lo vuelves a coger.
 6. **Subes caminando**. En lo alto bajas un pequeño peldaño hasta el tablero. El hilo desaparece y el ovillo se queda abajo.
@@ -135,7 +152,7 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 ### Zona 6 · La base de la mesa: las canicas (Objetivo 4)
 1. Cruzas la abertura (PS6). Del canto de la mesa cuelga una **bandejita** con la **canica 2**, sobre una esponja. Junto a una pata hay un **paquete de chicles**. Arriba, en un **atril inclinado 45°** en el borde del tablero, una **diana de corcho** te mira (C10).
 2. **Aguja al hilo de la bandejita:** la canica 2 cae en la esponja y la **recoges**.
-3. 🔀 **Montas el clavo-canica.** En la v2: con un clavo en la mano tocas el chicle (queda una bolita en la cabeza) y después la canica. Hay que tener el arco colgado. La forma definitiva depende de `fusion.md` (5.2.a, b o c).
+3. **Montas el clavo-canica:** con el arco colgado, tocas el paquete de chicles con un clavo y le queda una **bolita rosa en la cabeza**. Con la otra mano coges una canica del cinto, juntas las manos y mantienes: **2 s** la primera vez y **1 s** las siguientes. El chicle envuelve la canica y obtienes el **clavo-canica**.
 4. **Disparas un clavo-canica a la pata** de madera y **otro a la diana**, en cualquier orden. El primero abre un portal inactivo; con el segundo **se enlazan**. Si los dos quedan al mismo nivel: *"Necesitas una canica en la pata y otra en la diana."*
 5. **Caminas hacia el disco de la pata:** fundido y apareces en la zona segura del tablero (PS7), mirando a la máquina. El portal se apaga (C07).
 
@@ -154,8 +171,8 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 |---|---|---|
 | Zona 0 · inicio | Mirar, caminar, saltar, agarrar, inspeccionar | Final |
 | Zona 0 · agarrar el acerico | Agujas en el carcaj | Final |
-| Zona 0 · montar el arco 🔀 | Disparar | Final |
-| Zona 1 · atar una aguja al ovillo (con arco) | Aguja con hilo | Fin de la zona 1 |
+| Zona 0 · fusionar clip + goma (3 s) | Arco: disparar | Final |
+| Zona 1 · fusionar aguja + hilo del ovillo (2 s, con arco) | Aguja con hilo | Fin de la zona 1 |
 | Zona 2 · caída de la bolsa | Clavos | Final |
 | Zona 5 · recoger la canica 1 | Canica 1 | Recuperable hasta el salto |
 | Zona 6 · recoger la canica 2 | Canica 2 | Recuperable hasta el salto |
@@ -170,10 +187,14 @@ El chicle no se desbloquea: es material fijo de la zona 6.
 | Situación | Qué ocurre |
 |---|---|
 | Fallas un disparo | El proyectil cae o se clava; sacas otro. |
-| Sueltas el clip a medio abrir 🔀 | Se queda así y puedes seguir. |
+| Separas las manos durante una fusión | Si es menos de 0,3 s, no pasa nada; si no, el anillo baja despacio y sigue al volver a juntarlas. |
+| Sueltas un objeto durante una fusión | Se cancela; los objetos siguen como estaban. |
+| Juntas dos objetos que no combinan | Tiemblan y suena "no encaja"; no hay anillo. |
+| Juntas un clavo sin chicle con una canica | No hay anillo; la ficha recuerda el chicle. |
+| Lanzas a mano un clavo o una aguja a un mecanismo | Rebota sin efecto: solo el arco resuelve puzles. |
 | Clip, goma o canica caen fuera de alcance | Vuelven a una posición accesible, sin copias. |
-| Intentas atar el ovillo sin arco | Puedes inspeccionarlo, pero no combinarlo. |
-| La aguja con hilo no entra en el ojal | El hilo se recoge solo. |
+| Intentas fusionar el hilo del ovillo sin arco | Puedes inspeccionarlo, pero no hay anillo. |
+| La aguja con hilo no entra en el ojal | El hilo se recoge solo y la aguja con hilo vuelve junto al ovillo, ya montada. |
 | Sueltas el hilo a mitad del tirón | Queda colgando; lo vuelves a coger. |
 | Tiras en mala dirección | El cartón tiembla sin moverse. |
 | El clavo da en la regla o en la cara de la goma | La regla tiembla; la goma no sale. Pista: golpéala de lado. |
@@ -220,7 +241,7 @@ El chicle no se desbloquea: es material fijo de la zona 6.
 | Al menos tres objetos | Zona 0: acerico, goma y clip |
 | Seleccionar o activar | Resalte, inspección y agarre |
 | Respuesta visual | Resalte, ficha y consecuencias de cada puzle |
-| Respuesta visual o sonora | Clip, lluvia de clavos, chispas, destello final |
+| Respuesta visual o sonora | Fusiones (anillo, chispas, vibración), lluvia de clavos, chispas del robot, destello final |
 | Interfaz React | Inicio, opciones, menú de muñeca y final ([14 §5](14_controles_confort_interfaz_v3.md#5-interfaz-react)) |
 
 ---
@@ -228,6 +249,6 @@ El chicle no se desbloquea: es material fijo de la zona 6.
 ## 10. Pendiente para cerrar la v3
 
 1. ✅ **C07:** el portal se apaga tras el salto (decidido por Roi).
-2. 🔀 **`fusion.md` §10:** base de la fusión, arco, clavo-canica, duraciones y lanzar objetos. Cuando Roi decida, se rehacen los pasos 🔀 de las zonas 0 y 6.
-3. 🧪 **Fase 0** en las Quest 3: arco y goma, saltos de 0,9 m, clavo-canica, hápticos y FPS. Después, el mapa medido.
+2. ✅ **`fusion.md` §10:** decidido por Roi (30/11/2026) y aplicado: fusión A, arco 5.1.b (3 s), clavo-canica 5.2.a (2 s y luego 1 s), aguja con hilo como fusión (2 s) y lanzar a mano sin resolver puzles.
+3. 🧪 **Fase 0** en las Quest 3: fusión (distancia de unión, duraciones, hápticos), arco, saltos de 0,9 m, clavo-canica, lanzar a mano y FPS. Después, el mapa medido.
 4. 👤 Fuera del flujo: investigación con tus palabras e idioma de la entrega.

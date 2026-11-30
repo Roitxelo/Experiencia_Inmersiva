@@ -2,7 +2,7 @@
 
 Sustituye a [04_controles_confort_interfaz.md](04_controles_confort_interfaz.md) para la v3 (ese archivo se conserva, con las precisiones de Codex). Resuelve C14, C15, C17, C18 y C21. **Propuesta para validar en la fase 0.**
 
-> **Montaje del arco y del clavo-canica:** depende de las 5 decisiones abiertas de [`docs/6_mecanicas/fusion.md`](../6_mecanicas/fusion.md). Hasta que Roi decida, la v3 mantiene los gestos de la v2 (abrir el clip con las dos manos y estirar la goma; tocar el chicle con el clavo y después la canica) y marca esos pasos con 🔀.
+> **Montaje del arco, la aguja con hilo y el clavo-canica:** por **fusión**, según las decisiones de Roi del 30/11/2026 en [`docs/6_mecanicas/fusion.md`](../6_mecanicas/fusion.md). Ver la regla en el [flujo v3 §3.6](11_flujo_v3.md#36-fusión-decisión-de-roi-30112026) y el apartado *Fusión* de abajo.
 
 ---
 
@@ -19,7 +19,7 @@ Diestros. En modo zurdo, el mapa es un **espejo completo**: se intercambian mano
 | B | Inspeccionar lo apuntado o cerrar la ficha abierta |
 | X | Elegir el tipo del **siguiente** proyectil (solo los ya desbloqueados). No cambia el que está tensado ni un clavo-canica ya montado |
 | Y | Abrir o cerrar el menú de muñeca. **Solo con Y**: mirar la muñeca no lo abre |
-| Agarre (grip) | Agarrar o soltar objetos. Soltar solo dispara si hay un proyectil encajado y tensado |
+| Agarre (grip) | Agarrar o soltar objetos. Soltar solo dispara si hay un proyectil encajado y tensado. Soltar con la mano en movimiento lanza el objeto |
 | Gatillo | Señalar con el rayo de la **mano libre** (la que no lleva el arco) y **confirmar** en la interfaz |
 
 **Prioridad de entrada:** menú o ficha abiertos → interfaz; después, el tiro en curso; después, el resto. Cerrar un menú no dispara, no salta y no cambia la munición.
@@ -27,6 +27,10 @@ Diestros. En modo zurdo, el mapa es un **espejo completo**: se intercambian mano
 **Disparar:** con el arco en una mano, la otra va al hombro y agarra un proyectil. Al acercarlo a la goma (6–8 cm), encaja solo. Se tensa alejando la mano, con la vibración creciendo, y al soltar el agarre sale el disparo.
 
 **Clavo-canica:** se encaja y se dispara como cualquier proyectil. Vuela como **un único objeto** (licencia de juego, C13).
+
+**Fusión:** con un objeto agarrado en cada mano (grip en las dos), se juntan las manos a menos de 10 cm entre los puntos de unión y se mantienen. No hace falta ningún botón: basta con seguir agarrando. Duraciones: arco 3 s, aguja con hilo 2 s, clavo-canica 2 s la primera vez y 1 s las siguientes. Soltar el grip de cualquiera de las dos manos cancela. Los dos mandos vibran con intensidad creciente y dan un pulso fuerte al terminar. El arco debe estar colgado en el cinto. El resultado aparece en la mano del objeto base (clip, aguja o clavo); en modo zurdo, igual.
+
+**Lanzar a mano:** soltar el grip con la mano en movimiento (por encima de un umbral de velocidad que se ajusta en la fase 0) lanza el objeto con la velocidad media de la mano en los últimos fotogramas. Lo lanzado a mano **nunca resuelve un puzle**: no corta, no perfora, no pulsa y no empuja mecanismos. Canicas y clavo-canica lanzados vuelven al cinto a los 2 s.
 
 ## 2. Confort
 
@@ -47,7 +51,7 @@ Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-y-caídas). Se considera ca�
 
 - **Proyectiles:** como máximo 24 visibles en la escena. Al pasar de ahí, el más antiguo se desvanece. Los que han tenido efecto en un puzle (los clavados en la goma, los cajones, el OFF o el pestillo) cumplen su función en el instante del impacto, y su desaparición no deshace nada.
 - **Lluvia de clavos:** dura 2 s y se convierte en una montañita estática.
-- **Objetos fuera de alcance:** clip, goma y canicas vuelven a una posición accesible conservando su estado, sin copias.
+- **Objetos fuera de alcance:** clip, goma y canicas (también los lanzados a mano) vuelven a una posición accesible conservando su estado, sin copias. Los proyectiles lanzados a mano cuentan para el límite de 24.
 
 ## 5. Interfaz React
 

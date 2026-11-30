@@ -1,7 +1,20 @@
 # Mecánica de fusión (exploración)
 
-> **Estado:** propuesta abierta para que Roi elija. No cambia todavía el flujo v2 de `docs/5_correcciones/` (en revisión por Codex y Gemini).
-> **Fecha:** 27/11/2026 · **Participan:** Roi (idea) + Claude (investigación y opciones).
+> **Estado:** **decidido por Roi el 30/11/2026** (ver [apartado 10](#10-decisiones-de-roi-30112026)). Las decisiones ya están aplicadas en la v3: [flujo](../5_correcciones/11_flujo_v3.md), [guía de objetos](../5_correcciones/12_guia_objetos_v3.md) y [controles](../5_correcciones/14_controles_confort_interfaz_v3.md).
+> **Fecha:** 27/11/2026 (exploración) · 30/11/2026 (decisiones) · **Participan:** Roi (idea y decisiones) + Claude (investigación y opciones).
+
+### Lo decidido, en breve
+
+| | Decisión |
+|---|---|
+| Forma de fusionar | **Solo la opción A:** un objeto en cada mano, juntar y mantener, con anillo, brillo, chispas y vibración creciente. |
+| Arco | **5.1.b:** clip cerrado + goma. La animación abre el clip y engancha la goma. Desaparece el gesto de abrir el clip a mano. |
+| Clavo-canica | **5.2.a:** tocar el chicle con el clavo (toque simple) y después fusión del clavo con chicle + canica. |
+| Aguja con hilo | **Nueva fusión (9.3):** aguja + cabo del hilo del ovillo. Obligatoria en el flujo (zona 1). |
+| Duraciones | Arco **3 s** · aguja con hilo **2 s** · clavo-canica **2 s** la primera vez y **1 s** las siguientes. |
+| Lanzar otros objetos | **Sí a 9.1** (lanzar a mano, sin resolver puzles) y **sí a 9.3** (la aguja con hilo como fusión). No se añaden más fusiones por ahora. |
+
+Los apartados 2 a 9 conservan la exploración original con todas las opciones; las elegidas van marcadas con ✅.
 
 ## Índice
 
@@ -14,7 +27,7 @@
 7. [Reglas de diseño y casos de fallo](#7-reglas-de-diseño-y-casos-de-fallo)
 8. [Implementación en React Three Fiber + @react-three/xr](#8-implementación-en-react-three-fiber--react-threexr)
 9. [Secundario: lanzar otros objetos](#9-secundario-lanzar-otros-objetos)
-10. [Decisiones pendientes de Roi](#10-decisiones-pendientes-de-roi)
+10. [Decisiones de Roi (30/11/2026)](#10-decisiones-de-roi-30112026)
 11. [Fuentes](#11-fuentes)
 
 ---
@@ -64,7 +77,7 @@ Debe sentirse parecido a encajar el proyectil en el arco: una mano sujeta y la o
 
 ## 4. Opciones para la fusión
 
-### Opción A · Fusión pura (la idea de Roi tal cual) — *recomendada como base*
+### Opción A · Fusión pura (la idea de Roi tal cual) — ✅ *elegida por Roi (única forma de fusionar)*
 
 1. Con un objeto en cada mano, al acercarlos **a menos de 10 cm** (entre sus puntos de unión) y si son compatibles, ambos **brillan** y suena un "clic" suave.
 2. Aparece un **anillo** entre las manos que se llena en **3 s**. La vibración sube poco a poco en los dos mandos y saltan chispitas.
@@ -94,16 +107,15 @@ Un objeto se deja apoyado (en la mesa, en el costurero) y se acerca el otro con 
 - **A favor:** sirve para jugar sentado, con una mano cansada o si se cae un mando.
 - **En contra:** menos espectacular. Se propone **como alternativa**, no como forma principal.
 
-### Recomendación
+### Recomendación original y decisión
 
-**A como regla común + duración según receta**, y D como alternativa automática (el mismo detector sirve si uno de los dos objetos está apoyado y no en la mano):
+La recomendación era A como regla común con duración según receta, y D como alternativa automática. **Roi eligió solo A** (sin B, C ni D) y fijó estas duraciones:
 
-| Receta | Veces que se hace | Duración propuesta |
+| Receta | Veces que se hace | Duración decidida |
 |---|---|---|
-| Clip + goma → arco | 1 (momento especial del tutorial) | **3 s**, con explicación en la ficha |
+| Clip + goma → arco | 1 (momento especial del tutorial) | **3 s** |
+| Aguja + hilo del ovillo → aguja con hilo | 1 (zona 1) | **2 s** |
 | Clavo con chicle + canica → clavo-canica | 2 o más (más si se usa "Recoger canicas") | **2 s** la primera vez, **1 s** las siguientes |
-
-Si Roi prefiere que cada receta se sienta distinta, se puede añadir el gesto final de B **solo en el arco** (ver 5.1).
 
 ---
 
@@ -116,7 +128,7 @@ Hoy el flujo v2 tiene **dos pasos**: abrir el clip tirando de sus puntas con las
 | Variante | Cómo queda | Comentario |
 |---|---|---|
 | **5.1.a Abrir el clip + fusión** | 1) Abres el clip con las dos manos (como ahora). 2) Clip abierto en una mano y goma en la otra: fusión de 3 s. Durante el anillo, la goma se estira sola y se engancha en las puntas. | Mantiene la decisión de la entrada 20. Dos gestos a dos manos seguidos, quizá repetitivo. |
-| **5.1.b Solo fusión** *(recomendada)* | Clip cerrado en una mano y goma en la otra: fusión de 3 s. La animación **abre el clip** y **engancha la goma**: el jugador ve cómo se forma el arco. | Un paso menos y menos riesgo técnico (el gesto de abrir el clip estaba pendiente de validar, E26). Sigue enseñando a usar las dos manos. Cambia una decisión de Roi, por eso es suya. |
+| **5.1.b Solo fusión** ✅ *(elegida)* | Clip cerrado en una mano y goma en la otra: fusión de 3 s. La animación **abre el clip** y **engancha la goma**: el jugador ve cómo se forma el arco. | Un paso menos y menos riesgo técnico (el gesto de abrir el clip estaba pendiente de validar, E26). Sigue enseñando a usar las dos manos. Cambia una decisión de Roi, por eso es suya. |
 | **5.1.c Fusión + gesto de estirar** (opción B) | Fusión de 1,5 s con la goma ya enganchada en una punta; para terminar, **separas las manos** y la goma se estira hasta la otra punta. | El gesto final es **el mismo que tensar el arco**: el tutorial enseña a disparar sin decirlo. Es la más "física". |
 
 **Señales propuestas:** al acercarse, el contorno fantasma del arco aparece sobre el clip; durante el anillo, crujido metálico del clip y un "estirar" elástico que sube de tono; al terminar, un "tuing" de goma y vibración fuerte de 0,2 s en ambos mandos.
@@ -129,13 +141,26 @@ La fusión es de **dos objetos**, pero aquí intervienen tres (clavo, chicle y c
 
 | Variante | Cómo queda | Comentario |
 |---|---|---|
-| **5.2.a Chicle por toque + fusión** *(recomendada)* | 1) Tocas el paquete de chicles con el clavo: le queda una **bolita rosa en la cabeza** (toque simple, sin espera). 2) Clavo con chicle en una mano y canica en la otra: **fusión**. Durante el anillo, el chicle se estira y envuelve la canica. | Respeta que el chicle es material fijo de la zona (E20) y deja la fusión para lo importante. La bolita rosa deja claro el estado "clavo listo". |
+| **5.2.a Chicle por toque + fusión** ✅ *(elegida)* | 1) Tocas el paquete de chicles con el clavo: le queda una **bolita rosa en la cabeza** (toque simple, sin espera). 2) Clavo con chicle en una mano y canica en la otra: **fusión**. Durante el anillo, el chicle se estira y envuelve la canica. | Respeta que el chicle es material fijo de la zona (E20) y deja la fusión para lo importante. La bolita rosa deja claro el estado "clavo listo". |
 | 5.2.b Dos fusiones | Clavo + chicle (fusión) y luego clavo con chicle + canica (fusión). | Coherente, pero dos esperas seguidas, repetidas por cada canica. |
 | 5.2.c Fusión con el chicle "en medio" | Canica en una mano y clavo en la otra; la fusión solo funciona si juntas las manos **encima del paquete de chicles**. | Original, pero más difícil de explicar. |
 
 **Cuidado con las manos:** para fusionar hacen falta las dos manos libres, así que el **arco tiene que estar en el cinto**. Luego se coge el arco y se encaja el clavo-canica como cualquier proyectil. La ficha del chicle puede decirlo: *"Chicle. Pégalo a la cabeza de un clavo y junta el clavo con una canica."*
 
 **Al soltar el clavo-canica** sin dispararlo: se conserva montado (no se deshace la fusión) y vuelve al cinto si cae fuera de alcance, como ya dice la v2 para las canicas sueltas.
+
+### 5.3 Aguja con hilo: aguja + hilo del ovillo (zona 1) ✅ *(añadida por Roi el 30/11/2026)*
+
+Sustituye al paso "atas el hilo por el centro de una aguja", que no tenía gesto definido.
+
+1. El **ovillo** sigue fijo al pie del cartón; su **cabo suelto** se puede agarrar y se estira desde el ovillo.
+2. Con el **arco montado** (y colgado en el cinto, porque hacen falta las dos manos): una mano saca una **aguja** del carcaj y la otra agarra el **cabo del hilo**.
+3. Juntas las manos: **fusión de 2 s**. Durante el anillo, el hilo se enrolla y se anuda en el centro de la aguja.
+4. Resultado: la **aguja con hilo** en la mano de la aguja, todavía unida al ovillo. Coges el arco, la encajas y disparas al ojal.
+
+- **Sin arco:** el cabo se inspecciona pero no hay anillo (como antes: *"Atado a una aguja, podrías tirar de algo"* aparece solo con el arco montado).
+- **Si no entra en el ojal:** el hilo se recoge solo y la aguja con hilo vuelve a quedar junto al ovillo **ya montada**, para no repetir la fusión.
+- **Ficha del cabo (con arco):** *"Hilo del ovillo. Júntalo con una aguja y mantén las manos unidas."*
 
 ---
 
@@ -156,7 +181,7 @@ Roi plantea que la fusión se parezca al gesto de encajar el proyectil. Tienen e
 3. **Al soltar el agarre**, se dispara con fuerza proporcional a la tensión (ya está así en `04_controles_confort_interfaz.md`).
 4. **Variante arcade (Longbow / Elven Assassin):** el proyectil aparece solo al acercar la mano a la goma, sin ir al carcaj del hombro. Sería una simplificación posible si el carcaj resulta incómodo en la fase 0.
 
-**Para no confundirlos:** el arco encaja proyectiles al instante; la fusión solo se activa con **parejas de una receta** (clip + goma, clavo con chicle + canica). Como el arco nunca forma parte de una receta, no hay conflicto. La única excepción a cuidar es el clavo-canica: al acercarlo al arco **encaja como proyectil**, no se fusiona.
+**Para no confundirlos:** el arco encaja proyectiles al instante; la fusión solo se activa con **parejas de una receta** (clip + goma, aguja + hilo del ovillo, clavo con chicle + canica). Como el arco nunca forma parte de una receta, no hay conflicto. La única excepción a cuidar es el clavo-canica: al acercarlo al arco **encaja como proyectil**, no se fusiona.
 
 ---
 
@@ -167,7 +192,7 @@ Roi plantea que la fusión se parezca al gesto de encajar el proyectil. Tienen e
 2. **No hace falta chocar los mandos.** El contacto se mide entre puntos virtuales de los objetos con margen de unos 10 cm, para que el jugador no golpee los mandos reales entre sí.
 3. **Tolerancia a temblores.** Si las manos se separan durante menos de 0,3 s, no pasa nada. Si se separan más, el anillo **baja despacio** (no vuelve a cero de golpe), para que un fallo pequeño no castigue.
 4. **No se puede cancelar a medias por error:** soltar el agarre de cualquiera de las dos manos cancela la fusión y los objetos siguen como estaban.
-5. **Mano principal:** el resultado aparece en la mano que sostenía el objeto "base" (clip o clavo). En modo zurdo, igual.
+5. **Mano principal:** el resultado aparece en la mano que sostenía el objeto "base" (clip, aguja o clavo). En modo zurdo, igual.
 6. **Sin menús:** todo el feedback está en los objetos y en las manos (encaja con la interfaz diegética de la v2).
 7. **Estados claros:** un objeto montado no se desmonta. No se crean copias (como ya exige la v2 para recuperar objetos).
 
@@ -202,13 +227,17 @@ Roi plantea que la fusión se parezca al gesto de encajar el proyectil. Tienen e
 
 ```ts
 // recetas.ts
-export type ObjetoId = 'clip' | 'goma' | 'arco' | 'clavo' | 'canica' | 'clavoCanica'
+export type ObjetoId = 'clip' | 'goma' | 'arco' | 'aguja' | 'hilo' | 'agujaConHilo'
+  | 'clavo' | 'canica' | 'clavoCanica'
 
 export const RECETAS = [
-  { a: 'clip',  b: 'goma',   resultado: 'arco',        duracion: 3,
-    condicion: () => true },                                   // 5.1.b
-  { a: 'clavo', b: 'canica', resultado: 'clavoCanica', duracion: 2,
-    condicion: (s) => s.clavoConChicle },                       // 5.2.a
+  { a: 'clip',  b: 'goma',   resultado: 'arco',         duracion: () => 3,
+    condicion: () => true },                                          // 5.1.b
+  { a: 'aguja', b: 'hilo',   resultado: 'agujaConHilo', duracion: () => 2,
+    condicion: (s) => s.tieneArco },                                  // 5.3
+  { a: 'clavo', b: 'canica', resultado: 'clavoCanica',
+    duracion: (s) => (s.clavoCanicasMontados === 0 ? 2 : 1),          // 2 s la primera, 1 s después
+    condicion: (s) => s.clavoConChicle },                             // 5.2.a
 ] as const
 ```
 
@@ -236,7 +265,7 @@ export function FusionSystem() {
 
     fuera.current = juntas ? 0 : fuera.current + dt
     let p = s.fusion
-    if (juntas) p += dt / receta.duracion
+    if (juntas) p += dt / receta.duracion(s)
     else if (fuera.current > GRACIA) p = Math.max(0, p - dt / 2)  // baja despacio
 
     vibrar(izq, der, juntas ? 0.1 + 0.5 * p : 0)

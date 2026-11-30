@@ -15,7 +15,8 @@ Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemin
 | 27/11/2026 | Gemini | Segunda auditoría de la v2 (G01–G13), [informe 09](09_segunda_auditor_a_de_coherencia_flujo_v2.md) |
 | 27/11/2026 | Claude | Une 08 y 09 en C01–C23 y redacta la **v3** (10–14); la v2 se conserva |
 | 30/11/2026 | Roi | El portal de canicas se apaga tras el salto (C07) |
-| — | Roi | Decisiones de `docs/6_mecanicas/fusion.md` §10, fase 0 y cierre de la v3 |
+| 30/11/2026 | Roi | Cierra las 5 decisiones de [`fusion.md`](../6_mecanicas/fusion.md): fusión a dos manos para el arco (3 s), la aguja con hilo (2 s) y el clavo-canica (2 s y luego 1 s), y lanzar a mano sin resolver puzles. Claude las aplica en 10–12 y 14 |
+| — | Roi | Fase 0 y cierre de la v3 |
 
 **Estado tras Codex:** hay problemas abiertos de geometría, progresión y controles; consultar la reauditoría de 01 y el informe 08. La v2 no está certificada como libre de errores.
 

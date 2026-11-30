@@ -37,6 +37,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 23 | 27/11/2026 | Auditoría exhaustiva de Codex del flujo v2 y correcciones de coherencia | `docs/5_correcciones/08_revision_codex.md` |
 | 24 | 27/11/2026 | Mecánica de fusión a dos manos: investigación en otros juegos VR y opciones | `docs/6_mecanicas/fusion.md` |
 | 25 | 27–30/11/2026 | Unión de las revisiones de Codex y Gemini y flujo v3 | `docs/5_correcciones/10`–`14` |
+| 26 | 30/11/2026 | Decisiones de Roi sobre la fusión y aplicación en la v3 | `docs/6_mecanicas/fusion.md`, `docs/5_correcciones/10`–`12`, `14`, `README.md` |
 
 ---
 
@@ -447,3 +448,30 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **No se ha modificado** la v2 (01–08) ni `docs/3_diseno/`. Las 5 decisiones de `docs/6_mecanicas/fusion.md` siguen abiertas: el montaje del arco y del clavo-canica se mantiene como en la v2 y aparece marcado como pendiente.
 
 **Pendiente:** decisiones de fusión, fase 0 en las Quest 3 (salto, arco, goma, clavo-canica) y cierre de la v3 por Roi. Fuera del flujo: investigación con sus palabras e idioma de la entrega.
+
+---
+
+## Entrada 26 · 30/11/2026 · Decisiones sobre la fusión y aplicación en la v3
+
+**Participan:** Roi + Claude
+
+**Decisiones de Roi** (apartado 10 de `docs/6_mecanicas/fusion.md`):
+1. **Solo la opción A:** un objeto en cada mano, juntar las manos y mantener, con anillo, brillo, chispas y vibración creciente. Sin gesto final, sin fusión instantánea y sin fusión sobre una superficie.
+2. **Arco (5.1.b):** fusión del clip cerrado con la goma; la animación abre el clip y engancha la goma. Desaparece el gesto de abrir el clip a mano (entrada 20).
+3. **Clavo-canica (5.2.a):** se toca el chicle con el clavo y después se fusiona el clavo con chicle con la canica.
+4. **Duraciones:** arco 3 s; clavo-canica 2 s la primera vez y 1 s las siguientes.
+5. **Lanzar otros objetos:** sí a lanzar a mano (9.1) y sí a la aguja con hilo como fusión (9.3), de 2 s. Es obligatoria en el flujo; no se añaden más fusiones por ahora.
+
+**Trabajo realizado:**
+- `docs/6_mecanicas/fusion.md`: resumen de lo decidido al principio, opciones elegidas marcadas, nuevo apartado 5.3 (aguja con hilo), recetas del código con duración variable, reglas de lanzar a mano en el apartado 9 y apartado 10 con las decisiones.
+- `11_flujo_v3.md`: nuevas reglas 3.6 (fusión, con la tabla de recetas) y 3.7 (lanzar a mano); zonas 0, 1 y 6 reescritas con la fusión; calendario de desbloqueos, tabla de fallos, requisitos y pendientes actualizados.
+- `12_guia_objetos_v3.md`: montaje por fusión del arco, la aguja con hilo y el clavo-canica; fichas nuevas del clip, la goma, el ovillo, el chicle y las canicas; cabo suelto del ovillo; lanzar a mano sin efecto en los puzles.
+- `14_controles_confort_interfaz_v3.md`: apartados de fusión y de lanzar a mano en el mapa de mandos.
+- `10_lista_unificada_v3.md` (C14 pasa a ✅) y `docs/5_correcciones/README.md`.
+- Se eliminan todas las marcas 🔀.
+
+**Interpretaciones de Claude que Roi puede cambiar:** lanzar a mano vale en todo el juego (la recomendación inicial lo limitaba a la zona 0) y nunca resuelve un puzle. Si la aguja con hilo no entra en el ojal, vuelve junto al ovillo ya montada, sin repetir la fusión. Las canicas devueltas con "Recoger canicas" se vuelven a montar en 1 s.
+
+**No se ha modificado** la v2 (01–09) ni `docs/3_diseno/`.
+
+**Pendiente:** fase 0 en las Quest 3 (distancia de unión, duraciones, hápticos, umbral de lanzamiento, arco, saltos y clavo-canica) y cierre de la v3 por Roi.

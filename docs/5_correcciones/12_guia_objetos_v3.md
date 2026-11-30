@@ -1,7 +1,7 @@
 # Guía de objetos · versión 3
 
 **Complementa a:** [flujo v3](11_flujo_v3.md) · **Fecha:** 27/11/2026 · **Estado:** propuesta, pendiente de cierre por Roi. La [guía v2](06_guia_objetos_corregida.md) se conserva.
-Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión de Roi · 🔀 depende de [`fusion.md`](../6_mecanicas/fusion.md).
+Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión de Roi. Las fusiones siguen las decisiones de Roi del 30/11/2026 en [`fusion.md`](../6_mecanicas/fusion.md): un objeto en cada mano, juntar y mantener.
 
 ---
 
@@ -12,12 +12,12 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 | Acerico y agujas | Munición | 0 | Al agarrar el acerico | Carcaj (ilimitadas) |
 | Clip | Herramienta | 0 | Al empezar | Pasa a ser el arco |
 | Goma elástica | Herramienta | 0 | Al empezar | Pasa a ser la cuerda |
-| Arco 🔀 | Herramienta | 0 | Clip + goma | Cinto |
-| Aguja con hilo | Munición especial | 1 | Atar el hilo al centro de una aguja (con arco) | Solo zona 1 |
+| Arco | Herramienta | 0 | Fusión clip + goma (3 s) | Cinto |
+| Aguja con hilo | Munición especial | 1 | Fusión aguja + hilo del ovillo (2 s, con arco) | Solo zona 1 |
 | Clavos | Munición | 2 | Al caer la bolsa | Carcaj (ilimitados) |
 | Canica 1 | Recurso | 5 | Al recogerla tras parar el robot | Cinto |
 | Canica 2 | Recurso | 6 | Al recogerla tras cortar la bandejita | Cinto |
-| Clavo-canica 🔀 | Munición especial | 6 | Clavo con chicle + canica | Mano o arco |
+| Clavo-canica | Munición especial | 6 | Fusión clavo con chicle + canica (2 s; después 1 s) | Mano o arco |
 | Carrete vacío | Escenario (práctica) | 0 | — | — |
 | Ovillo | Escenario (material fijo) | 1 | — | No |
 | Cartón | Escenario | 1 | — | — |
@@ -42,35 +42,36 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Uso:** **cortan** hilos y **perforan** plástico fino. No mueven cosas pesadas: se clavan o rebotan.
 - **Ficha:** *"Aguja. Fina y afilada. Corta hilos y perfora materiales finos."*
 
-### Clip, goma y arco 🔀
+### Clip, goma y arco
 - **Qué son:** un clip grande caído del banco y una cinta elástica de mercería del costurero (7 cm sin tensar).
 - **Dónde están:** zona 0, junto al costurero.
-- **Montaje:** depende de [`fusion.md`](../6_mecanicas/fusion.md) §5.1. En la v2: abres el clip tirando de sus puntas con las dos manos (el progreso se conserva si sueltas) y estiras la goma entre las puntas, ya pretensada.
+- **Montaje (fusión, 3 s):** el clip cerrado en una mano y la goma en la otra. Juntas las manos y mantienes: aparece el contorno del arco, el clip se abre solo y la goma se engancha en sus puntas, ya pretensada. El arco aparece en la mano del clip. Si separas las manos o sueltas uno, ver [reglas de fusión del flujo](11_flujo_v3.md#36-fusión-decisión-de-roi-30112026).
 - **Disparar:** una mano sujeta el arco. Con la otra acercas un proyectil a la goma, que encaja solo; tensas y sueltas el agarre.
-- **Fichas:** clip: *"Clip. Ábrelo tirando de sus puntas."* · goma: *"Goma elástica. Estírala entre dos puntas."* · arco: *"Arco. Dispara lo que lleves en el carcaj."* (Las del clip y la goma cambiarán según `fusion.md`.)
-- **Si fallas:** si caen fuera de alcance, vuelven a su sitio conservando su estado.
+- **Fichas:** clip: *"Clip. Júntalo con la goma y mantén las manos unidas."* · goma: *"Goma elástica. Júntala con el clip y mantén las manos unidas."* · arco: *"Arco. Dispara lo que lleves en el carcaj."*
+- **Si fallas:** si caen fuera de alcance, vuelven a su sitio sin duplicarse. Se pueden lanzar a mano, sin efecto en ningún puzle.
 
 ### Aguja con hilo
 - **Qué es:** una aguja con el hilo del ovillo atado **por el centro**. Funciona como un pasador.
 - **Cuándo:** zona 1, con el arco montado.
+- **Montaje (fusión, 2 s):** con el arco colgado, una mano saca una aguja del carcaj y la otra agarra el **cabo suelto** del ovillo. Juntas las manos y mantienes: el hilo se anuda en el centro de la aguja, que queda unida al ovillo.
 - **Uso:** la disparas al **ojal** del cartón. Al tensarse el hilo, gira y se traba de través. Después **agarras el hilo y tiras** con un gesto firme (umbral de gesto, sin física de cuerda).
 - **Ficha:** *"Aguja con hilo. Pásala por un ojal y tira."*
-- **Si fallas:** si no entra, el hilo se recoge solo. Si sueltas el hilo, queda colgando para retomarlo. Al formarse la rampa, desaparece.
+- **Si fallas:** si no entra, el hilo se recoge solo y la aguja con hilo vuelve junto al ovillo, ya montada (no hay que repetir la fusión). Si sueltas el hilo, queda colgando para retomarlo. Al formarse la rampa, desaparece.
 
 ### Clavos
 - **Qué son:** clavos de la bolsa, como estacas.
 - **Se desbloquean:** al cortar los 3 hilos (cada corte se conserva). Con **X** se elige aguja o clavo.
-- **Uso:** **pulsan y empujan**: el calzo de la regla (de lado), los cajones, el OFF del robot y el pestillo. Rebotan en la botella. No activan el botón final: es un impacto breve.
+- **Uso:** **pulsan y empujan** al dispararlos con el arco: el calzo de la regla (de lado), los cajones, el OFF del robot y el pestillo. Rebotan en la botella. No activan el botón final: es un impacto breve. Lanzados a mano no tienen efecto en ningún mecanismo (igual que las agujas).
 - **Ficha:** *"Clavo. Grueso y pesado. Golpea, pulsa y empuja."*
 
-### Canicas y clavo-canica 🔀
+### Canicas y clavo-canica
 - **Qué son:** dos canicas enlazadas del inventor, cada una como un balón.
 - **Dónde están:** la canica 1 sale del robot al pararse (zona 5). La canica 2 está en la bandejita colgada bajo el canto de la mesa (zona 6) y cae a una esponja al cortar su hilo.
 - **Se desbloquean:** al **recogerlas**.
-- **Montaje:** depende de `fusion.md` §5.2. En la v2: con un clavo en la mano tocas el chicle y después la canica, con el arco colgado. El clavo-canica vuela como **un solo objeto** (licencia de juego).
+- **Montaje (toque + fusión):** con el arco colgado, tocas el paquete de chicles con un clavo y le queda una bolita rosa en la cabeza. Con la otra mano coges una canica del cinto, juntas las manos y mantienes **2 s** la primera vez y **1 s** las siguientes: el chicle envuelve la canica. El clavo-canica aparece en la mano del clavo, se encaja como cualquier proyectil y vuela como **un solo objeto** (licencia de juego). Si lo sueltas sin dispararlo, sigue montado.
 - **Uso:** uno a la **pata de madera** de la mesa y otro a la **diana**, en cualquier orden. Con los dos se enlazan y caminas hacia el disco de la pata.
-- **Ficha:** *"Canicas enlazadas. Pégalas a un clavo con chicle y dispáralas a una pata de la mesa y a la diana de arriba. Con una abajo y otra arriba, se abre un paso."*
-- **Si fallas:** si no se anclan, vuelven al cinto a los 2 s. Si quedan en el mismo nivel: *"Necesitas una canica en la pata y otra en la diana."* "Recoger canicas" las devuelve antes del salto, también las que están en vuelo, sin duplicarlas. Tras el salto, el portal se apaga (decisión de Roi).
+- **Ficha:** *"Canicas enlazadas. Junta una con un clavo con chicle y dispáralas a una pata de la mesa y a la diana de arriba. Con una abajo y otra arriba, se abre un paso."*
+- **Si fallas:** si no se anclan (o si las lanzas a mano), vuelven al cinto a los 2 s. Si quedan en el mismo nivel: *"Necesitas una canica en la pata y otra en la diana."* "Recoger canicas" las devuelve antes del salto, también las que están en vuelo, sin duplicarlas. Tras el salto, el portal se apaga (decisión de Roi).
 
 ---
 
@@ -81,7 +82,8 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 
 ### Ovillo
 - **Zona 1**, al pie del cartón. No se transporta.
-- **Ficha:** *"Ovillo de hilo. Largo y resistente."* Con el arco montado, añade: *"Atado a una aguja, podrías tirar de algo."*
+- **Cabo suelto:** se puede agarrar y estirar desde el ovillo para fusionarlo con una aguja (solo con el arco montado).
+- **Ficha:** *"Ovillo de hilo. Largo y resistente."* Con el arco montado, añade: *"Atado a una aguja, podrías tirar de algo. Junta su cabo con una aguja y mantén las manos unidas."*
 
 ### Cartón
 - **Zona 1.** 50 cm, casi vertical contra la mesa baja, y sobresale por encima. Lleva un **ojal** en la base.
@@ -113,7 +115,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Fichas:** botella: *"Botella de plástico. Su pared es fina por un lado."* · charco: *"El recorrido normal no llega al charco; en el modo descontrolado sí."*
 
 ### Chicle
-- **Zona 6.** Paquete abierto junto a una pata. Es fijo. Ficha (🔀): *"Chicle. Pégalo a la cabeza de un clavo."*
+- **Zona 6.** Paquete abierto junto a una pata. Es fijo. Se toca con un clavo y le deja una bolita rosa en la cabeza. Ficha: *"Chicle. Pégalo a la cabeza de un clavo y junta el clavo con una canica."*
 
 ### Diana de corcho
 - **Zona 6.** En un **atril inclinado 45°** en el borde del tablero, mirando a la base de la mesa. Ficha: *"Diana de corcho. Un clavo se queda bien clavado aquí."*

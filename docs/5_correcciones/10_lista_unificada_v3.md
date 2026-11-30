@@ -6,7 +6,7 @@
 Los dos informes coinciden en casi todo. Se unen aquí en 23 puntos **C01–C23**, sin duplicados. Cada punto indica de qué hallazgos viene.
 
 **Valoración:** *Real*, *Parcial* (algo real, pero exagerado o ya resuelto en parte) o *Malentendido*.
-**Estado:** ✅ resuelto en v3 · 🧪 resuelto en diseño, falta probarlo en el visor · 👤 decisión o tarea de Roi · 🔀 depende de [`docs/6_mecanicas/fusion.md`](../6_mecanicas/fusion.md), cuyas 5 decisiones siguen abiertas.
+**Estado:** ✅ resuelto en v3 · 🧪 resuelto en diseño, falta probarlo en el visor · 👤 decisión o tarea de Roi. Las 5 decisiones de [`docs/6_mecanicas/fusion.md`](../6_mecanicas/fusion.md) las cerró Roi el 30/11/2026 y ya están aplicadas.
 
 ---
 
@@ -27,7 +27,7 @@ Los dos informes coinciden en casi todo. Se unen aquí en 23 puntos **C01–C23*
 | C11 | Desde Z0, con los ojos a 12 cm, el tablero puede tapar la máquina | N04, G13 | Real | Moderado | ✅🧪 | La máquina tiene una **antena luminosa** que sube 30 cm por encima del tablero, cerca del borde. Los muros del rincón miden 9 cm (por debajo de los ojos y por encima del salto). La línea de visión se comprueba en el mapa. |
 | C12 | Goma de 10 cm entre puntas a 9 cm: queda floja | E03, N05 | Real | Menor | ✅🧪 | Cinta elástica de **7 cm** sin tensar entre puntas a 9 cm (ya pretensada). Tensado máximo de +6 cm. Se calibra en la fase 0. |
 | C13 | Canica pegada detrás del clavo: el centro de masas se invierte | E04 | **Parcial** (antes *Malentendido*) | Menor | 🧪 | Se mantiene la decisión de Roi como **licencia de juego**: el clavo-canica vuela como un único objeto. Se prueba en la fase 0. |
-| C14 | Controles sin cerrar: confirmar en la interfaz, X con canica, menú al mirar la muñeca, modo zurdo, de qué mano sale el rayo | E07, E24, N07, G08 | Real | Moderado | ✅🔀 | El gatillo confirma en la interfaz. X solo cambia el *siguiente* proyectil. El menú se abre **solo con Y**. El modo zurdo es un espejo completo. El rayo sale de la mano sin arco. **El montaje del arco y del clavo-canica queda pendiente de `fusion.md`.** |
+| C14 | Controles sin cerrar: confirmar en la interfaz, X con canica, menú al mirar la muñeca, modo zurdo, de qué mano sale el rayo | E07, E24, N07, G08 | Real | Moderado | ✅ | El gatillo confirma en la interfaz. X solo cambia el *siguiente* proyectil. El menú se abre **solo con Y**. El modo zurdo es un espejo completo. El rayo sale de la mano sin arco. **Montaje por fusión** (decisión de Roi, 30/11/2026): arco 3 s, aguja con hilo 2 s, clavo-canica 2 s y luego 1 s; soltar el grip en movimiento lanza sin resolver puzles. |
 | C15 | Caídas por volumen: el suelo de Z6 es zona válida y a la vez zona de caída desde Z7 | E09, G11 | Real | Moderado | ✅ | La caída se detecta por **desnivel y superficie**: aterrizar fuera del recorrido o caer más de un peldaño (6,5 cm). PS7 no se sobrescribe. |
 | C16 | Escalón de 3,7 cm (55 cm percibidos) al final de la rampa | G05 §2.2 | Real | Menor | ✅ | Cabe en un peldaño (≤ 6,5 cm): se baja del extremo del cartón al tablero. |
 | C17 | Munición ilimitada y proyectiles clavados sin límite | N14 | Real | Moderado | ✅ | Como máximo 24 proyectiles visibles; los más antiguos se desvanecen. La lluvia de clavos se convierte en una montañita estática. |
@@ -61,6 +61,5 @@ E22 se mantiene como malentendido: los dos revisores lo aceptan.
 
 | Qué | Quién | Bloquea |
 |---|---|---|
-| 5 decisiones de [`fusion.md`](../6_mecanicas/fusion.md) §10 (base de la fusión, arco, clavo-canica, duraciones, lanzar objetos) | Roi | El montaje del arco y del clavo-canica en la v3 |
-| Fase 0 en las Quest 3: arco, saltos de 0,9 m, goma, clavo-canica, hápticos | Roi + desarrollo | El mapa medido |
+| Fase 0 en las Quest 3: fusión (distancia, duraciones, hápticos), arco, saltos de 0,9 m, clavo-canica, lanzar a mano | Roi + desarrollo | El mapa medido |
 | E25 investigación · E28 idioma | Roi | Nada del diseño |
