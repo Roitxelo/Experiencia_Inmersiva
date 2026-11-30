@@ -42,6 +42,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 28 | 30/11/2026 | Reversión de la aplicación de decisiones y archivo del informe de Codex | `docs/5_correcciones/15_informe_codex_v3.md`, `16_decisiones_roi_revision_v3.md` |
 | 29 | 30/11/2026 | Unión de las revisiones de la v3 (Gemini y Codex) y aplicación con las decisiones de Roi | `docs/5_correcciones/17_revision_v3_unificada.md`, 10–14, `docs/6_mecanicas/fusion.md` |
 | 30 | 30/11/2026 | Tercera revisión, decisiones finales, v3 congelada y reorganización de la documentación | `docs/3_diseno/`, `docs/4_historico/`, `README.md`, `docs/README.md` |
+| 31 | 30/11/2026 | Instrucciones para agentes y reparto del trabajo | `AGENTS.md`, `CLAUDE.md`, `README.md` |
 
 ---
 
@@ -574,3 +575,25 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 - Se guardan los informes de Gemini v3 (`15b`) y v3_r2 (`20`), que solo estaban en el chat.
 
 **Pendiente:** fase 0 en las Quest 3 (lista en `07_implementacion_fase0.md`), mapa medido, investigación con palabras de Roi e idioma de la entrega.
+
+---
+
+## Entrada 31 · 30/11/2026 · Instrucciones para agentes y reparto del trabajo
+
+**Participan:** Roi + Claude
+
+**Contexto:** el trabajo se va a repartir entre varios agentes (programación, mapa, objetos y presentación). Roi pidió revisar la documentación vigente y el histórico y proponer unas instrucciones comunes. Recordó que se paran las revisiones en papel y que las reglas añadidas por los agentes habían generado problemas nuevos.
+
+**Trabajo realizado:**
+- `AGENTS.md` en la raíz: es la única fuente de instrucciones para cualquier agente. Recoge que `docs/3_diseno/` es la fuente de verdad y que el histórico no se lee salvo para contar el proceso. Prohíbe inventar mecánicas o reglas: ante un hueco, el agente para y ofrece opciones a Roi. Las decisiones de `06` no se reabren y las concreciones del agente se señalan aparte. Incluye los frentes de trabajo, el orden de los siguientes pasos, las reglas de Git (solo Roitxelo y sin coautores, sin `git add -A`, sin push) y el formato de esta memoria.
+- `CLAUDE.md`: una línea (`@AGENTS.md`) para que Claude Code lea lo mismo.
+- `README.md`: enlace a `AGENTS.md` en el índice.
+
+**Decisiones de Roi:**
+1. El código irá en `app/` y los documentos de producción en `docs/5_produccion/`.
+2. Los nombres y comentarios del código irán en castellano.
+3. Los agentes se abren dentro de `Experiencia_Inmersiva/`.
+
+**Concreciones de Claude:** un solo `AGENTS.md` por ahora; cuando exista `app/`, tendrá el suyo con los comandos. No abrir muchos agentes en paralelo: hoy solo son independientes la fase 0 y la lista de modelos 3D.
+
+**Pendiente:** fase 0 en las Quest 3, lista de modelos 3D, investigación con palabras de Roi e idioma de la entrega.

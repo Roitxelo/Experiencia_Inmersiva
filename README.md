@@ -29,6 +29,7 @@ Despiertas diminuto en el taller de un inventor. Con un arco hecho de un clip y 
 | Implementación y fase 0 | [`docs/3_diseno/07_implementacion_fase0.md`](docs/3_diseno/07_implementacion_fase0.md) |
 | Histórico (concepto, v1, v2 y revisiones) | [`docs/4_historico/`](docs/4_historico/README.md) |
 | Registro paso a paso | [`MEMORIA.md`](MEMORIA.md) |
+| Instrucciones para agentes | [`AGENTS.md`](AGENTS.md) |
 
 Código y recursos: se incorporarán en la fase de desarrollo.
 
