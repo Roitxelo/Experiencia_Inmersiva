@@ -5,9 +5,11 @@
 
 **Referencia:** [diseño vigente](../3_diseno/README.md), [instrucciones comunes](../../AGENTS.md) y [auditoría de cierre](../4_historico/5_revision_3_cierre/21_auditoria_cierre_y_propuesta_produccion_codex.md).
 
+**Situación actual:** paso 1 completado el 30/11/2026 (MEMORIA 35). El siguiente encargo es el paso 2; el inventario del paso 4 puede avanzar en paralelo.
+
 ## Pasos hasta el final
 
-1. **Cerrar la etapa de concepto y diseño.** Resolver la limpieza documental identificada, registrar el cierre en MEMORIA y guardar los commits correspondientes. Hacer push cuando Roi lo pida. El resultado es una base documental ordenada para construir la experiencia. La ejecución de este paso y la declaración de cierre quedan pendientes del visto bueno de Roi.
+1. **✅ Completado · Cerrar la etapa de concepto y diseño.** Limpieza documental realizada, cierre registrado en MEMORIA 35 y cambios guardados y subidos con autorización de Roi. El commit de cierre es `f7914fd`. Queda cerrada esta etapa y disponible la base documental para construir la experiencia.
 
 2. **Conseguir el mínimo del enunciado en las Quest 3.** Codex crea `app/`, documenta sus comandos reales y prepara acceso por HTTPS, sesión inmersiva, mandos y tres objetos seleccionables con respuesta visual. Roi lo prueba en el visor. Se elige y comprueba el alojamiento HTTPS previsto para la entrega; el acceso local de desarrollo queda documentado si se utiliza. El resultado es una primera versión ejecutable que cumple la funcionalidad mínima, con sus evidencias; todavía quedan las demás entregas académicas.
 
@@ -30,4 +32,4 @@
 - **Primer hito temporal propuesto:** tener el paso 2 funcionando antes de Navidad de 2026. Se empieza por él en cuanto se cierre el paso 1, para disponer pronto de una versión ejecutable. La fecha exacta de entrega de enero debe confirmarse para reservar tiempo de corrección y ensayo.
 - **Trabajo compartido:** programación y mapa escriben en `app/`. Antes de trabajar a la vez se reparten rutas y archivos compartidos. El inventario de recursos puede avanzar de forma independiente desde la documentación.
 - **Decisiones y pruebas:** las reglas vigentes se mantienen. Los problemas del visor se documentan y, si requieren cambiar la experiencia, Roi decide entre opciones concretas. Escritorio, emulación y Quest 3 se identifican como entornos de prueba distintos.
-- **Estado del plan:** el plan organiza los encargos futuros. Aprobarlo no ejecuta la limpieza, el push, la creación de la aplicación ni la asignación de tareas a Claude.
+- **Estado del plan:** el paso 1 está completado. Los pasos restantes se ejecutan mediante sus encargos correspondientes; el siguiente es el mínimo del enunciado en las Quest 3.

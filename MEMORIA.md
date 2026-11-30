@@ -47,6 +47,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 33 | 30/11/2026 | Unificación de las propuestas de Claude y Codex en un plan hasta la entrega | `docs/5_produccion/plan_comun.md`, índice de producción, `docs/README.md` |
 | 34 | 30/11/2026 | Aprobación del plan común hasta la entrega | `docs/5_produccion/plan_comun.md`, `docs/5_produccion/README.md`, `docs/README.md` |
 | 35 | 30/11/2026 | Cierre de la etapa de concepto y diseño: limpieza de las auditorías | `docs/3_diseno/01`, `02`, `03`, `05`, `06`, `AGENTS.md`, `docs/4_historico/4_revision_2_v3/15_informe_codex_v3.md` |
+| 36 | 30/11/2026 | Actualización del estado del plan tras completar el paso 1 | `docs/5_produccion/plan_comun.md` |
 
 ---
 
@@ -668,3 +669,17 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **Concreciones de Claude:** son correcciones de redacción y enlaces, así que no generan ninguna fila nueva en `06_decisiones.md`. La carpeta que contiene el repositorio se deja como está, con su Git vacío y el `.zip` (A03, K09): no forman parte del proyecto.
 
 **Pendiente:** paso 2 del plan (mínimo del enunciado en las Quest 3 y alojamiento HTTPS); paso 4 en paralelo (inventario de recursos); confirmar la fecha exacta de entrega de enero; investigación con palabras de Roi e idioma de la entrega.
+
+---
+
+## Entrada 36 · 30/11/2026 · Paso 1 completado en el plan común
+
+**Participan:** Roi + Codex
+
+**Trabajo realizado:** Roi comunica «Paso 1 completado». Se releen AGENTS y las entradas recientes, que ya registran la aprobación del plan y el cierre en las entradas 34–35. Se comprueba que el repositorio estaba limpio y `main` coincidía con la referencia local de `origin/main`, en el commit de cierre `f7914fd`. Se actualiza `docs/5_produccion/plan_comun.md` para marcar el paso 1 como completado y retirar el texto que todavía lo describía como pendiente de visto bueno.
+
+**Decisiones de Roi:** confirma que el paso 1 está completado. No encarga todavía la ejecución del paso 2 en este mensaje.
+
+**Concreciones de Codex:** actualización del seguimiento; no se repite la limpieza ni se cambia el diseño.
+
+**Pendiente:** encargo del paso 2 (aplicación mínima WebXR en Quest 3 y alojamiento HTTPS), inventario de recursos en paralelo, fecha exacta de entrega, investigación personal e idioma. Esta actualización queda en archivos locales, sin commit ni push.
