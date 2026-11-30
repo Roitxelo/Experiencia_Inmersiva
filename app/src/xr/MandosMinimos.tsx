@@ -1,7 +1,7 @@
 import { useEffect, useRef, type RefObject } from 'react'
 import { useFrame, useThree } from '@react-three/fiber'
 import { isXRInputSourceState } from '@react-three/xr'
-import { Group } from 'three'
+import { Vector3, type Quaternion } from 'three'
 import { DISTANCIA_AGARRE_CON_RAYO } from '../datos/cotas'
 import { OBJETOS_MINIMOS, type IdentificadorObjeto } from '../datos/objetos'
 import { usarEstado } from '../estado/almacen'
@@ -10,8 +10,7 @@ import type { PulsarObjeto, ReferenciasObjetos } from '../objetos/ObjetosMinimos
 type Mano = 'left' | 'right'
 type Control = {
   mano: Mano
-  indice: number
-  grip: Group
+  fuente: XRInputSource
   objeto: IdentificadorObjeto | null
 }
 
@@ -22,10 +21,11 @@ export function MandosMinimos({
   referencias: ReferenciasObjetos
   pulsarObjeto: RefObject<PulsarObjeto>
 }) {
-  const { gl, scene } = useThree()
+  const { gl } = useThree()
   const controles = useRef<Control[]>([])
   const cayendo = useRef(new Set<IdentificadorObjeto>())
   const velocidades = useRef<Record<IdentificadorObjeto, number>>({ Acerico: 0, Goma: 0, Clip: 0 })
+  const desplazamientoMano = useRef(new Vector3())
 
   useEffect(() => {
     const gestor = gl.xr
@@ -33,8 +33,6 @@ export function MandosMinimos({
 
     const soltar = (control: Control) => {
       if (!control.objeto) return
-      const objeto = referencias[control.objeto].current
-      if (objeto) scene.attach(objeto)
       cayendo.current.add(control.objeto)
       velocidades.current[control.objeto] = 0
       control.objeto = null
@@ -45,44 +43,41 @@ export function MandosMinimos({
       if (!sesion) return
       const entradas = Array.from(sesion.inputSources)
       for (const control of [...controles.current]) {
-        if (entradas[control.indice]?.handedness === control.mano) continue
+        if (entradas.includes(control.fuente)) continue
         soltar(control)
-        scene.remove(control.grip)
         controles.current = controles.current.filter((item) => item !== control)
       }
-      entradas.forEach((entrada, indice) => {
+      entradas.forEach((entrada) => {
         if (entrada.handedness !== 'left' && entrada.handedness !== 'right') return
-        if (controles.current.some((item) => item.indice === indice)) return
-        const grip = gestor.getControllerGrip(indice)
-        scene.add(grip)
-        controles.current.push({ mano: entrada.handedness, indice, grip, objeto: null })
+        if (controles.current.some((item) => item.fuente === entrada)) return
+        controles.current.push({ mano: entrada.handedness, fuente: entrada, objeto: null })
       })
     }
 
-    // El puntero XR de @react-three/xr entrega el objeto exacto bajo el gatillo.
-    // La sesión WebXR solo vincula ese puntero con el grip de la misma mano.
+    // El puntero XR entrega la fuente exacta que pulsó: no se asocia por índice.
     pulsarObjeto.current = (identificador, evento) => {
       if (!sesion || evento.distance > DISTANCIA_AGARRE_CON_RAYO) return
       const estado = (evento as typeof evento & { pointerState?: unknown }).pointerState
       if (!isXRInputSourceState(estado)) return
       sincronizarControles()
-      const indice = Array.from(sesion.inputSources).indexOf(estado.inputSource)
-      const control = controles.current.find((item) => item.indice === indice)
-      if (!control || controles.current.some((item) => item.objeto)) return
+      const control = controles.current.find((item) => item.fuente === estado.inputSource)
+      if (!control || control.objeto || controles.current.some((item) => item.objeto === identificador)) return
       const objeto = referencias[identificador].current
       if (!objeto) return
 
-      control.grip.attach(objeto)
-      objeto.position.set(0, 0, -0.12)
-      objeto.rotation.set(0, 0, 0)
+      const puntero = evento as typeof evento & { pointerPosition?: Vector3; pointerQuaternion?: Quaternion }
+      if (puntero.pointerPosition && puntero.pointerQuaternion) {
+        objeto.position.copy(puntero.pointerPosition)
+        objeto.quaternion.copy(puntero.pointerQuaternion)
+        objeto.position.add(desplazamientoMano.current.set(0, 0, -0.15).applyQuaternion(objeto.quaternion))
+      }
       cayendo.current.delete(identificador)
       control.objeto = identificador
       usarEstado.getState().registrarAgarre(control.mano, identificador)
     }
 
     const alSoltarGatillo = (evento: XRInputSourceEvent) => {
-      const indice = Array.from(sesion?.inputSources ?? []).indexOf(evento.inputSource)
-      const control = controles.current.find((item) => item.indice === indice)
+      const control = controles.current.find((item) => item.fuente === evento.inputSource)
       if (control) soltar(control)
     }
 
@@ -100,7 +95,6 @@ export function MandosMinimos({
       }
       for (const control of controles.current) {
         soltar(control)
-        scene.remove(control.grip)
       }
       controles.current = []
       usarEstado.getState().limpiarAgarres()
@@ -116,9 +110,22 @@ export function MandosMinimos({
       terminarSesion()
       pulsarObjeto.current = () => {}
     }
-  }, [gl, scene, referencias, pulsarObjeto])
+  }, [gl, referencias, pulsarObjeto])
 
-  useFrame((_, delta) => {
+  useFrame((_, delta, frame) => {
+    const referencia = gl.xr.getReferenceSpace()
+    if (frame && referencia) {
+      for (const control of controles.current) {
+        if (!control.objeto) continue
+        const objeto = referencias[control.objeto].current
+        if (!objeto) continue
+        const pose = frame.getPose(control.fuente.gripSpace ?? control.fuente.targetRaySpace, referencia)
+        if (!pose) continue
+        objeto.position.set(pose.transform.position.x, pose.transform.position.y, pose.transform.position.z)
+        objeto.quaternion.set(pose.transform.orientation.x, pose.transform.orientation.y, pose.transform.orientation.z, pose.transform.orientation.w)
+        objeto.position.add(desplazamientoMano.current.set(0, 0, -0.15).applyQuaternion(objeto.quaternion))
+      }
+    }
     for (const { identificador, alturaEnSuelo } of OBJETOS_MINIMOS) {
       if (!cayendo.current.has(identificador)) continue
       const objeto = referencias[identificador].current

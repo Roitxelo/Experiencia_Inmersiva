@@ -25,7 +25,7 @@ export function Inicio({ sesionActiva }: { sesionActiva: boolean }) {
   return <section className="inicio">
     <h1>Experiencia inmersiva · escena mínima</h1>
     <p>{compatibilidad === 'comprobando' ? 'Comprobando VR…' : compatibilidad === 'disponible' ? 'VR disponible.' : 'VR no disponible en este navegador.'}</p>
-    <p>Apunta con cualquiera de los dos mandos. Mantén pulsado el gatillo para agarrar un objeto; suéltalo para dejarlo. Solo puedes llevar uno a la vez.</p>
+    <p>Apunta con cualquiera de los dos mandos. Mantén pulsado su gatillo para agarrar un objeto con esa mano; suéltalo para dejarlo. Puedes llevar uno en cada mano.</p>
     <button disabled={compatibilidad !== 'disponible'} onClick={() => {
       establecerError('')
       void almacenXR.enterVR().catch(() => establecerError('No se pudo iniciar la sesión VR.'))
