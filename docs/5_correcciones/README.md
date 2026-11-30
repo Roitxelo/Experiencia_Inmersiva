@@ -48,3 +48,9 @@ Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemin
 2. Si un cambio toca una decisión de Roi, se le pregunta antes.
 3. El flujo (11) y la guía (12) se mantienen coherentes entre sí y con las cotas (13) y los controles (14).
 4. Cada paso se registra en `MEMORIA.md`.
+
+
+## Informe de Codex sobre la v3 y respuestas de Roi
+
+- [15 · Informe de Codex](15_informe_codex_v3.md): texto del informe enviado por chat, conservado sin reescribir.
+- [16 · Respuestas de Roi](16_decisiones_roi_revision_v3.md): respuestas literales y correspondencia con las preguntas. Su aplicación a los documentos de diseño se revirtió a petición de Roi; ver entrada 28 de `MEMORIA.md`.

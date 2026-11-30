@@ -95,7 +95,7 @@ Las medidas van en **cm reales** y, entre paréntesis, en **metros percibidos** 
 4. Del techo de la cajonera solo se baja por la pila de libros, que termina en el extremo **A** del pasillo.
 5. **Patrulla normal:** de A a B. El robot siempre está entre el jugador que baja y la abertura, y en B tapa la abertura antes de dar la vuelta.
 6. **Recorrido largo** (tras el OFF): de A a C, pasando por delante de la abertura. La botella está sobre **C**. El robot se para en el charco de C, **más allá de la abertura**, y la deja libre (C01).
-7. **Z6 no es accesible mientras el robot esté activo**, ni siquiera cuando está más allá de B en modo descontrolado. Es una condición de progreso de Roi: hay que concretar un bloqueo físico y una explicación visual. El paso del robot por B no es por sí solo una garantía. No se introduce aquí una barrera nueva como decisión aprobada.
+7. Si alguien se cuela por la abertura durante el modo descontrolado, no se bloquea: sin la canica 1 no hay enlace, no se guarda PS6 y puede volver, o el robot lo alcanza y vuelve a PS5.
 8. La franja limpia del suelo va de A a B. La botella está más allá de su final.
 9. A la mesa de trabajo solo se llega por el portal.
 10. La línea de visión desde los ojos (11 cm) en Z0, Z2 y Z5 hasta la antena (120 cm) no la tapan la mesa baja ni la cajonera. Se comprueba en el mapa.
@@ -122,7 +122,7 @@ Las medidas van en **cm reales** y, entre paréntesis, en **metros percibidos** 
 | PS6 | Z6, delante de la bandejita | Llegar con el robot parado |
 | PS7 | Zona segura del tablero | Salir del portal |
 
-**Detectar una caída:** aterrizar en una superficie no autorizada para el estado actual, o caer más de un peldaño (> 6,5 cm). Se reaparece en el último punto seguro guardado. Un punto seguro solo se guarda con apoyo estable y con sus requisitos cumplidos. El suelo del pasillo es transitable; el acceso al suelo de Z6 solo se habilita con el robot definitivamente parado. PS6 solo se guarda después de cumplir esa condición. Desde el tablero, cualquier caída devuelve a PS7 (C15).
+**Detectar una caída:** aterrizar en una superficie no autorizada para el estado actual, o caer más de un peldaño (> 6,5 cm). Se reaparece en el último punto seguro guardado. Un punto seguro solo se guarda con apoyo estable y con sus requisitos cumplidos. El suelo del pasillo y de Z6 siempre es transitable; PS6 solo se guarda con el robot parado. Desde el tablero, cualquier caída devuelve a PS7 (C15).
 
 **Robot en marcha:** tocarlo devuelve a PS5.
 
@@ -133,5 +133,3 @@ Las medidas van en **cm reales** y, entre paréntesis, en **metros percibidos** 
 - [ ] Corte de alturas con el apartado 3.
 - [ ] Colisionadores de caída y 10 puntos seguros.
 - [ ] Líneas de visión hacia la antena desde Z0, Z2 y Z5.
-
-**Decisión sobre el final (Roi, 30/11/2026):** al alcanzar la bandeja, la plomada se asienta mediante animación controlada sobre el pulsador durante al menos 1 s. Esta garantía de contacto no valida por sí sola las trayectorias de llegada calculadas en §6.

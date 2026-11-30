@@ -30,7 +30,7 @@ Diestros. En modo zurdo, el mapa es un **espejo completo**: se intercambian mano
 
 **Fusión:** con un objeto agarrado en cada mano (grip en las dos), se juntan las manos a menos de 10 cm entre los puntos de unión y se mantienen. No hace falta ningún botón: basta con seguir agarrando. Duraciones: arco 3 s, aguja con hilo 2 s, clavo-canica 2 s la primera vez y 1 s las siguientes. Soltar el grip de cualquiera de las dos manos cancela. Los dos mandos vibran con intensidad creciente y dan un pulso fuerte al terminar. El arco debe estar colgado en el cinto. El resultado aparece en la mano del objeto base (clip, aguja o clavo); en modo zurdo, igual.
 
-**Lanzar a mano:** soltar el grip con la mano en movimiento (por encima de un umbral de velocidad que se ajusta en la fase 0) lanza el objeto con la velocidad media de la mano en los últimos fotogramas. Lo lanzado a mano **nunca resuelve un puzle**: no corta, no perfora, no pulsa y no empuja mecanismos. Canicas y clavo-canica lanzados vuelven como canicas sueltas al cinto a los 2 s. La siguiente preparación requiere otro clavo con chicle y fusión de 1 s. La aguja con hilo lanzada a mano no engancha el ojal: se recoge si es accesible o se abandona mediante el corte de recuperación descrito abajo.
+**Lanzar a mano:** soltar el grip con la mano en movimiento (por encima de un umbral de velocidad que se ajusta en la fase 0) lanza el objeto con la velocidad media de la mano en los últimos fotogramas. Lo lanzado a mano **nunca resuelve un puzle**: no corta, no perfora, no pulsa y no empuja mecanismos. Canicas y clavo-canica lanzados vuelven al cinto a los 2 s.
 
 ## 2. Confort
 
@@ -59,7 +59,7 @@ Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-y-caídas). Se considera ca�
 |---|---|---|
 | Inicio | 2D | Título, comprobación de `immersive-vr`, **Entrar en VR** y opciones |
 | Opciones | Inicio y menú de muñeca | Confort, modo zurdo, volumen |
-| Menú de muñeca | VR (Y) | Libreta, "Recoger canicas" (solo antes del salto; bloqueado durante el fundido), "Cortar hilo de la aguja" (solo Z1, con aguja con hilo activa y rampa aún sin resolver), "Volver al último punto seguro", opciones, salir |
+| Menú de muñeca | VR (Y) | Libreta, "Recoger canicas" (solo antes del salto; bloqueado durante el fundido), "Volver al último punto seguro", opciones, salir |
 | Final | VR y 2D | Tiempo total y "Jugar otra vez" |
 | Depuración | Solo en desarrollo | FPS, ir a una zona, ver colisionadores y puntos seguros |
 
@@ -69,10 +69,3 @@ Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-y-caídas). Se considera ca�
 - "Jugar otra vez" restablece de una vez el estado, el inventario, los anclajes, los mecanismos y la escala del jugador (12 cm).
 - Si se pierde la sesión XR o el seguimiento: pausa de la simulación. Al volver, el jugador aparece en el último punto seguro.
 - El final ("vuelves a tu tamaño") es solo una animación de cámara. No cambia la escala guardada.
-
-## 6. Recuperación del hilo y de las canicas · decisión de Roi, 30/11/2026
-
-- **Cortar hilo de la aguja:** abrir menú con Y y confirmar la acción con el gatillo. En modo zurdo se emplean los controles equivalentes del espejo. No se asigna otra función al botón de salto ni al cambio de munición. La acción solo afecta al hilo de recuperación de Z1: no corta hilos de puzles ni forma la rampa.
-- Solo se ofrece con una aguja con hilo activa, sin disparo tensado ni fusión en curso y antes de resolver la rampa. Si el jugador está tirando del hilo, el corte cancela ese tirón. Cancela también cualquier vuelo o anclaje pendiente de esa aguja. Se abandona la instancia antigua, se habilita un nuevo cabo y la siguiente aguja requiere fusión de 2 s. El resto del progreso se conserva.
-- La aguja abandonada puede conservarse como decoración con hilo colgante o retirarse por reciclado visual; deja de ser agarrable y de estar conectada al ovillo. No vuelve automáticamente montada.
-- **Canicas:** al recuperar se retiran el clavo, chicle y anclaje o vuelo del conjunto anterior. Vuelve una sola canica suelta por identidad; preparar el siguiente conjunto requiere clavo con chicle y fusión de 1 s. El límite de proyectiles no puede producir copias ni consumir esa identidad.
