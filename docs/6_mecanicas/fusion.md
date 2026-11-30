@@ -147,7 +147,7 @@ La fusión es de **dos objetos**, pero aquí intervienen tres (clavo, chicle y c
 
 **Cuidado con las manos:** para fusionar hacen falta las dos manos libres, así que el **arco tiene que estar en el cinto**. Luego se coge el arco y se encaja el clavo-canica como cualquier proyectil. La ficha del chicle puede decirlo: *"Chicle. Pégalo a la cabeza de un clavo y junta el clavo con una canica."*
 
-**Al soltar el clavo-canica** sin dispararlo: se conserva montado (no se deshace la fusión) y vuelve al cinto si cae fuera de alcance, como ya dice la v2 para las canicas sueltas.
+**Al dejar el clavo-canica** en un lugar alcanzable sin recuperarlo se conserva montado. Si se recupera por quedar fuera de alcance, por lanzamiento/impacto inválido o mediante "Recoger canicas", vuelve la canica **suelta**: se retira el conjunto anterior y debe fusionarse otra vez con un clavo con chicle (1 s).
 
 ### 5.3 Aguja con hilo: aguja + hilo del ovillo (zona 1) ✅ *(añadida por Roi el 30/11/2026)*
 
@@ -159,7 +159,7 @@ Sustituye al paso "atas el hilo por el centro de una aguja", que no tenía gesto
 4. Resultado: la **aguja con hilo** en la mano de la aguja, todavía unida al ovillo. Coges el arco, la encajas y disparas al ojal.
 
 - **Sin arco:** el cabo se inspecciona pero no hay anillo (como antes: *"Atado a una aguja, podrías tirar de algo"* aparece solo con el arco montado).
-- **Si no entra en el ojal:** el hilo se recoge solo y la aguja con hilo vuelve a quedar junto al ovillo **ya montada**, para no repetir la fusión.
+- **Recuperación decidida por Roi el 30/11/2026:** si la aguja queda accesible, se recoge sin cortar el hilo ni repetir la fusión. Si no se puede recuperar, la acción **"Cortar hilo de la aguja"** en el menú (Y y confirmación por gatillo) abandona esa instancia y habilita otro cabo del ovillo: otra aguja y fusión de **2 s**. Solo hay una instancia activa. Una aguja abandonada puede quedar decorativa o desaparecer; ya no se puede recuperar ni tirar de ella. No hay recogida automática del conjunto montado.
 - **Ficha del cabo (con arco):** *"Hilo del ovillo. Júntalo con una aguja y mantén las manos unidas."*
 
 ---
@@ -194,7 +194,7 @@ Roi plantea que la fusión se parezca al gesto de encajar el proyectil. Tienen e
 4. **No se puede cancelar a medias por error:** soltar el agarre de cualquiera de las dos manos cancela la fusión y los objetos siguen como estaban.
 5. **Mano principal:** el resultado aparece en la mano que sostenía el objeto "base" (clip, aguja o clavo). En modo zurdo, igual.
 6. **Sin menús:** todo el feedback está en los objetos y en las manos (encaja con la interfaz diegética de la v2).
-7. **Estados claros:** un objeto montado no se desmonta. No se crean copias (como ya exige la v2 para recuperar objetos).
+7. **Estados claros:** no se crean copias. Dejar un conjunto montado en un lugar alcanzable conserva su montaje; **recuperar un clavo-canica devuelve la canica suelta**, retira el clavo/chicle anteriores y exige otra fusión de 1 s. Cortar el hilo de recuperación abandona la aguja antigua y permite preparar otra en 2 s.
 
 **Casos de fallo**
 
@@ -320,15 +320,15 @@ Roi lo plantea como última consideración. Opciones de menor a mayor alcance:
 
 ---
 
-## 10. Decisiones pendientes de Roi
+## 10. Decisiones de Roi (30/11/2026)
 
-1. **Base de la fusión:** A (mantener), B (mantener + gesto), C (instantánea) o la mezcla recomendada (A con duración por receta y D como alternativa).
-2. **Arco:** 5.1.a (abrir clip + fusión), 5.1.b (solo fusión, recomendada) o 5.1.c (fusión + estirar).
-3. **Clavo-canica:** 5.2.a (chicle por toque + fusión, recomendada), 5.2.b o 5.2.c.
-4. **Duración:** 3 s en todas o 3 s para el arco y 2 s / 1 s para la canica.
-5. **Lanzar otros objetos:** fuera del mínimo, o 9.1 en la zona 0, o estudiar 9.3.
+1. **Fusión:** solo A, juntar y mantener con anillo y respuesta visual y háptica. Sin B, C ni D.
+2. **Arco:** 5.1.b, clip cerrado y goma; la animación abre el clip y engancha la goma, en **3 s**.
+3. **Clavo-canica:** 5.2.a, chicle por toque y después fusión; **2 s** la primera vez y **1 s** las siguientes. Toda canica recuperada vuelve suelta y requiere otra fusión.
+4. **Aguja con hilo:** fusión de aguja y cabo del ovillo durante **2 s**, obligatoria y solo en Z1. Recuperación cercana sin corte; si no se alcanza, cortar su hilo desde el menú y preparar una nueva aguja.
+5. **Lanzamiento manual:** autorizado sin resolver puzles. No se añaden más recetas.
 
-Cuando Roi decida, el cambio se llevará al flujo y a la guía de objetos de la versión que esté vigente.
+Las alternativas de los apartados anteriores se conservan como exploración histórica. Las aclaraciones posteriores se recogen en §12.
 
 ---
 
@@ -346,3 +346,7 @@ Cuando Roi decida, el cambio se llevará al flujo y a la guía de objetos de la 
 - Meta, *Hands best practices*: https://developers.meta.com/horizon/design/hands-best-practices/
 - pmndrs, *@react-three/xr: all hooks* y *gamepad*: https://pmndrs.github.io/xr/docs/getting-started/all-hooks · https://pmndrs.github.io/xr/docs/tutorials/gamepad
 - pmndrs, *Handles*: https://pmndrs.github.io/xr/docs/handles/introduction
+
+## 12. Aclaraciones de Roi · 30/11/2026
+
+Las canicas recuperadas vuelven sueltas y se fusionan de nuevo (1 s). Una aguja con hilo accesible se vuelve a coger sin cortarlo; si se pierde, se corta el hilo mediante una acción de menú para obtener otro cabo y fusionar otra aguja (2 s). Se conserva el ovillo fijo en Z1. Estas aclaraciones sustituyen las interpretaciones anteriores de recuperación automática y montaje conservado al recuperar canicas.

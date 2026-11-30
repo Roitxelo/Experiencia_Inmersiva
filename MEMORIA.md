@@ -38,6 +38,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 24 | 27/11/2026 | Mecánica de fusión a dos manos: investigación en otros juegos VR y opciones | `docs/6_mecanicas/fusion.md` |
 | 25 | 27–30/11/2026 | Unión de las revisiones de Codex y Gemini y flujo v3 | `docs/5_correcciones/10`–`14` |
 | 26 | 30/11/2026 | Decisiones de Roi sobre la fusión y aplicación en la v3 | `docs/6_mecanicas/fusion.md`, `docs/5_correcciones/10`–`12`, `14`, `README.md` |
+| 27 | 30/11/2026 | Recuperación de canicas e hilo, asentamiento de plomada y bloqueo de acceso a Z6 | `docs/5_correcciones/10`–`14`, `docs/6_mecanicas/fusion.md` |
 
 ---
 
@@ -475,3 +476,15 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **No se ha modificado** la v2 (01–09) ni `docs/3_diseno/`.
 
 **Pendiente:** fase 0 en las Quest 3 (distancia de unión, duraciones, hápticos, umbral de lanzamiento, arco, saltos y clavo-canica) y cierre de la v3 por Roi.
+
+---
+
+## Entrada 27 · 30/11/2026 · Decisiones tras la revisión técnica de la v3
+
+**Participan:** Roi + Codex
+
+**Decisiones de Roi:** las canicas recuperadas vuelven sueltas y hay que fusionarlas otra vez; una aguja con hilo que quede cerca se puede recoger sin cortarlo, y si resulta irrecuperable una acción con botón corta el hilo para volver a disponer de un cabo del ovillo y fusionar otra aguja. La aguja abandonada puede quedar decorativa con hilo o desaparecer. Roi aprueba el asentamiento final controlado de la plomada y aclara que no contemplaba poder colarse hacia Z6 con el robot activo.
+
+**Trabajo realizado:** se actualizaron flujo 11, guía 12, cotas 13, controles 14 y mecánica de fusión con estas reglas; la lista 10 registra que el bloqueo físico/visual del acceso a Z6 aún debe concretarse. Para cortar el hilo se usa una acción contextual del menú de muñeca (Y y gatillo de confirmación), sin añadir un conflicto al mapa de botones. Se mantiene una sola aguja con hilo activa y se cancela su vuelo/anclaje al abandonarla. Recuperar canicas retira el clavo y el chicle antiguos, devuelve su identidad al cinto y exige nueva fusión de 1 s.
+
+**Pendiente:** concretar cómo se impide físicamente el acceso anticipado a Z6 y cerrar los demás hallazgos de la revisión técnica. No se valida todavía el conjunto como listo ni se considera hecha la fase 0 en Quest 3. Cambios guardados en commit local como Roitxelo; sin push.

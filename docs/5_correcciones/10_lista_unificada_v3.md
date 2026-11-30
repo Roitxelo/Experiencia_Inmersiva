@@ -63,3 +63,14 @@ E22 se mantiene como malentendido: los dos revisores lo aceptan.
 |---|---|---|
 | Fase 0 en las Quest 3: fusión (distancia, duraciones, hápticos), arco, saltos de 0,9 m, clavo-canica, lanzar a mano | Roi + desarrollo | El mapa medido |
 | E25 investigación · E28 idioma | Roi | Nada del diseño |
+
+## 4. Aclaraciones de Roi posteriores a la revisión técnica · 30/11/2026
+
+| Punto relacionado | Decisión y efecto sobre el estado |
+|---|---|
+| C01 y C05 | Z6 debe ser inaccesible hasta detener al robot; se retira la posibilidad prevista de colarse. El bloqueo físico/visual queda pendiente de concretar, por lo que no se considera validado. |
+| C04 y C08 | Se aprueba el asentamiento final controlado de la plomada, manteniendo el peso sobre el botón durante 1 s. No equivale a validar la trayectoria previa. |
+| C06 y C14 | Aguja con hilo accesible: recoger y reutilizar. Si es irrecuperable: acción de menú para cortar su hilo, nuevo cabo y otra fusión de 2 s. Solo una instancia activa. |
+| C22 | Toda canica recuperada vuelve suelta y exige otra fusión de 1 s; se retira el clavo/chicle del conjunto recuperado sin duplicados. |
+
+Estas decisiones actualizan 11–14 y `fusion.md`; los restantes hallazgos de la revisión técnica no se dan por resueltos mediante esta entrada.

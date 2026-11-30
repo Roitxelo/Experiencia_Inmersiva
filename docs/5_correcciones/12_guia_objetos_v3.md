@@ -56,7 +56,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Montaje (fusión, 2 s):** con el arco colgado, una mano saca una aguja del carcaj y la otra agarra el **cabo suelto** del ovillo. Juntas las manos y mantienes: el hilo se anuda en el centro de la aguja, que queda unida al ovillo.
 - **Uso:** la disparas al **ojal** del cartón. Al tensarse el hilo, gira y se traba de través. Después **agarras el hilo y tiras** con un gesto firme (umbral de gesto, sin física de cuerda).
 - **Ficha:** *"Aguja con hilo. Pásala por un ojal y tira."*
-- **Si fallas:** si no entra, el hilo se recoge solo y la aguja con hilo vuelve junto al ovillo, ya montada (no hay que repetir la fusión). Si sueltas el hilo, queda colgando para retomarlo. Al formarse la rampa, desaparece.
+- **Si fallas:** si la aguja queda cerca y accesible, puedes recogerla y reutilizarla sin cortar el hilo. Si no la puedes recuperar, Y abre el menú y el gatillo confirma **"Cortar hilo de la aguja"**: se abandona esa aguja y se habilita un nuevo cabo del ovillo para fusionar otra durante 2 s. Solo hay una aguja con hilo activa. Si sueltas el hilo sin cortarlo, queda colgando para retomarlo. Al formarse la rampa termina esta interacción y se deshabilita el corte de recuperación.
 
 ### Clavos
 - **Qué son:** clavos de la bolsa, como estacas.
@@ -71,7 +71,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Montaje (toque + fusión):** con el arco colgado, tocas el paquete de chicles con un clavo y le queda una bolita rosa en la cabeza. Con la otra mano coges una canica del cinto, juntas las manos y mantienes **2 s** la primera vez y **1 s** las siguientes: el chicle envuelve la canica. El clavo-canica aparece en la mano del clavo, se encaja como cualquier proyectil y vuela como **un solo objeto** (licencia de juego). Si lo sueltas sin dispararlo, sigue montado.
 - **Uso:** uno a la **pata de madera** de la mesa y otro a la **diana**, en cualquier orden. Con los dos se enlazan y caminas hacia el disco de la pata.
 - **Ficha:** *"Canicas enlazadas. Junta una con un clavo con chicle y dispáralas a una pata de la mesa y a la diana de arriba. Con una abajo y otra arriba, se abre un paso."*
-- **Si fallas:** si no se anclan (o si las lanzas a mano), vuelven al cinto a los 2 s. Si quedan en el mismo nivel: *"Necesitas una canica en la pata y otra en la diana."* "Recoger canicas" las devuelve antes del salto, también las que están en vuelo, sin duplicarlas. Tras el salto, el portal se apaga (decisión de Roi).
+- **Si fallas:** si no se anclan (o si las lanzas a mano), vuelven al cinto a los 2 s. Si quedan en el mismo nivel: *"Necesitas una canica en la pata y otra en la diana."* "Recoger canicas" las devuelve **sueltas** antes del salto, también las que están en vuelo, sin duplicarlas. Toda recuperación retira el clavo y el chicle del conjunto anterior; hay que preparar otro clavo con chicle y repetir la fusión (1 s). Dejar el conjunto a mano sin recuperarlo conserva el montaje. Tras el salto, el portal se apaga (decisión de Roi).
 
 ---
 
@@ -108,7 +108,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Zona 5.** Patrulla un pasillo de su mismo ancho, de A a B (delante de la abertura a Z6). No se puede rodear ni saltar. Deja una franja limpia. Su base de carga, quieta, lleva la pegatina.
 - **Solución:** clavo al **OFF** (modo descontrolado, recorrido de A a C) → aguja a la botella → charco en C → cortocircuito **más allá de la abertura**, que queda libre. Rueda fuera la canica 1.
 - **Ficha:** *"Robot aspirador. Botón OFF arriba. ¡No usar sobre superficies mojadas!"*
-- **Si fallas:** si te toca en marcha, vuelves a lo alto de la cajonera.
+- **Si fallas:** si te toca en marcha, vuelves a lo alto de la cajonera. Z6 permanece inaccesible hasta detener definitivamente al robot; pasar de largo durante la patrulla larga no debe abrir una ventana de acceso. El bloqueo físico y visual debe concretarse, sin dar por aprobado un elemento nuevo.
 
 ### Botella y charco
 - **Zona 5.** Botellín en una balda sobre C, con un punto frágil. Solo la perfora una aguja.
@@ -122,7 +122,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 
 ### Plomada y pestillo
 - **Zona 7.** Plomada de latón de 6 cm y 200 g, colgada de un hilo del brazo de un flexo. Un **pestillo** la retiene levantada a un lado.
-- **Solución:** clavo al pestillo → oscila despacio sobre la bandeja → aguja al hilo. Cae siempre dentro, rueda al centro y pulsa con su peso.
+- **Solución:** clavo al pestillo → oscila despacio sobre la bandeja → aguja al hilo. Cae dentro y rueda al centro; su asentamiento sobre el botón es controlado por animación, aprobado por Roi. Permanece apoyada al menos 1 s y la activación se emite una sola vez.
 - **Fichas:** plomada: *"Plomada. Pesa diez veces más que tú."* · pestillo: *"Pestillo. Retiene la plomada."*
 - **Si fallas:** antes del pestillo, el hilo no se corta. Si fallas el hilo, sigue oscilando.
 

@@ -74,7 +74,7 @@ Los objetos combinados se crean **fusionando**: agarras un objeto con cada mano,
 
 - Solo funcionan estas parejas. Una pareja que no combina tiembla y suena "no encaja", sin anillo.
 - Si separas las manos menos de 0,3 s no pasa nada; si las separas más, el anillo baja despacio y sigue al volver a juntarlas. Soltar cualquiera de los dos objetos cancela la fusión.
-- Hacen falta las dos manos libres: el arco va colgado en el cinto. Lo fusionado no se desmonta ni se duplica.
+- Hacen falta las dos manos libres: el arco va colgado en el cinto. Lo fusionado no se duplica. La recuperación explícita de un clavo-canica devuelve la canica suelta y retira el clavo y el chicle de ese conjunto; requiere una nueva fusión. Dejarlo montado en un lugar alcanzable sin recuperarlo conserva el conjunto.
 
 ### 3.7 Lanzar a mano (decisión de Roi, 30/11/2026)
 - Soltar un objeto pequeño con la mano en movimiento lo **lanza**; con la mano quieta, cae.
@@ -116,8 +116,9 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 2. Al pie está el **ovillo**. Con el arco montado, su ficha sugiere: *"Atado a una aguja, podrías tirar de algo."*
 3. **Fusionas una aguja con el hilo:** cuelgas el arco, sacas una aguja del carcaj con una mano y con la otra agarras el **cabo suelto** del ovillo. Juntas las manos y mantienes **2 s**: el hilo se anuda en el centro de la aguja. Obtienes la **aguja con hilo**, todavía unida al ovillo. Coges el arco y la encajas.
 4. **Disparas al ojal:** la aguja lo atraviesa y, al tensarse el hilo, **gira y se traba de través**, como un pasador (C06).
-5. **Agarras el hilo y tiras** hacia ti con un gesto firme: la base se desliza hasta un tope y el cartón queda a 35°. Si sueltas el hilo antes, queda colgando y lo vuelves a coger.
-6. **Subes caminando**. En lo alto bajas un pequeño peldaño hasta el tablero. El hilo desaparece y el ovillo se queda abajo.
+5. Si el disparo falla y la aguja queda cerca y accesible, puedes recogerla y volver a disparar sin cortar ni repetir la fusión. Si no puedes recuperarla, abre el menú de muñeca y confirma **"Cortar hilo de la aguja"**: se abandona esa aguja y vuelve a quedar un cabo del ovillo para fusionarlo con otra aguja (2 s). Solo puede existir una aguja con hilo activa.
+6. **Agarras el hilo y tiras** hacia ti con un gesto firme: la base se desliza hasta un tope y el cartón queda a 35°. Si sueltas el hilo antes, queda colgando y lo vuelves a coger.
+7. **Subes caminando**. En lo alto bajas un pequeño peldaño hasta el tablero. El hilo desaparece y el ovillo se queda abajo.
 
 ### Zona 2 · La bolsa de clavos (Objetivo 2)
 1. Sobre la mesa baja, una **bolsa de clavos** sobresale de una estantería colgando de **3 hilos deshilachados**.
@@ -147,10 +148,10 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 6. **Bajas** por la **pila de libros** hasta A, recorres el pasillo y **recoges la canica 1**.
 
 *Orden libre:* si perforas la botella antes del OFF, el charco queda fuera de la franja limpia. Su ficha dice: *"El recorrido normal no llega al charco; en el modo descontrolado sí."*
-*Si bajas antes de pararlo:* el robot te alcanza y vuelves a PS5. Si te cuelas por la abertura mientras va descontrolado, no te quedas atascado: sin la canica 1 no hay enlace y puedes volver.
+*Si bajas antes de pararlo:* el robot te alcanza y vuelves a PS5. **No se permite entrar en Z6 mientras el robot esté activo**, tampoco cuando pasa de largo en modo descontrolado. El bloqueo físico y su explicación visual deben concretarse en el mapa; la patrulla por sí sola no garantiza este requisito. No se añade un objeto nuevo como decisión cerrada.
 
 ### Zona 6 · La base de la mesa: las canicas (Objetivo 4)
-1. Cruzas la abertura (PS6). Del canto de la mesa cuelga una **bandejita** con la **canica 2**, sobre una esponja. Junto a una pata hay un **paquete de chicles**. Arriba, en un **atril inclinado 45°** en el borde del tablero, una **diana de corcho** te mira (C10).
+1. Con el robot definitivamente detenido, cruzas la abertura (PS6). Del canto de la mesa cuelga una **bandejita** con la **canica 2**, sobre una esponja. Junto a una pata hay un **paquete de chicles**. Arriba, en un **atril inclinado 45°** en el borde del tablero, una **diana de corcho** te mira (C10).
 2. **Aguja al hilo de la bandejita:** la canica 2 cae en la esponja y la **recoges**.
 3. **Montas el clavo-canica:** con el arco colgado, tocas el paquete de chicles con un clavo y le queda una **bolita rosa en la cabeza**. Con la otra mano coges una canica del cinto, juntas las manos y mantienes: **2 s** la primera vez y **1 s** las siguientes. El chicle envuelve la canica y obtienes el **clavo-canica**.
 4. **Disparas un clavo-canica a la pata** de madera y **otro a la diana**, en cualquier orden. El primero abre un portal inactivo; con el segundo **se enlazan**. Si los dos quedan al mismo nivel: *"Necesitas una canica en la pata y otra en la diana."*
@@ -160,7 +161,7 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 1. La máquina tiene un **pulsador de seta** en el centro de una **bandeja en embudo** de 4,5 m percibidos. Ficha: *"Botón de seguridad. Necesita un peso de 150 g apoyado un segundo. Tú pesas unos 20."* Ni un empujón ni un clavo lo activan (C08).
 2. Del brazo de un **flexo** cuelga una **plomada** de 200 g, que un **pestillo** retiene **levantada a un lado**.
 3. **Clavo al pestillo:** la plomada oscila despacio (3,5 s por vaivén), siempre sobre la bandeja. Ahora el hilo se puede cortar.
-4. **Aguja al hilo.** El botón se ilumina cuando la plomada pasa por el centro, como ayuda. Cortes cuando cortes, la plomada cae **dentro** (cálculo en [13 §6](13_cotas_y_mapa_v3.md#6-péndulo-c04)), rueda al centro y **pulsa el botón** con su peso.
+4. **Aguja al hilo.** El botón se ilumina cuando la plomada pasa por el centro, como ayuda. Cortes cuando cortes, la plomada cae **dentro** (cálculo en [13 §6](13_cotas_y_mapa_v3.md#6-péndulo-c04)), rueda al centro y **pulsa el botón** con su peso. El asentamiento final es una animación controlada aprobada por Roi: mantiene la plomada sobre el pulsador durante el segundo requerido, sin rebotes ni deslizamientos que impidan terminar. Se activa una sola vez.
 5. **Final:** destello blanco, el taller "encoge" y vuelves a tu tamaño. Pantalla final con tu tiempo.
 
 ---
@@ -194,17 +195,17 @@ El chicle no se desbloquea: es material fijo de la zona 6.
 | Lanzas a mano un clavo o una aguja a un mecanismo | Rebota sin efecto: solo el arco resuelve puzles. |
 | Clip, goma o canica caen fuera de alcance | Vuelven a una posición accesible, sin copias. |
 | Intentas fusionar el hilo del ovillo sin arco | Puedes inspeccionarlo, pero no hay anillo. |
-| La aguja con hilo no entra en el ojal | El hilo se recoge solo y la aguja con hilo vuelve junto al ovillo, ya montada. |
+| La aguja con hilo falla o se lanza a mano | Si está accesible, la recoges y reutilizas sin cortar. Si no, "Cortar hilo de la aguja" abandona la aguja y habilita otro cabo del ovillo; fusionas una nueva durante 2 s. No hay recogida automática del conjunto montado. |
 | Sueltas el hilo a mitad del tirón | Queda colgando; lo vuelves a coger. |
 | Tiras en mala dirección | El cartón tiembla sin moverse. |
 | El clavo da en la regla o en la cara de la goma | La regla tiembla; la goma no sale. Pista: golpéala de lado. |
 | Disparas a un cajón que no es peldaño | Se abre un poco y vuelve a cerrarse. |
 | Caes fuera del recorrido | Vuelves al último punto seguro. |
 | Bajas al pasillo con el robot en marcha | Te alcanza: vuelves a PS5. |
-| Te cuelas por la abertura con el robot descontrolado | No se guarda PS6; puedes volver. Sin la canica 1 no hay enlace. |
+| Intentas cruzar la abertura con el robot activo | El acceso a Z6 está bloqueado hasta detenerlo. La solución física y visual sigue pendiente de concretar; no se considera que el robot móvil lo garantice. |
 | Perforas la botella antes del OFF | El charco espera fuera de la franja limpia. |
 | El clavo da en la botella | Rebota. |
-| Una canica no se ancla | Vuelve al cinto a los 2 s. |
+| Una canica no se ancla o recuperas un clavo-canica | Vuelve suelta al cinto (a los 2 s si el impacto es inválido). Se retira el conjunto anterior sin duplicados; otro clavo con chicle y fusión de 1 s permiten reintentar. |
 | Las dos canicas en el mismo nivel | No se enlazan; "Recoger canicas" las devuelve, también las que están en vuelo. |
 | Caes desde la mesa de trabajo | Vuelves a PS7. |
 | Disparas al hilo antes de soltar el pestillo | No se corta. |
@@ -252,3 +253,7 @@ El chicle no se desbloquea: es material fijo de la zona 6.
 2. ✅ **`fusion.md` §10:** decidido por Roi (30/11/2026) y aplicado: fusión A, arco 5.1.b (3 s), clavo-canica 5.2.a (2 s y luego 1 s), aguja con hilo como fusión (2 s) y lanzar a mano sin resolver puzles.
 3. 🧪 **Fase 0** en las Quest 3: fusión (distancia de unión, duraciones, hápticos), arco, saltos de 0,9 m, clavo-canica, lanzar a mano y FPS. Después, el mapa medido.
 4. 👤 Fuera del flujo: investigación con tus palabras e idioma de la entrega.
+
+## 11. Decisiones posteriores de Roi · 30/11/2026
+
+Se mantienen las recetas y duraciones aprobadas. Las canicas recuperadas vuelven sueltas y requieren nueva fusión; la aguja con hilo accesible se recoge, y si no lo está se abandona cortando el hilo mediante el menú para obtener un nuevo cabo; la plomada se asienta de forma controlada sobre el botón. Z6 no puede ser accesible antes de detener al robot. Estas decisiones no cierran los demás hallazgos de la revisión técnica ni sustituyen la fase 0.
