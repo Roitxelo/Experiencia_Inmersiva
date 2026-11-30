@@ -1,0 +1,11 @@
+:root { font-family: system-ui, sans-serif; color: #f4f4f4; background: #17191c; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button { font: inherit; cursor: pointer; }
+.aplicacion { position: fixed; inset: 0; }
+.inicio { position: absolute; z-index: 1; left: 50%; top: 2rem; transform: translateX(-50%); width: min(29rem, calc(100vw - 2rem)); padding: 1.25rem 1.5rem; border-radius: .75rem; background: #17191ce8; box-shadow: 0 1rem 3rem #0008; }
+.inicio h1 { font-size: 1.3rem; margin: 0 0 .4rem; }
+.inicio p { line-height: 1.4; margin: .5rem 0; }
+.inicio button { margin-top: .75rem; padding: .7rem 1rem; border: 0; border-radius: .4rem; background: #e8e8e8; color: #17191c; font-weight: 650; }
+.inicio button:disabled { opacity: .5; cursor: default; }
+.error { color: #ffbbb0; }

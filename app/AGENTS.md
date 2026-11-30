@@ -14,12 +14,12 @@ Experiencia VR para el navegador de las **Meta Quest 3**: WebXR con React Three 
 
 | Para qué | Comando |
 |---|---|
-| Instalar | *(pendiente)* |
-| Desarrollo con HTTPS en la red local | *(pendiente)* |
-| Compilar para la entrega | *(pendiente)* |
-| Probar la compilación | *(pendiente)* |
+| Instalar | `cd app && npm ci` |
+| Desarrollo con HTTPS en la red local | `cd app && npm run dev` (puerto 5173, `--host 0.0.0.0`) |
+| Compilar para la entrega | `cd app && npm run build` |
+| Probar la compilación | `cd app && npm run preview` (puerto 4173) |
 
-**Abrir en las Quest 3 (desarrollo):** Mac y gafas en la misma wifi → en el navegador de las gafas, `https://<IP-del-Mac>:<puerto>` → aceptar el aviso del certificado local → "Entrar en VR". *(Codex confirma el puerto y el método).*
+**Abrir en las Quest 3 (desarrollo):** Mac y gafas en la misma wifi → ejecutar `npm run dev` en `app/` → en el navegador de las gafas, `https://192.168.1.155:5173/?escena=minimo` (IP local del Mac comprobada el 30/11/2026; si cambia, usar la dirección `Network` que muestra Vite) → aceptar el aviso del certificado local generado por `@vitejs/plugin-basic-ssl` → "Entrar en VR".
 
 **Emulador en escritorio:** `@react-three/xr` 6 trae un emulador de visor y mandos en `localhost`. Sirve para depurar, no para medir: lo que se mide va en las Quest 3.
 
