@@ -19,7 +19,7 @@ Diestros. En modo zurdo, el mapa es un **espejo completo**: se intercambian mano
 | B | Inspeccionar lo apuntado o cerrar la ficha abierta |
 | X | Elegir el tipo del **siguiente** proyectil (solo los ya desbloqueados). No cambia el que está tensado ni un clavo-canica ya montado |
 | Y | Abrir o cerrar el menú de muñeca. **Solo con Y**: mirar la muñeca no lo abre |
-| Agarre (grip) | Agarrar o soltar objetos. Soltar solo dispara si hay un proyectil encajado y tensado. Soltar con la mano en movimiento lanza el objeto (salvo el arco). **El arco solo se enfunda si lo sueltas cerca de la cadera** (decisión de Roi); soltado en otro sitio cae y vuelve solo al cinto a los 2 s |
+| Agarre (grip) | Agarrar o soltar objetos. Soltar solo dispara si hay un proyectil encajado y tensado. Soltar con la mano en movimiento lanza el objeto (salvo el arco). **El arco solo se enfunda si lo sueltas cerca de la cadera** (decisión de Roi); soltado en otro sitio cae y vuelve solo al cinto a los 2 s (si se vuelve a coger antes, no vuelve). La primera vez que se sostiene, una silueta discreta en la cadera enseña dónde enfundarlo (Gemini H04) |
 | Gatillo | Señalar con el rayo y **confirmar** en la interfaz. El rayo sale de **la mano que pulsa el gatillo**, sea cual sea. La única excepción es la mano que sostiene el arco: su gatillo no hace nada, para no apuntar sin querer al tensar (R09) |
 
 **Prioridad de entrada:** menú o ficha abiertos → interfaz; después, el tiro en curso; después, el resto. Cerrar un menú no dispara, no salta y no cambia la munición.
@@ -52,13 +52,13 @@ Los saltos del recorrido son de 0,9 m percibidos (C02). Cambiar los saltos por u
 
 ## 3. Caídas
 
-Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-superficies-y-caídas). Es caída aterrizar en una superficie no autorizada o bajar más de 6,5 cm entre la superficie de despegue y la de aterrizaje (no desde el punto más alto del salto). Hay un fundido de 0,5 s y se vuelve al último punto seguro conquistado. Tocar el robot en marcha, o cruzar el umbral de la abertura mientras se mueve, devuelve también al último punto seguro conquistado (normalmente PS5).
+Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-superficies-y-caídas). Es caída aterrizar en una superficie no autorizada o bajar más de 6,5 cm entre la superficie de despegue y la de aterrizaje (no desde el punto más alto del salto). Hay un fundido de 0,5 s y se vuelve al último punto seguro conquistado. Pisar la franja limpia del robot en marcha hace que se gire, pite y se abalance (~0,4 s), y devuelve también al último punto seguro conquistado (normalmente PS5).
 
 ## 4. Rendimiento y estados
 
 - **Proyectiles:** como máximo 24 visibles en la escena. Al pasar de ahí, el más antiguo se desvanece. Los que han tenido efecto en un puzle (los clavados en la goma, los cajones, el OFF o el pestillo) cumplen su función en el instante del impacto, y su desaparición no deshace nada.
 - **Lluvia de clavos:** dura 2 s y se convierte en una montañita estática.
-- **Excepciones al límite de 24 (R10):** el clavo-canica anclado y la aguja con hilo nunca se reciclan mientras sigan activos. Los proyectiles lanzados a mano sí cuentan.
+- **Excepciones al límite de 24 (R10):** el clavo-canica (en la mano, en vuelo, en el suelo o anclado) y la aguja con hilo nunca se reciclan mientras existan. Las dos canicas no desaparecen nunca del inventario (Codex Y03). Los proyectiles lanzados a mano sí cuentan.
 - **Objetos fuera de alcance:** clip y goma vuelven a una posición accesible conservando su estado, sin copias. El **arco** vuelve al cinto a los 2 s (R16).
 
 ### 4.1 Recuperar recursos especiales (decisiones de Roi, 16 y 30/11/2026)
@@ -67,7 +67,8 @@ Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-superficies-y-caídas). Es c
 |---|---|
 | **Clavo-canica** que falla el anclaje, se lanza a mano o se retira con "Recoger canicas" | **El clavo se descarta** (los clavos son ilimitados) y **vuelve la canica suelta** al cinto. Hay que fusionarla otra vez (1 s). Cada canica conserva su identidad: nunca hay más de dos |
 | Clavo-canica soltado sin disparar, dentro del alcance | Sigue montado en el suelo y se puede volver a coger |
-| **Aguja con hilo** (solo existe una a la vez y sigue unida al ovillo) | Si falla el ojal, cae o se lanza **cerca**, se vuelve a coger sin cortar el hilo. Si queda **fuera de alcance**, el menú de muñeca ofrece **"Cortar hilo"**: la aguja abandonada **desaparece** y vuelve a haber un cabo suelto en el ovillo para fusionar otra aguja (2 s). Mientras exista una aguja con hilo, el cabo no está disponible y no se puede crear otra (R17) |
+| Clavo-canica soltado sin disparar, **fuera de alcance** | Como si fallara: el clavo se descarta y vuelve la canica suelta al cinto a los 2 s (igual que en `fusion.md` §5.2) |
+| **Aguja con hilo** (solo existe una a la vez y sigue unida al ovillo) | Si falla el ojal, cae o se lanza **cerca**, se vuelve a coger sin cortar el hilo. Si queda **fuera de alcance**, **el ovillo brilla** y ofrece **"Cortar hilo"** al apuntarlo y pulsar el gatillo (también está en el menú de muñeca; decisión de Roi, 30/11/2026): la aguja abandonada **desaparece** y vuelve a haber un cabo suelto en el ovillo para fusionar otra aguja (2 s). Mientras exista una aguja con hilo, el cabo no está disponible y no se puede crear otra (R17) |
 
 ### 4.2 Interrupciones (R14)
 
@@ -85,7 +86,7 @@ Al reanudar, las acciones exigen **entradas nuevas**: un grip que se soltó dura
 |---|---|---|
 | Inicio | 2D | Título, comprobación de `immersive-vr`, **Entrar en VR** y opciones |
 | Opciones | Inicio y menú de muñeca | Confort, modo zurdo, volumen |
-| Menú de muñeca | VR (Y) | Libreta, "Recoger canicas" (solo antes del salto; bloqueado durante el fundido; cancela también las canicas en vuelo), "Cortar hilo" (solo mientras existe la aguja con hilo), "Volver al último punto seguro", opciones, salir |
+| Menú de muñeca | VR (Y) | Libreta, "Recoger canicas" (solo antes del salto; bloqueado durante el fundido; cancela también las canicas en vuelo), "Cortar hilo" (solo mientras la aguja con hilo está fuera de alcance; también apuntando al ovillo), "Volver al último punto seguro", opciones, salir |
 | Final | VR y 2D | Tiempo total y "Jugar otra vez" |
 | Depuración | Solo en desarrollo | FPS, ir a una zona, ver colisionadores y puntos seguros |
 

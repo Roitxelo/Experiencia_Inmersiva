@@ -53,8 +53,8 @@ Para llegar a ella fabricarás un **arco** fusionando lo que encuentres en el su
 ### 3.3 Inventario
 - **Munición ilimitada** en un **carcaj** detrás del hombro. **X** elige el tipo del siguiente proyectil. Como máximo hay 24 proyectiles visibles a la vez, y los antiguos se desvanecen (C17). El clavo-canica anclado y la aguja con hilo nunca se reciclan mientras estén activos (R10).
 - **Velocidad de disparo:** de 8 a 25 m/s percibidos según la tensión, con trayectoria parabólica (R04).
-- **Cinto:** el arco, y las canicas en una bolsita. El arco **se enfunda al soltarlo cerca de la cadera**. Soltado en otro sitio, cae y vuelve al cinto a los 2 s (decisión de Roi).
-- **Menú de muñeca (Y):** libreta, "Recoger canicas" (solo antes del salto), "Cortar hilo" (solo mientras existe la aguja con hilo) y "Volver al último punto seguro".
+- **Cinto:** el arco, y las canicas en una bolsita. El arco **se enfunda al soltarlo cerca de la cadera**. Soltado en otro sitio, cae y vuelve al cinto a los 2 s (decisión de Roi); si lo vuelves a coger antes, no vuelve. **La primera vez que sostienes el arco**, una silueta discreta en la cadera enseña dónde se enfunda (Gemini H04).
+- **Menú de muñeca (Y):** libreta, "Recoger canicas" (solo antes del salto), "Cortar hilo" (solo mientras la aguja con hilo está fuera de alcance; también apuntando al ovillo, que brilla) y "Volver al último punto seguro".
 
 ### 3.4 Ayudas
 - Al apuntar a un objeto, **se resalta** y una **línea fina** lo une a su **nombre**.
@@ -123,7 +123,7 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 4. **Disparas al ojal:** la aguja lo atraviesa y, al tensarse el hilo, **gira y se traba de través**, como un pasador (C06).
 5. **Agarras el hilo y tiras** hacia ti con un gesto firme: la base se desliza hasta un tope y el cartón queda a 35°. Si sueltas el hilo antes, queda colgando y lo vuelves a coger.
 
-*Si la aguja con hilo se pierde* (falla y cae lejos, o la lanzas fuera de alcance): **"Cortar hilo"** en el menú de muñeca la hace desaparecer y deja un cabo nuevo en el ovillo para fusionar otra aguja. Si está cerca, basta con volver a cogerla (decisión de Roi).
+*Si la aguja con hilo se pierde* (falla y cae lejos, o la lanzas fuera de alcance): **el ovillo brilla**; apuntándolo con el gatillo, o desde el menú de muñeca, eliges **"Cortar hilo"**, que la hace desaparecer y deja un cabo nuevo en el ovillo para fusionar otra aguja. Si está cerca, basta con volver a cogerla (decisión de Roi).
 6. **Subes caminando**. En lo alto bajas un pequeño peldaño hasta el tablero. El hilo desaparece y el ovillo se queda abajo.
 
 ### Zona 2 · La bolsa de clavos (Objetivo 2)
@@ -146,7 +146,7 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 4. Llegas a **lo alto de la cajonera** (PS5): desde ahí se domina el pasillo del robot.
 
 ### Zona 5 · El robot aspirador (Objetivo 3)
-1. Abajo, el **robot** patrulla un **pasillo** justo de su ancho, yendo y viniendo **delante de una abertura** lateral (B) que da a la base de la mesa de trabajo: su cuerpo la tapa siempre. No se puede rodear ni saltar (1,35 m). Deja una **franja limpia** en el polvo. La pila de libros llega al pasillo en A, fuera de su alcance (posiciones en [13 §5.1](13_cotas_y_mapa_v3.md#51-pasillo-del-robot-r01-r02)).
+1. Abajo, el **robot** patrulla un **pasillo** justo de su ancho, yendo y viniendo **delante de una abertura** lateral (B) que da a la base de la mesa de trabajo. No se puede rodear ni saltar (1,35 m). Deja una **franja limpia** en el polvo, de pared a pared, que cubre la abertura: es su territorio. La pila de libros llega al pasillo en A, fuera de su alcance (posiciones en [13 §5.1](13_cotas_y_mapa_v3.md#51-pasillo-del-robot-r01-r02)).
 2. Más allá del final de la franja, hacia el fondo del pasillo, hay una **botella** con líquido de color en una balda. Junto a la pared, la **base de carga**, quieta, lleva la pegatina *"¡No usar sobre superficies mojadas!"*, que también está en el robot.
 3. **Clavo al botón OFF:** es una **trampa**. Luces rojas y ruido: el robot acelera y **alarga su recorrido** hasta pasar bajo la botella.
 4. **Aguja al punto frágil de la botella** (el clavo rebota): chorro y **charco** bajo la balda.
@@ -154,13 +154,13 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 6. **Bajas** por la **pila de libros** hasta A, recorres el pasillo y **recoges la canica 1**. El charco se puede pisar sin peligro.
 
 *Orden libre:* si perforas la botella antes del OFF, el charco queda fuera de la franja limpia. Su ficha dice: *"El recorrido normal no llega al charco; en el modo descontrolado sí."*
-*Si bajas antes de pararlo:* puedes esperar en A, pero si entras en su recorrido te alcanza y vuelves a PS5. **No es posible colarse por la abertura** con el robot en marcha (decisión de Roi): en patrulla normal la tapa siempre, y en modo descontrolado cruzar su umbral cuenta como ser alcanzado (R02).
+*Si bajas antes de pararlo:* puedes esperar en A. **Si pisas la franja limpia con el robot en marcha** (en cualquier modo), el robot se gira, pita con luz roja y se abalanza (~0,4 s); fundido y vuelves a lo alto de la cajonera (PS5). Es la única regla, y se ve: así **no es posible colarse por la abertura** con el robot en marcha (decisiones de Roi, 16 y 30/11/2026).
 
 ### Zona 6 · La base de la mesa: las canicas (Objetivo 4)
 1. Cruzas la abertura (PS6). Del canto de la mesa cuelga una **bandejita** con la **canica 2**, sobre una esponja. Junto a una pata hay un **paquete de chicles**. Arriba, en un **atril inclinado 45°** en el borde del tablero, una **diana de corcho** te mira (C10).
 2. **Aguja al hilo de la bandejita:** la canica 2 cae en la esponja y la **recoges**.
 3. **Montas el clavo-canica:** con el arco colgado, tocas el paquete de chicles con un clavo y le queda una **bolita rosa en la cabeza**. Con la otra mano coges una canica del cinto, juntas las manos y mantienes: **2 s** la primera vez y **1 s** las siguientes. El chicle envuelve la canica y obtienes el **clavo-canica**.
-4. **Disparas un clavo-canica a la franja de veta clara de una pata** (a la altura de tus rodillas y tu pecho) y **otro a la diana**, en cualquier orden. El disco del portal aparece apoyado en el suelo delante de la pata (R12). El primero abre un portal inactivo; con el segundo **se enlazan**. Si los dos quedan al mismo nivel: *"Necesitas una canica en la pata y otra en la diana."*
+4. **Disparas un clavo-canica a una pata de la mesa** (en cualquier punto hasta la altura de tus ojos; la pata se resalta al apuntarla con un clavo-canica) y **otro a la diana**, en cualquier orden. El disco del portal aparece apoyado en el suelo, delante de la pata y bajo el impacto (decisión de Roi, 30/11/2026). El primero abre un portal inactivo; con el segundo **se enlazan**. Si los dos quedan al mismo nivel: *"Necesitas una canica en la pata y otra en la diana."*
 5. **Caminas hacia el disco de la pata:** se bloquean los controles, fundido y apareces en la zona segura del tablero (PS7), mirando a la máquina. Solo después de guardar PS7 **se apaga el portal** (C07). Si el salto se interrumpe antes, vuelves a PS6 con el enlace intacto (R11).
 
 ### Zona 7 · La máquina y la plomada: final (Objetivo 4)
@@ -203,17 +203,16 @@ El chicle no se desbloquea: es material fijo de la zona 6.
 | Sueltas el arco lejos de la cadera | Cae y vuelve al cinto a los 2 s. |
 | Un clavo-canica falla, se lanza a mano o se recoge | El clavo se descarta y vuelve la canica suelta; hay que fusionarla otra vez (1 s). |
 | Intentas fusionar el hilo del ovillo sin arco | Puedes inspeccionarlo, pero no hay anillo. |
-| La aguja con hilo no entra en el ojal o la lanzas | Si queda cerca, la vuelves a coger. Si no, "Cortar hilo": desaparece y hay un cabo nuevo para fusionar otra. |
+| La aguja con hilo no entra en el ojal o la lanzas | Si queda cerca, la vuelves a coger. Si no, el ovillo brilla: "Cortar hilo" (apuntando al ovillo o en el menú) la hace desaparecer y hay un cabo nuevo para fusionar otra. |
 | Sueltas el hilo a mitad del tirón | Queda colgando; lo vuelves a coger. |
 | Tiras en mala dirección | El cartón tiembla sin moverse. |
 | El clavo da en la regla o en la cara de la goma | La regla tiembla, la goma no sale y su costado brilla un instante: golpéala de lado. |
 | Disparas a un cajón que no es peldaño | Se abre un poco y vuelve a cerrarse. |
 | Caes fuera del recorrido | Vuelves al último punto seguro. |
-| Entras en el recorrido del robot en marcha | Te alcanza: vuelves al último punto seguro conquistado (PS5). |
-| Intentas cruzar la abertura con el robot en marcha | Cuenta como ser alcanzado: vuelves a PS5. |
+| Pisas la franja limpia con el robot en marcha (también para cruzar la abertura) | El robot se gira, pita y se abalanza: vuelves al último punto seguro conquistado (PS5). |
 | Perforas la botella antes del OFF | El charco espera fuera de la franja limpia. |
 | El clavo da en la botella | Rebota. |
-| Una canica no se ancla (fuera de la veta o de la diana) | Vuelve la canica suelta al cinto a los 2 s. |
+| Una canica no se ancla (fuera de la pata o de la diana) | Vuelve la canica suelta al cinto a los 2 s. |
 | Las dos canicas en el mismo nivel | No se enlazan; "Recoger canicas" devuelve las dos sueltas, también las que están en vuelo. |
 | Abres el menú mientras fusionas o tensas | La acción se cancela sin perder nada. |
 | Caes desde la mesa de trabajo | Vuelves a PS7. |

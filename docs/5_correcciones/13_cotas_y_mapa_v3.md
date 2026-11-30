@@ -57,7 +57,7 @@ Las medidas van en **cm reales** y, entre paréntesis, en **metros percibidos** 
 
 **Cajonera (Z4):** un módulo bajo de 0 a 25 cm, cuyo techo forma la **repisa** (10 cm de fondo), y encima un módulo de cajones de 25 a 43 cm, **solo con cajones en la cara de la mesa baja**. Hay tres cajones en columnas escalonadas (izquierda → centro → derecha). Cada uno saca 8 cm una tapa que hace de huella, de modo que encima de cada peldaño queda libre. La tapa del tercero queda al nivel del techo.
 
-**Distancias entre peldaños (R03):** entre el borde de la repisa y la primera tapa, y entre cada tapa y la siguiente, hay **≤ 4 cm en horizontal** (0,6 m percibidos), por debajo del alcance de 1,19 m al subir 0,9 m. Cada tapa mide 8 × 8 cm (1,2 × 1,2 m), así que cabe el jugador (Ø 0,5 m). Encima de cada huella quedan ≥ 14 cm libres (2,1 m).
+**Distancias entre peldaños (R03):** entre el borde de la repisa y la primera tapa, y entre cada tapa y la siguiente, hay **≤ 4 cm en horizontal** (0,6 m percibidos), por debajo del alcance de 1,19 m al subir 0,9 m. Cada tapa mide 8 × 8 cm (1,2 × 1,2 m), así que cabe el jugador (Ø 0,5 m). Encima de cada huella quedan ≥ 14 cm libres (2,1 m). **Sobre la trayectoria de cada salto** (de huella a huella) no puede haber nada por debajo de 19,5 cm sobre la huella de salida (2,9 m: cuerpo 1,8 m + salto 1 m + margen), para no chocar con la cabeza (Codex Y06).
 
 **Pila de libros (bajada):** es independiente y está adosada a la cara del pasillo. Siete libros escalonados llevan de 43 a 0 cm. Su pie es el punto **A** del pasillo (apartado 5.1).
 
@@ -105,8 +105,8 @@ Posiciones a lo largo del pasillo en **metros percibidos**, con el centro de la 
 | A: pie de la pila de libros (zona de llegada segura) | −6,0 (−40) |
 | Abertura hacia Z6 | −0,5 … +0,5 (ancho 1 m, 6,7 cm) |
 | Robot | radio 2,55 m (Ø 34 cm) |
-| Patrulla normal (centro del robot) | −2,0 … +2,0. El cuerpo barre −4,55 … +4,55 y **siempre tapa la abertura** |
-| Franja limpia | −4,55 … +4,55 |
+| Patrulla normal (centro del robot) | −2,0 … +2,0. El cuerpo barre −4,55 … +4,55 |
+| Franja limpia | −4,55 … +4,55, de pared a pared (incluye la abertura) |
 | Charco (bajo la botella) | centro +5,3, radio 0,5 (4,8 … 5,8), **fuera de la franja** |
 | Recorrido descontrolado (centro) | −2,0 … +5,3, a 3 m/s |
 | Parada por cortocircuito | cuando el centro llega a **+4,8** (las ruedas pisan el charco). El borde cercano del robot queda en +2,25: **la abertura queda libre** con 1,75 m de margen |
@@ -116,7 +116,7 @@ Posiciones a lo largo del pasillo en **metros percibidos**, con el centro de la 
 2. De la mesa baja solo se sale por la regla.
 3. De la repisa solo se sube por los tres cajones abiertos con clavo.
 4. Del techo de la cajonera solo se baja por la pila de libros, que llega a **A**, fuera del alcance del robot.
-5. **No se puede colar nadie hacia Z6 con el robot en marcha (decisión de Roi, 16):** en patrulla normal el cuerpo del robot tapa siempre la abertura. En el modo descontrolado deja un hueco unos instantes en cada vuelta, así que la abertura tiene además un **umbral**: cruzarlo con el robot en marcha cuenta como ser alcanzado y devuelve al último punto seguro (R02). Dentro del juego: el robot descontrolado detecta el movimiento y se abalanza.
+5. **No se puede colar nadie hacia Z6 con el robot en marcha (decisiones de Roi, 16 y 30/11/2026):** una sola regla, visible. **Pisar la franja limpia con el robot en marcha, en cualquier modo**, hace que el robot se gire, pite con luz roja y se abalance hacia el jugador (~0,4 s); después, fundido y vuelta al último punto seguro conquistado (PS5). Como la abertura está dentro de la franja, no se puede llegar a ella. Sustituye al umbral de la abertura y a la idea de que el cuerpo la tapa siempre, que no era cierta en los extremos de la patrulla (Codex Y01, Y11; Gemini H01).
 6. Al pararse, la tapa del robot salta y la **canica 1 sale despedida hacia la abertura** (hacia −x) con una animación controlada. Se detiene entre +1,0 y 0, delante de la abertura y lejos del robot. El charco se puede pisar sin efecto (R01).
 7. A la mesa de trabajo solo se llega por el portal.
 8. La línea de visión desde los ojos (11 cm) en Z0, Z2 y Z5 hasta la antena (120 cm) no la tapan la mesa baja ni la cajonera. Se comprueba en el mapa.
@@ -124,10 +124,10 @@ Posiciones a lo largo del pasillo en **metros percibidos**, con el centro de la 
 ### 5.2 Base de la mesa y tablero (R11, R12)
 
 - **Z6:** al menos 60 × 60 cm (9 × 9 m) libres delante de la mesa, para disparar a la diana desde ≥ 50 cm (7,5 m).
-- **Anclaje inferior:** solo en una **franja marcada con una veta clara** en la cara de las patas, de 2 a 8 cm de altura (0,3–1,2 m). Al anclarse, el disco del portal (Ø 2,2 m, vertical) aparece **apoyado en el suelo** delante de la pata, con ≥ 1 m libre delante. Una canica clavada fuera de la franja no se ancla y vuelve al cinto.
+- **Anclaje inferior (decisión de Roi, 30/11/2026):** en **cualquier punto de las patas desde el suelo hasta 12 cm** (1,8 m, la altura de los ojos). La pata se resalta suavemente al apuntarla con un clavo-canica. Al anclarse, el disco del portal (Ø 2,2 m, vertical) aparece **apoyado en el suelo** delante de la pata, bajo el punto de impacto, con ≥ 1 m libre delante. Una canica clavada por encima de 12 cm o fuera de las patas no se ancla y vuelve al cinto.
 - **Diana:** Ø 20 cm (3 m) en un atril inclinado 45° en el borde del tablero. Toda la cara de corcho es un anclaje válido.
 - **Salida en Z7 (PS7):** zona libre de 20 × 20 cm (3 × 3 m) delante de la diana, sobre el tablero, con al menos 40 cm (6 m) hasta la bandeja de la máquina para disparar al pestillo y al hilo sin retroceder hacia el borde (G10).
-- **Tiro a la diana:** desde 7,5 m de distancia y 12,1 m por encima de la mano, hacen falta unos 16 m/s. Queda por debajo del máximo de 25 m/s (apartado 1) con tensión media-alta.
+- **Tiro a la diana:** desde 7,5 m de distancia y 12,1 m por encima de la mano, hacen falta como mínimo 16,1 m/s (16,065 exactos); se diseña con margen, en torno a 18 m/s (Codex R04). Queda por debajo del máximo de 25 m/s (apartado 1) con tensión media-alta.
 
 ## 6. Péndulo (C04, R15)
 
@@ -160,14 +160,14 @@ Posiciones a lo largo del pasillo en **metros percibidos**, con el centro de la 
 | Tapas de los cajones | Cada una, mientras está abierta |
 | Techo de la cajonera, pila de libros | Tras PS4c |
 | Pasillo de −6,5 a −4,8 (zona A) | Tras PS5 |
-| Resto del pasillo, abertura y Z6 | Tras parar el robot |
+| Franja limpia (resto del pasillo), abertura y Z6 | Tras parar el robot. Antes, pisar la franja hace que el robot se abalance (apartado 5.1) |
 | Tablero de la mesa de trabajo | Tras el salto |
 
 ### 7.2 Caídas y recuperación (R05, R06)
 
 - **Cómo se mide una caída:** por la diferencia de altura entre la superficie de la que despegas y la superficie donde aterrizas, nunca desde el punto más alto del salto. Es caída si esa diferencia supera 6,5 cm (un peldaño) o si aterrizas en una superficie no autorizada.
 - Se reaparece en el **último punto seguro conquistado**: guardado con apoyo estable y con sus requisitos cumplidos.
-- **Robot en marcha:** tocarlo o cruzar el umbral de la abertura devuelve al último punto seguro conquistado. Normalmente es PS5, pero nunca un punto que no se haya conquistado legítimamente.
+- **Robot en marcha:** pisar su franja limpia (o tocarlo) devuelve, tras su reacción, al último punto seguro conquistado. Normalmente es PS5, pero nunca un punto que no se haya conquistado legítimamente.
 - **Desde el tablero,** cualquier caída devuelve a PS7.
 - **El salto como transacción (R11):** se bloquean las entradas, fundido, traslado, se guarda PS7 y **después** se apaga el portal. Si se interrumpe (pérdida de sesión o de seguimiento) antes de guardar PS7, se vuelve a PS6 con el enlace intacto.
 

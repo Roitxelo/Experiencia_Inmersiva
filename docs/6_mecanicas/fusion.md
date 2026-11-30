@@ -159,7 +159,7 @@ Sustituye al paso "atas el hilo por el centro de una aguja", que no tenía gesto
 4. Resultado: la **aguja con hilo** en la mano de la aguja, todavía unida al ovillo. Coges el arco, la encajas y disparas al ojal.
 
 - **Sin arco:** el cabo se inspecciona pero no hay anillo (como antes: *"Atado a una aguja, podrías tirar de algo"* aparece solo con el arco montado).
-- **Si falla, cae o se lanza (decisión de Roi, 30/11/2026):** si queda cerca, se vuelve a coger sin cortar el hilo. Si queda fuera de alcance, "Cortar hilo" (menú de muñeca) la hace desaparecer y deja un cabo nuevo en el ovillo para fusionar otra. Solo existe una aguja con hilo a la vez.
+- **Si falla, cae o se lanza (decisión de Roi, 30/11/2026):** si queda cerca, se vuelve a coger sin cortar el hilo. Si queda fuera de alcance, el ovillo brilla y "Cortar hilo" (apuntando al ovillo o en el menú de muñeca) la hace desaparecer y deja un cabo nuevo en el ovillo para fusionar otra. Solo existe una aguja con hilo a la vez.
 - **Ficha del cabo (con arco):** *"Hilo del ovillo. Júntalo con una aguja y mantén las manos unidas."*
 
 ---
@@ -219,11 +219,11 @@ Roi plantea que la fusión se parezca al gesto de encajar el proyectil. Tienen e
 | Pieza | Qué hace |
 |---|---|
 | **Tabla de recetas** | Datos puros: qué pareja da qué resultado, cuánto dura y qué condición necesita. |
-| **Estado global** (por ejemplo, Zustand) | Qué objeto lleva cada mano, estado de cada objeto (clip abierto, clavo con chicle...) y progreso de la fusión. |
+| **Estado global** (por ejemplo, Zustand) | Qué objeto lleva cada mano y estado de cada instancia (por ejemplo, el clavo con chicle). Solo recibe eventos discretos: `fusionIniciada`, `fusionCancelada`, `fusionCompletada`. **El progreso no va aquí.** |
 | **Sistema de agarre** | Ya necesario para el arco: al apretar el grip, coge el objeto agarrable más cercano y lo pega a la mano. |
 | **`FusionSystem`** | Componente sin malla que en cada fotograma (`useFrame`) mide la distancia entre los puntos de unión de los dos objetos y actualiza el progreso. |
-| **`FusionFX`** | Anillo, brillo, chispas y sonido, leyendo el progreso del estado. |
-| **Hápticos** | Pulso en ambos mandos con intensidad según el progreso. |
+| **`FusionFX`** | Anillo, brillo, chispas y sonido, leyendo el progreso desde una ref (geometría creada de antemano; solo cambian uniformes). |
+| **Hápticos** | Pulso en ambos mandos con intensidad según el progreso, como mucho cada 100 ms (no uno por fotograma). |
 
 ### 8.2 Recetas como datos
 
@@ -246,33 +246,52 @@ export const RECETAS = [
 ### 8.3 Bucle de la fusión
 
 ```tsx
-// FusionSystem.tsx (esquema)
+// FusionSystem.tsx (esquema orientativo; revisado tras Codex Y02 y Gemini H05)
 const DIST_UNION = 0.10   // 10 cm entre puntos de unión
 const GRACIA = 0.3        // s que se toleran separadas
+const HAPTICO_MS = 100    // como mucho un pulso cada 100 ms
 
 export function FusionSystem() {
   const izq = useXRInputSourceState('controller', 'left')
   const der = useXRInputSourceState('controller', 'right')
+  const progreso = useRef(0)             // el progreso vive en refs, nunca en el store
   const fuera = useRef(0)
-  const a = new Vector3(), b = new Vector3()
+  const pareja = useRef<string | null>(null)
+  const ultimoPulso = useRef(0)
+  const a = useMemo(() => new Vector3(), []), b = useMemo(() => new Vector3(), [])
 
-  useFrame((_, dt) => {
-    const s = useJuego.getState()
-    const receta = buscarReceta(s.manoIzq, s.manoDer)      // null si no es pareja válida
-    if (!receta || !receta.condicion(s)) return s.setFusion(0)
+  useFrame((estado, dt) => {
+    const s = useJuego.getState()        // lectura sin suscripción: no provoca renders
+    const objI = s.instancias[s.manoIzq], objD = s.instancias[s.manoDer]
+    // buscarReceta normaliza la pareja (da igual qué mano lleve cada objeto)
+    // y devuelve objA = la instancia del primer objeto de la receta (p. ej. el clavo)
+    const r = buscarReceta(objI, objD)   // { receta, objA, objB } o null
+    const clave = r ? `${r.objA.id}+${r.objB.id}` : null
 
-    s.refs[s.manoIzq].getWorldPosition(a)                   // punto de unión de cada objeto
-    s.refs[s.manoDer].getWorldPosition(b)
+    if (clave !== pareja.current) {      // cambia la pareja: se reinician progreso y gracia
+      if (pareja.current && progreso.current > 0) s.emitir('fusionCancelada')
+      pareja.current = clave; progreso.current = 0; fuera.current = 0
+    }
+    if (!r || !r.receta.condicion(s, r.objA)) { progreso.current = 0; return }
+
+    r.objA.ref.getWorldPosition(a)       // punto de unión de cada objeto
+    r.objB.ref.getWorldPosition(b)
     const juntas = a.distanceTo(b) < DIST_UNION
 
+    if (juntas && progreso.current === 0) s.emitir('fusionIniciada')
     fuera.current = juntas ? 0 : fuera.current + dt
-    let p = s.fusion
-    if (juntas) p += dt / receta.duracion(s)
-    else if (fuera.current > GRACIA) p = Math.max(0, p - dt / 2)  // baja despacio
+    if (juntas) progreso.current += dt / r.receta.duracion(s)
+    else if (fuera.current > GRACIA) progreso.current = Math.max(0, progreso.current - dt / 2)
 
-    vibrar(izq, der, juntas ? 0.1 + 0.5 * p : 0)
-    if (p >= 1) { s.completarFusion(receta); vibrar(izq, der, 1, 200) }
-    else s.setFusion(p)
+    const ahora = estado.clock.elapsedTime * 1000
+    if (juntas && ahora - ultimoPulso.current > HAPTICO_MS) {
+      vibrar(izq, der, 0.1 + 0.5 * progreso.current); ultimoPulso.current = ahora
+    }
+    if (progreso.current >= 1) {         // cierre atómico (§7): una sola transición
+      s.completarFusion(r.receta, r.objA.id, r.objB.id)   // emite 'fusionCompletada'
+      vibrar(izq, der, 1, 200)
+      progreso.current = 0; fuera.current = 0; pareja.current = null
+    }
   })
   return null
 }
@@ -286,7 +305,7 @@ function vibrar(izq, der, intensidad, ms = 50) {
 
 `completarFusion` quita los dos objetos de las manos, pone el resultado en la mano principal, libera la otra mano (exige pulsar de nuevo), reinicia progreso y gracia, cambia el estado (por ejemplo, `tieneArco = true`) y lanza la animación final, todo en una sola transición.
 
-> **Corrección de la revisión v3 (Codex X17, R18):** el esquema anterior escribe el progreso en Zustand en cada fotograma (`s.setFusion(p)`), y eso provocaría renderizados de React continuos. En la implementación, el **progreso y la gracia van en `useRef`**, y los efectos (anillo, brillo) lo leen en `useFrame` mediante refs o uniformes, con geometría creada de antemano. Al almacén solo llegan eventos discretos: `fusionIniciada`, `fusionCancelada` y `fusionCompletada`. Además, `tieneChicle` es una propiedad de la **instancia** del clavo, no del jugador (Gemini G06).
+> **Corrección de la revisión v3 (Codex X17, R18; esquema reescrito tras Codex Y02 y Gemini H05):** una versión anterior escribía el progreso en Zustand en cada fotograma, lo que provocaría renderizados de React continuos. Ahora, el **progreso y la gracia van en `useRef`**, y los efectos (anillo, brillo) lo leen en `useFrame` mediante refs o uniformes, con geometría creada de antemano. Al almacén solo llegan eventos discretos: `fusionIniciada`, `fusionCancelada` y `fusionCompletada`. Además, `tieneChicle` es una propiedad de la **instancia** del clavo, no del jugador (Gemini G06).
 
 ### 8.4 Efectos visuales y sonido
 
@@ -332,7 +351,7 @@ Roi lo plantea como última consideración. Opciones de menor a mayor alcance:
 4. **Duraciones:** arco 3 s, aguja con hilo 2 s, clavo-canica 2 s y luego 1 s.
 5. **Lanzar otros objetos:** sí a lanzar a mano (9.1), sin resolver puzles, y sí a la aguja con hilo como fusión (9.3).
 
-**Recuperación (decisiones de Roi tras la revisión de la v3):** el clavo-canica recuperado vuelve como canica suelta. Para la aguja con hilo perdida existe "Cortar hilo". El arco solo se enfunda si se suelta cerca de la cadera.
+**Recuperación (decisiones de Roi tras la revisión de la v3):** el clavo-canica recuperado vuelve como canica suelta. Para la aguja con hilo perdida existe "Cortar hilo", apuntando al ovillo o en el menú de muñeca. El arco solo se enfunda si se suelta cerca de la cadera.
 
 Aplicado en la v3: [flujo](../5_correcciones/11_flujo_v3.md), [guía](../5_correcciones/12_guia_objetos_v3.md) y [controles](../5_correcciones/14_controles_confort_interfaz_v3.md).
 

@@ -57,7 +57,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Uso:** la disparas al **ojal** del cartón. Al tensarse el hilo, gira y se traba de través. Después **agarras el hilo y tiras** con un gesto firme (umbral de gesto, sin física de cuerda).
 - **Ficha:** *"Aguja con hilo. Pásala por un ojal y tira."*
 - **Una sola a la vez:** mientras exista, el ovillo no ofrece otro cabo. No cuenta para el límite de 24 proyectiles.
-- **Si fallas o la lanzas (decisión de Roi):** si queda **cerca**, la vuelves a coger sin cortar el hilo. Si queda **fuera de alcance**, "Cortar hilo" (menú de muñeca) la hace desaparecer y deja un cabo nuevo en el ovillo para fusionar otra aguja (2 s). Si sueltas el hilo durante el tirón, queda colgando para retomarlo. Al formarse la rampa, desaparece.
+- **Si fallas o la lanzas (decisión de Roi):** si queda **cerca**, la vuelves a coger sin cortar el hilo. Si queda **fuera de alcance**, el ovillo brilla y "Cortar hilo" (apuntando al ovillo con el gatillo, o en el menú de muñeca) la hace desaparecer y deja un cabo nuevo en el ovillo para fusionar otra aguja (2 s). Si sueltas el hilo durante el tirón, queda colgando para retomarlo. Al formarse la rampa, desaparece.
 
 ### Clavos
 - **Qué son:** clavos de la bolsa, como estacas.
@@ -72,7 +72,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Montaje (toque + fusión):** con el arco colgado, tocas el paquete de chicles con un clavo y le queda una bolita rosa en la cabeza. Con la otra mano coges una canica del cinto, juntas las manos y mantienes **2 s** la primera vez y **1 s** las siguientes: el chicle envuelve la canica. El clavo-canica aparece en la mano del clavo, se encaja como cualquier proyectil y vuela como **un solo objeto** (licencia de juego). Si lo sueltas sin dispararlo, sigue montado.
 - **Uso:** uno a la **pata de madera** de la mesa y otro a la **diana**, en cualquier orden. Con los dos se enlazan y caminas hacia el disco de la pata.
 - **Ficha:** *"Canicas enlazadas. Junta una con un clavo con chicle y dispáralas a una pata de la mesa y a la diana de arriba. Con una abajo y otra arriba, se abre un paso."*
-- **Dónde se anclan:** abajo, solo en la **franja de veta clara** de las patas (de 0,3 a 1,2 m percibidos), y el disco aparece apoyado en el suelo. Arriba, en toda la cara de la diana.
+- **Dónde se anclan:** abajo, en **cualquier punto de una pata** hasta 1,8 m percibidos (la pata se resalta al apuntarla con un clavo-canica), y el disco aparece apoyado en el suelo bajo el impacto. Arriba, en toda la cara de la diana.
 - **Si fallas (decisión de Roi):** si un clavo-canica no se ancla, se lanza a mano o se retira con "Recoger canicas", **el clavo se descarta y vuelve la canica suelta** al cinto (a los 2 s si cayó). Hay que fusionarla otra vez (1 s). Si se suelta sin disparar y queda al alcance, sigue montado. Si quedan en el mismo nivel: *"Necesitas una canica en la pata y otra en la diana."* "Recoger canicas" cancela también las que están en vuelo, y nunca hay más de dos canicas. El salto guarda PS7 y después apaga el portal. Si se interrumpe antes, vuelves a PS6 con el enlace intacto.
 
 ---
@@ -107,9 +107,9 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Ficha (cajón):** *"Cajón de presión. Se abre al empujarlo."*
 
 ### Robot aspirador y base de carga
-- **Zona 5.** Patrulla un pasillo de su mismo ancho, de A a B (delante de la abertura a Z6). No se puede rodear ni saltar. Deja una franja limpia. Su base de carga, quieta, lleva la pegatina.
+- **Zona 5.** Patrulla un pasillo de su mismo ancho, yendo y viniendo alrededor de la abertura a Z6 (B); A, al pie de la pila de libros, queda fuera de su alcance. No se puede rodear ni saltar. Deja una franja limpia. Su base de carga, quieta, lleva la pegatina.
 - **Solución:** clavo al **OFF** (modo descontrolado, recorrido alargado hasta la botella) → aguja a la botella → charco → cortocircuito **más allá de la abertura**, que queda libre. La canica 1 sale despedida **hacia la abertura**, al alcance del jugador. El charco se puede pisar.
-- **No se puede colar nadie:** en patrulla normal el robot tapa siempre la abertura. En modo descontrolado, cruzar su umbral cuenta como ser alcanzado.
+- **No se puede colar nadie:** pisar su franja limpia mientras funciona (en cualquier modo) hace que se gire, pite con luz roja y se abalance; se vuelve a lo alto de la cajonera.
 - **Ficha:** *"Robot aspirador. Botón OFF arriba. ¡No usar sobre superficies mojadas!"*
 - **Si fallas:** si te toca en marcha, vuelves al último punto seguro conquistado (lo alto de la cajonera).
 
