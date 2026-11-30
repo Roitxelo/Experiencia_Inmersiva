@@ -532,3 +532,5 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 
 **Pendiente:** fase 0 en las Quest 3 (salto y separaciones, velocidad hasta la diana, fusión, arco, clavo-canica, lanzar a mano, CPU/GPU) y cierre de la v3 por Roi. Fuera del flujo: investigación e idioma. No se ha modificado la v2 (01–09) ni `docs/3_diseno/`.
 
+**Nota (30/11/2026):** `docs/3_diseno/` sigue con la versión 1. Se le añade un aviso de que está desactualizada y se actualiza `docs/README.md`. La v3 se promoverá a `docs/3_diseno/` cuando Roi la cierre, tras la siguiente ronda de revisión.
+

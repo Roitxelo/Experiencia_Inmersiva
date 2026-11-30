@@ -1,5 +1,7 @@
 # Guía de objetos
 
+> ⚠️ **Desactualizado (30/11/2026).** Este documento es la versión 1, cerrada el 27/11/2026. Tras tres rondas de revisión, la versión en curso es la **v3** de [`docs/5_correcciones/`](../5_correcciones/README.md): [guía v3](../5_correcciones/12_guia_objetos_v3.md). Esta carpeta se actualizará cuando Roi cierre la v3; entonces este archivo pasará a `docs/4_historico/`.
+
 **Complementa a:** [Flujo definitivo](flujo_definitivo.md)
 **Fecha:** 27/11/2026 · **Estado:** definitivo (diseño). Los textos de las fichas son provisionales y se ajustarán al probarlos en las Quest 3.
 

@@ -1,5 +1,7 @@
 # Flujo definitivo del juego
 
+> ⚠️ **Desactualizado (30/11/2026).** Este documento es la versión 1, cerrada el 27/11/2026. Tras tres rondas de revisión, la versión en curso es la **v3** de [`docs/5_correcciones/`](../5_correcciones/README.md): [flujo v3](../5_correcciones/11_flujo_v3.md). Esta carpeta se actualizará cuando Roi cierre la v3; entonces este archivo pasará a `docs/4_historico/`.
+
 **Proyecto:** Experiencia inmersiva · Meta Quest 3 · WebXR + React
 **Fecha de cierre:** 27/11/2026
 **Estado:** **definitivo** (cerrado por Roi). Cualquier cambio posterior se registrará en `MEMORIA.md` y en este documento.
