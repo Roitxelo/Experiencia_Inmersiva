@@ -43,6 +43,9 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 29 | 30/11/2026 | Unión de las revisiones de la v3 (Gemini y Codex) y aplicación con las decisiones de Roi | `docs/5_correcciones/17_revision_v3_unificada.md`, 10–14, `docs/6_mecanicas/fusion.md` |
 | 30 | 30/11/2026 | Tercera revisión, decisiones finales, v3 congelada y reorganización de la documentación | `docs/3_diseno/`, `docs/4_historico/`, `README.md`, `docs/README.md` |
 | 31 | 30/11/2026 | Instrucciones para agentes y reparto del trabajo | `AGENTS.md`, `CLAUDE.md`, `README.md` |
+| 32 | 30/11/2026 | Archivo de la auditoría de cierre y propuesta de organización para la producción | `docs/4_historico/5_revision_3_cierre/21_auditoria_cierre_y_propuesta_produccion_codex.md`, índice histórico |
+| 33 | 30/11/2026 | Unificación de las propuestas de Claude y Codex en un plan hasta la entrega | `docs/5_produccion/plan_comun.md`, índice de producción, `docs/README.md` |
+| 34 | 30/11/2026 | Aprobación del plan común hasta la entrega | `docs/5_produccion/plan_comun.md`, `docs/5_produccion/README.md`, `docs/README.md` |
 
 ---
 
@@ -597,3 +600,45 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **Concreciones de Claude:** un solo `AGENTS.md` por ahora; cuando exista `app/`, tendrá el suyo con los comandos. No abrir muchos agentes en paralelo: hoy solo son independientes la fase 0 y la lista de modelos 3D.
 
 **Pendiente:** fase 0 en las Quest 3, lista de modelos 3D, investigación con palabras de Roi e idioma de la entrega.
+
+---
+
+## Entrada 32 · 30/11/2026 · Informe descargable de cierre y propuesta de producción
+
+**Participan:** Roi + Codex
+
+**Trabajo realizado:** tras la auditoría de estado entregada por chat, Roi pide guardarla en Markdown y ampliar el análisis de la nueva estructura, AGENTS y CLAUDE, con propuestas de archivos y flujos para la siguiente etapa. Se guarda `docs/4_historico/5_revision_3_cierre/21_auditoria_cierre_y_propuesta_produccion_codex.md` y se enlaza desde el índice histórico. El informe recoge los hallazgos K01–K11, distingue el cierre documental de la entrega completa del enunciado y explica dónde se organiza cada tipo de información. Se releen las instrucciones y el estado actual del repositorio. No se aplican los hallazgos ni se cambia el diseño, AGENTS o CLAUDE.
+
+**Decisiones de Roi:** pide el informe descargable y propuestas para organizar el trabajo posterior al cierre del flujo. No se registran decisiones nuevas sobre el juego ni aprobación de la estructura detallada propuesta.
+
+**Concreciones de Codex:** el informe se archiva junto al cierre de la tercera revisión. Se propone desarrollar las ubicaciones ya decididas (`app/` y `docs/5_produccion/`) con instrucciones técnicas de la aplicación, estado de tareas, resultados de fase 0, mapa medido, inventario de recursos y licencias, integración por zonas, pruebas y entrega. Son propuestas documentadas, todavía sin aplicar. Se recomienda comenzar por el prototipo mínimo en Quest 3 y el inventario de recursos.
+
+**Pendiente:** revisar la propuesta con Roi; encargar la fase 0 y la lista de recursos; realizar la limpieza documental de la auditoría si se solicita; investigación con palabras de Roi e idioma de entrega. El commit `826cc9b` sigue por delante de la referencia local de `origin/main`. Esta entrega se guarda en archivos locales, sin commit ni push.
+
+---
+
+## Entrada 33 · 30/11/2026 · Propuesta común de pasos hasta la entrega
+
+**Participan:** Roi + Codex, con la propuesta de Claude enviada por Roi.
+
+**Trabajo realizado:** Roi comparte los nueve pasos de Claude para cerrar una secuencia común con la propuesta anterior de Codex. Se guarda `docs/5_produccion/plan_comun.md`, se crea el índice de esa carpeta en la ubicación ya decidida y se enlaza desde `docs/README.md`. La secuencia cubre cierre documental, mínimo en visor, bancos de fase 0, inventario de recursos en paralelo, mapa en gris, integración por zonas, acabado visual y sonoro, pruebas completas y entrega. Se mantienen los criterios de prueba y las decisiones del diseño vigente.
+
+**Decisiones de Roi:** solicita unificar las propuestas. Todavía no consta el visto bueno al plan común, la ejecución del cierre ni una autorización de push.
+
+**Concreciones de Codex:** se distingue rendimiento inicial y rendimiento con el taller completo; el acabado de recursos acompaña a las zonas que ya funcionan; se separan los ajustes técnicos medidos de los cambios de experiencia que debe decidir Roi. Se conserva el hito propuesto por Claude de disponer del mínimo del enunciado antes de Navidad y la elección del alojamiento HTTPS en ese primer prototipo.
+
+**Pendiente:** visto bueno de Roi al plan y ejecución del primer paso; confirmación de la fecha exacta de entrega de enero. No se aplica la limpieza de la auditoría, no se modifica el diseño ni se crea `app/`. Los cambios de esta tarea quedan en archivos locales, sin commit ni push.
+
+---
+
+## Entrada 34 · 30/11/2026 · Aprobación del plan común hasta la entrega
+
+**Participan:** Roi + Claude
+
+**Trabajo realizado:** Claude compara `docs/5_produccion/plan_comun.md` (entrada 33) con su secuencia de nueve pasos. Coinciden en el orden, las dependencias, el trabajo en paralelo del inventario de recursos y el hito de tener el mínimo del enunciado antes de Navidad. Lo que añade Codex (rendimiento inicial y con el taller completo, entornos de prueba separados, ajustes técnicos frente a cambios de experiencia y confirmar la fecha exacta de entrega) mejora la propuesta sin contradecir el diseño. Se marca el plan como aprobado en el propio plan, en `docs/5_produccion/README.md` y en `docs/README.md`.
+
+**Decisiones de Roi:** "Compara en producción el archivo de plan_comun, aceptalo si te parece bien." El plan común pasa a ser el plan de trabajo del proyecto.
+
+**Concreciones de Claude:** ninguna sobre el contenido del plan; solo cambia su estado.
+
+**Pendiente:** paso 1 del plan (limpieza de la auditoría K01–K06 y A04–A09, cierre en MEMORIA y push cuando Roi lo pida); confirmar la fecha exacta de entrega de enero; investigación con palabras de Roi e idioma de la entrega.

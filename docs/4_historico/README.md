@@ -62,3 +62,4 @@ Los archivos 11–14 (flujo, guía, cotas y controles de la v3) son hoy los docu
 | 18 | [informe_codex_v3_r2](5_revision_3_cierre/18_informe_codex_v3_r2.md) | Codex (Y01–Y12) |
 | 19 | [analisis_ronda3](5_revision_3_cierre/19_analisis_ronda3.md) | Análisis de Claude: qué aportan las revisiones y origen de cada cambio respecto a la v1 |
 | 20 | [informe_gemini_v3_r2](5_revision_3_cierre/20_informe_gemini_v3_r2.md) | Gemini (H01–H07) |
+| 21 | [auditoria_cierre_y_propuesta_produccion_codex](5_revision_3_cierre/21_auditoria_cierre_y_propuesta_produccion_codex.md) | Auditoría de estado de la Parte 1 y propuesta de organización de la producción, sin cambios de diseño |
