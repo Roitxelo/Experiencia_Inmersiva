@@ -11,7 +11,8 @@ Despiertas diminuto en el taller de un inventor. Con un arco hecho de un clip y 
 ## Estado
 
 - **Diseño: versión 3, congelada el 30/11/2026**, tras tres rondas de revisión de Gemini y Codex. Está en [`docs/3_diseno/`](docs/3_diseno/README.md).
-- **Siguiente fase:** prueba técnica en el visor (fase 0), mapa con medidas, lista de modelos 3D y guion técnico.
+- **Aplicación mínima:** escena WebXR con tres objetos probada por Roi en las Quest 3. [Acceso HTTPS y evidencia](docs/5_produccion/alojamiento_https.md).
+- **Siguiente fase:** bancos de prueba de la fase 0, mapa con medidas, lista de modelos 3D y guion técnico.
 
 ## Índice
 
@@ -31,7 +32,7 @@ Despiertas diminuto en el taller de un inventor. Con un arco hecho de un clip y 
 | Registro paso a paso | [`MEMORIA.md`](MEMORIA.md) |
 | Instrucciones para agentes | [`AGENTS.md`](AGENTS.md) |
 
-Código y recursos: se incorporarán en la fase de desarrollo.
+Código de la aplicación: [`app/`](app/). Los recursos definitivos se incorporarán en la fase de desarrollo.
 
 ## Forma de trabajo
 

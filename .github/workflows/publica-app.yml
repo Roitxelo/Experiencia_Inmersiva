@@ -1,0 +1,46 @@
+name: Publica la aplicación en GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - name: Obtener el código
+        uses: actions/checkout@v6
+      - name: Preparar Node 24
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Preparar GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Instalar dependencias
+        working-directory: app
+        run: npm ci
+      - name: Compilar con la ruta de GitHub Pages
+        working-directory: app
+        run: npm run build:pages
+      - name: Subir la compilación
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: app/dist
+      - name: Publicar
+        id: despliegue
+        uses: actions/deploy-pages@v4

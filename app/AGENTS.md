@@ -18,8 +18,13 @@ Experiencia VR para el navegador de las **Meta Quest 3**: WebXR con React Three 
 | Desarrollo con HTTPS en la red local | `cd app && npm run dev` (puerto 5173, `--host 0.0.0.0`) |
 | Compilar para la entrega | `cd app && npm run build` |
 | Probar la compilación | `cd app && npm run preview` (puerto 4173) |
+| Compilar para GitHub Pages | `cd app && npm run build:pages` (ruta `/Experiencia_Inmersiva/`) |
 
 **Abrir en las Quest 3 (desarrollo):** Mac y gafas en la misma wifi → ejecutar `npm run dev` en `app/` → en el navegador de las gafas, `https://192.168.1.155:5173/?escena=minimo` (IP local del Mac comprobada el 30/11/2026; si cambia, usar la dirección `Network` que muestra Vite) → aceptar el aviso del certificado local generado por `@vitejs/plugin-basic-ssl` → "Entrar en VR".
+
+**Demostración local de la compilación:** ejecutar `npm run build` y después `npm run preview` en `app/`. En las Quest 3, abrir la dirección `Network` que muestre Vite (HTTPS, puerto 4173; la IP puede cambiar), aceptar el certificado local y entrar en VR. Mac y gafas deben estar en la misma red con comunicación entre dispositivos. El servidor debe seguir abierto durante la prueba.
+
+**Enlace de entrega:** `https://roitxelo.github.io/Experiencia_Inmersiva/` cuando GitHub Pages esté habilitado y la acción `Publica la aplicación en GitHub Pages` termine correctamente. El flujo compila `app/` con la ruta base del proyecto y publica solo `app/dist`. Comprobar el enlace en las Quest 3 antes de darlo por validado.
 
 **Emulador en escritorio:** `@react-three/xr` 6 trae un emulador de visor y mandos en `localhost`. Sirve para depurar, no para medir: lo que se mide va en las Quest 3.
 
@@ -78,7 +83,7 @@ app/
 Alcance (plan común, paso 2; flujo §9):
 - Pantalla de inicio 2D con comprobación de `immersive-vr` y botón **Entrar en VR** (04 §5).
 - Escena `minimo` con los tres objetos de Z0: **acerico, goma elástica y clip**, en gris y con tamaños aproximados a su escala.
-- **Selección con respuesta visual:** resalte al apuntar con el rayo (04 §1, gatillo) y **agarre** con el grip, que pega el objeto a la mano y lo suelta al soltar.
+- **Selección con respuesta visual:** resalte al apuntar con el rayo y **agarre con el gatillo** de la mano que apunta; el objeto sigue esa mano mientras el gatillo está pulsado y cae al soltarlo. Roi cambió este control durante la prueba del 30/11/2026. La escena permite un objeto por mano y un alcance de agarre por rayo de 5 m. La documentación general de controles aún debe incorporar esta decisión antes de integrar Z0.
 - Funciona con los dos mandos.
 
 Fuera del paso 2 (llega en el 3 o después): caminar, saltar, fusión, arco, fichas de inspección, menú de muñeca, lanzar a mano.
