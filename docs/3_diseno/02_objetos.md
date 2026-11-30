@@ -3,7 +3,7 @@
 **Versión:** 3 · **congelada el 30/11/2026** · vigente. **Historial:** las versiones anteriores y las revisiones están en [`4_historico`](../4_historico/README.md).  
 **Documentos del diseño:** [flujo](01_flujo.md) · [objetos](02_objetos.md) · [cotas y mapa](03_cotas_y_mapa.md) · [controles e interfaz](04_controles_e_interfaz.md) · [fusión](05_fusion.md) · [decisiones](06_decisiones.md) · [implementación y fase 0](07_implementacion_fase0.md) · [índice](README.md)
 
-Escala, medidas y física en [cotas y mapa](03_cotas_y_mapa.md). Marcas: 👤 decisión de Roi. Las fusiones siguen las decisiones de Roi del 30/11/2026 en [fusión](05_fusion.md): un objeto en cada mano, juntar y mantener.
+Escala, medidas y física en [cotas y mapa](03_cotas_y_mapa.md). Las fusiones siguen las decisiones de Roi del 30/11/2026 en [fusión](05_fusion.md): un objeto en cada mano, juntar y mantener.
 
 ---
 

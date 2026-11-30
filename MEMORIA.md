@@ -46,6 +46,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 32 | 30/11/2026 | Archivo de la auditoría de cierre y propuesta de organización para la producción | `docs/4_historico/5_revision_3_cierre/21_auditoria_cierre_y_propuesta_produccion_codex.md`, índice histórico |
 | 33 | 30/11/2026 | Unificación de las propuestas de Claude y Codex en un plan hasta la entrega | `docs/5_produccion/plan_comun.md`, índice de producción, `docs/README.md` |
 | 34 | 30/11/2026 | Aprobación del plan común hasta la entrega | `docs/5_produccion/plan_comun.md`, `docs/5_produccion/README.md`, `docs/README.md` |
+| 35 | 30/11/2026 | Cierre de la etapa de concepto y diseño: limpieza de las auditorías | `docs/3_diseno/01`, `02`, `03`, `05`, `06`, `AGENTS.md`, `docs/4_historico/4_revision_2_v3/15_informe_codex_v3.md` |
 
 ---
 
@@ -642,3 +643,28 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **Concreciones de Claude:** ninguna sobre el contenido del plan; solo cambia su estado.
 
 **Pendiente:** paso 1 del plan (limpieza de la auditoría K01–K06 y A04–A09, cierre en MEMORIA y push cuando Roi lo pida); confirmar la fecha exacta de entrega de enero; investigación con palabras de Roi e idioma de la entrega.
+
+---
+
+## Entrada 35 · 30/11/2026 · Cierre de la etapa de concepto y diseño
+
+**Participan:** Roi + Claude (con la auditoría de Codex, entrada 32)
+
+**Contexto:** paso 1 del [plan común](docs/5_produccion/plan_comun.md). Claude y Codex auditaron por separado el estado del repositorio y llegaron al mismo veredicto: "cerrable con ajustes". La auditoría de Claude no se guardó en el repositorio; sus hallazgos (A01–A14) se resumen aquí.
+
+**Trabajo realizado:** limpieza de texto, sin cambiar ninguna decisión ni ninguna cifra:
+- `01_flujo.md`: el anclaje en la pata dice "hasta 1,8 m percibidos", no "hasta la altura de tus ojos" (los ojos están a 1,65 m) (K01); el resumen del inventario recoge todos los estados del clavo-canica, como en 04 (K02); el esquema dice "franja limpia" en lugar de "robot tapa B" (K03); el enlace "[14]" pasa a "controles" (K04); §8 recuerda que el objetivo es 10–12 min (decisión 6) y que la tabla de 10–14 es una estimación (A04).
+- `03_cotas_y_mapa.md`: quitada la referencia a la altura de los ojos junto a 1,8 m (K01).
+- `02_objetos.md`: quitada la marca 👤, que no se usaba y tenía otro significado que en 01 (A07).
+- `05_fusion.md`: "nuestras recetas" (son tres), menciones a la v2 en pasado, nombre actual de controles, la recomendación del §9 marcada como superada por el §10, y fuentes caducadas señaladas (K04, K05).
+- `06_decisiones.md`: una línea que remite las decisiones de organización a `AGENTS.md` y a la entrada 31 (A09).
+- `AGENTS.md`: los valores ajustables son los que se prueban en `07` §2, en lugar de "los marcados 🧪" (A07), y se aclara que los códigos entre paréntesis son trazabilidad (A08).
+- `15_informe_codex_v3.md` (histórico): las seis referencias finales apuntan a las rutas actuales (K06).
+- Se borran `.git/stale-HEAD-lock` y `.git/stale-maintenance-lock`, que estaban vacíos (A02).
+- Comprobación final: 346 enlaces locales, ninguno roto, y ninguna ancla rota en el diseño vigente.
+
+**Decisiones de Roi:** "Completa el paso 1 sí." Se da por cerrada la etapa de concepto y diseño y se autoriza el push.
+
+**Concreciones de Claude:** son correcciones de redacción y enlaces, así que no generan ninguna fila nueva en `06_decisiones.md`. La carpeta que contiene el repositorio se deja como está, con su Git vacío y el `.zip` (A03, K09): no forman parte del proyecto.
+
+**Pendiente:** paso 2 del plan (mínimo del enunciado en las Quest 3 y alojamiento HTTPS); paso 4 en paralelo (inventario de recursos); confirmar la fecha exacta de entrega de enero; investigación con palabras de Roi e idioma de la entrega.

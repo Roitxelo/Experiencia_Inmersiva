@@ -8,6 +8,8 @@ Todas las decisiones de diseño que ha tomado Roi, en orden cronológico, con la
 
 Las concreciones de detalle que añadieron Claude o Codex para cumplir estas decisiones (cotas, reglas de recuperación, estados) están en los documentos del diseño. Su origen se explica en el [análisis de la ronda 3](../4_historico/5_revision_3_cierre/19_analisis_ronda3.md), §2.
 
+Las decisiones de organización del trabajo (código en `app/`, producción en `docs/5_produccion/`, código en castellano, agentes dentro del repositorio) están en `AGENTS.md` y en la entrada 31 de `MEMORIA.md`.
+
 ## 1. Concepto (26/11/2026)
 
 | # | Decisión | Estado | MEMORIA |

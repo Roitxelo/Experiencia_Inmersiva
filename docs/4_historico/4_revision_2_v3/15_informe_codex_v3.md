@@ -35,9 +35,11 @@ Las preguntas que requieren al diseñador son:
 3. **Plomada al llegar al botón:** ¿aceptas un asentamiento final controlado para asegurar el segundo de apoyo, conservando el balanceo y corte previos?
 4. **Acceso anticipado a Z6:** el flujo permite colarse durante el modo descontrolado. ¿Debe poderse recoger y preparar la canica 2 antes de detener al robot, o solo explorar esa zona? Actualmente no se fija ese límite.
 
-[10]: /Users/roibl/Desktop/PROYECTOS/EXPERIENCIA_INMERSIVA/Experiencia_Inmersiva/docs/5_correcciones/10_lista_unificada_v3.md
-[11]: /Users/roibl/Desktop/PROYECTOS/EXPERIENCIA_INMERSIVA/Experiencia_Inmersiva/docs/5_correcciones/11_flujo_v3.md
-[12]: /Users/roibl/Desktop/PROYECTOS/EXPERIENCIA_INMERSIVA/Experiencia_Inmersiva/docs/5_correcciones/12_guia_objetos_v3.md
-[13]: /Users/roibl/Desktop/PROYECTOS/EXPERIENCIA_INMERSIVA/Experiencia_Inmersiva/docs/5_correcciones/13_cotas_y_mapa_v3.md
-[14]: /Users/roibl/Desktop/PROYECTOS/EXPERIENCIA_INMERSIVA/Experiencia_Inmersiva/docs/5_correcciones/14_controles_confort_interfaz_v3.md
-[F]: /Users/roibl/Desktop/PROYECTOS/EXPERIENCIA_INMERSIVA/Experiencia_Inmersiva/docs/6_mecanicas/fusion.md
+[10]: 10_lista_unificada_v3.md
+[11]: ../../3_diseno/01_flujo.md
+[12]: ../../3_diseno/02_objetos.md
+[13]: ../../3_diseno/03_cotas_y_mapa.md
+[14]: ../../3_diseno/04_controles_e_interfaz.md
+[F]: ../../3_diseno/05_fusion.md
+
+<!-- Enlaces actualizados el 30/11/2026 tras la reorganización (MEMORIA 35): 11–14 y fusion.md son hoy los documentos 01–05 de docs/3_diseno. -->

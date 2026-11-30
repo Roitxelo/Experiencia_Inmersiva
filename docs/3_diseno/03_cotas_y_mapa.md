@@ -125,7 +125,7 @@ Posiciones a lo largo del pasillo en **metros percibidos**, con el centro de la 
 ### 5.2 Base de la mesa y tablero (R11, R12)
 
 - **Z6:** al menos 60 × 60 cm (9 × 9 m) libres delante de la mesa, para disparar a la diana desde ≥ 50 cm (7,5 m).
-- **Anclaje inferior (decisión de Roi, 30/11/2026):** en **cualquier punto de las patas desde el suelo hasta 12 cm** (1,8 m, la altura de los ojos). La pata se resalta suavemente al apuntarla con un clavo-canica. Al anclarse, el disco del portal (Ø 2,2 m, vertical) aparece **apoyado en el suelo** delante de la pata, bajo el punto de impacto, con ≥ 1 m libre delante. Una canica clavada por encima de 12 cm o fuera de las patas no se ancla y vuelve al cinto.
+- **Anclaje inferior (decisión de Roi, 30/11/2026):** en **cualquier punto de las patas desde el suelo hasta 12 cm** (1,8 m). La pata se resalta suavemente al apuntarla con un clavo-canica. Al anclarse, el disco del portal (Ø 2,2 m, vertical) aparece **apoyado en el suelo** delante de la pata, bajo el punto de impacto, con ≥ 1 m libre delante. Una canica clavada por encima de 12 cm o fuera de las patas no se ancla y vuelve al cinto.
 - **Diana:** Ø 20 cm (3 m) en un atril inclinado 45° en el borde del tablero. Toda la cara de corcho es un anclaje válido.
 - **Salida en Z7 (PS7):** zona libre de 20 × 20 cm (3 × 3 m) delante de la diana, sobre el tablero, con al menos 40 cm (6 m) hasta la bandeja de la máquina para disparar al pestillo y al hilo sin retroceder hacia el borde (G10).
 - **Tiro a la diana:** desde 7,5 m de distancia y 12,1 m por encima de la mano, hacen falta como mínimo 16,1 m/s (16,065 exactos); se diseña con margen, en torno a 18 m/s (Codex R04). Queda por debajo del máximo de 25 m/s (apartado 1) con tensión media-alta.

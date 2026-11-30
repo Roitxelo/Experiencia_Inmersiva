@@ -19,14 +19,14 @@ Instrucciones para cualquier agente (Codex, Claude Code u otro) que trabaje en e
 | `docs/3_diseno/06_decisiones.md` | Las 37 decisiones de Roi |
 | `docs/3_diseno/07_implementacion_fase0.md` | Reglas técnicas y pruebas en el visor |
 | `MEMORIA.md` | Registro del trabajo. Para ponerte al día basta con la **última entrada** |
-| `docs/4_historico/` | **No es vigente. No lo leas** salvo para explicar de dónde viene algo (memoria, presentación). Nunca saques de ahí una regla |
+| `docs/4_historico/` | Los códigos entre paréntesis del diseño (C05, R03, Y06…) son trazabilidad: no hace falta abrir el histórico para trabajar. **No es vigente. No lo leas** salvo para explicar de dónde viene algo (memoria, presentación). Nunca saques de ahí una regla |
 
 ## 3. Reglas de diseño (las más importantes)
 
 1. **No inventes.** Nada de mecánicas, objetos, reglas, zonas, controles, ayudas ni "mejoras" que no estén en `docs/3_diseno/`. Tampoco reglas nuevas para cerrar huecos: en este proyecto cada regla añadida por un agente generó problemas nuevos (MEMORIA 16 y 30).
 2. **Si el diseño no cubre un caso o no funciona en el visor:** para, explica el problema y da a Roi 2–3 opciones con una recomendada. Mientras tanto, haz solo lo que el documento sí dice.
 3. **Las decisiones de `06_decisiones.md` no se reabren** salvo que Roi lo pida.
-4. **Concreciones técnicas:** puedes decidir lo que no cambia lo que vive el jugador (nombres, estructura del código, cómo se implementa algo) y ajustar los valores marcados 🧪 con lo medido en la fase 0. Dilo siempre como "concreción de <agente>", separado de las decisiones de Roi.
+4. **Concreciones técnicas:** puedes decidir lo que no cambia lo que vive el jugador (nombres, estructura del código, cómo se implementa algo) y ajustar con lo medido en la fase 0 los valores que se prueban en `07_implementacion_fase0.md` §2. Dilo siempre como "concreción de <agente>", separado de las decisiones de Roi.
 5. **Se acabaron las revisiones en papel** (decisión 37). No escribas informes de coherencia ni auditorías del diseño salvo que Roi lo pida. Lo que quede se comprueba en las Quest 3.
 6. `docs/3_diseno/` solo cambia con una decisión de Roi. Cuando cambie: nueva fila en `06_decisiones.md` y entrada en `MEMORIA.md`.
 

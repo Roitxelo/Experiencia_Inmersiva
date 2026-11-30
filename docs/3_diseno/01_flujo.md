@@ -47,10 +47,10 @@ Para llegar a ella fabricarás un **arco** fusionando lo que encuentres en el su
 ### 3.2 Movimiento
 - **Caminar** con el joystick izquierdo, **girar por pasos** con el derecho y **saltar** con A. El salto es fijo: 1,0 m de altura y 1,8 m de alcance percibidos (C05).
 - **No hay teletransporte** hasta enlazar las dos canicas.
-- Viñeta y giro por pasos por defecto. Saltos asistidos, giro suave y modo sentado como opciones ([14](04_controles_e_interfaz.md)). 🧪
+- Viñeta y giro por pasos por defecto. Saltos asistidos, giro suave y modo sentado como opciones ([controles](04_controles_e_interfaz.md)). 🧪
 
 ### 3.3 Inventario
-- **Munición ilimitada** en un **carcaj** detrás del hombro. **X** elige el tipo del siguiente proyectil. Como máximo hay 24 proyectiles visibles a la vez, y los antiguos se desvanecen (C17). El clavo-canica anclado y la aguja con hilo nunca se reciclan mientras estén activos (R10).
+- **Munición ilimitada** en un **carcaj** detrás del hombro. **X** elige el tipo del siguiente proyectil. Como máximo hay 24 proyectiles visibles a la vez, y los antiguos se desvanecen (C17). El clavo-canica (en la mano, en vuelo, en el suelo o anclado) y la aguja con hilo nunca se reciclan mientras existan (R10).
 - **Velocidad de disparo:** de 8 a 25 m/s percibidos según la tensión, con trayectoria parabólica (R04).
 - **Cinto:** el arco, y las canicas en una bolsita. El arco **se enfunda al soltarlo cerca de la cadera**. Soltado en otro sitio, cae y vuelve al cinto a los 2 s (decisión de Roi); si lo vuelves a coger antes, no vuelve. **La primera vez que sostienes el arco**, una silueta discreta en la cadera enseña dónde se enfunda (Gemini H04).
 - **Menú de muñeca (Y):** libreta, "Recoger canicas" (solo antes del salto), "Cortar hilo" (solo mientras la aguja con hilo está fuera de alcance; también apuntando al ovillo, que brilla) y "Volver al último punto seguro".
@@ -94,7 +94,7 @@ SUELO (rincón, muros 9 cm)    MESA BAJA (25)                      CAJONERA
                                                                                           |
                                                                         (pila de libros, cara del pasillo)
                                                                                           v
-MESA DE TRABAJO (90)                          ABERTURA       PASILLO  A ···· [robot tapa B] ···· charco (botella)
+MESA DE TRABAJO (90)                          ABERTURA       PASILLO  A ··· [robot: franja limpia] ··· charco (botella)
 [7 Máquina y plomada] <== portal == [6 Base de la mesa] <──── B      [5 Robot: patrulla delante de B; descontrolado hasta el charco]
 ```
 
@@ -159,7 +159,7 @@ Medidas y reglas de conexión en [cotas y mapa](03_cotas_y_mapa.md).
 1. Cruzas la abertura (PS6). Del canto de la mesa cuelga una **bandejita** con la **canica 2**, sobre una esponja. Junto a una pata hay un **paquete de chicles**. Arriba, en un **atril inclinado 45°** en el borde del tablero, una **diana de corcho** te mira (C10).
 2. **Aguja al hilo de la bandejita:** la canica 2 cae en la esponja y la **recoges**.
 3. **Montas el clavo-canica:** con el arco colgado, tocas el paquete de chicles con un clavo y le queda una **bolita rosa en la cabeza**. Con la otra mano coges una canica del cinto, juntas las manos y mantienes: **2 s** la primera vez y **1 s** las siguientes. El chicle envuelve la canica y obtienes el **clavo-canica**.
-4. **Disparas un clavo-canica a una pata de la mesa** (en cualquier punto hasta la altura de tus ojos; la pata se resalta al apuntarla con un clavo-canica) y **otro a la diana**, en cualquier orden. El disco del portal aparece apoyado en el suelo, delante de la pata y bajo el impacto (decisión de Roi, 30/11/2026). El primero abre un portal inactivo; con el segundo **se enlazan**. Si los dos quedan al mismo nivel: *"Necesitas una canica en la pata y otra en la diana."*
+4. **Disparas un clavo-canica a una pata de la mesa** (en cualquier punto hasta 1,8 m percibidos; la pata se resalta al apuntarla con un clavo-canica) y **otro a la diana**, en cualquier orden. El disco del portal aparece apoyado en el suelo, delante de la pata y bajo el impacto (decisión de Roi, 30/11/2026). El primero abre un portal inactivo; con el segundo **se enlazan**. Si los dos quedan al mismo nivel: *"Necesitas una canica en la pata y otra en la diana."*
 5. **Caminas hacia el disco de la pata:** se bloquean los controles, fundido y apareces en la zona segura del tablero (PS7), mirando a la máquina. Solo después de guardar PS7 **se apaga el portal** (C07). Si el salto se interrumpe antes, vuelves a PS6 con el enlace intacto (R11).
 
 ### Zona 7 · La máquina y la plomada: final (Objetivo 4)
@@ -235,7 +235,7 @@ El chicle no se desbloquea: es material fijo de la zona 6.
 | 7 · Máquina | 1,0 – 1,5 |
 | **Total** | **10 – 14** |
 
-**Medición:** primero las zonas 0–3, con 2 o 3 personas, y después el recorrido completo. **Recortes** (orden aprobado por Roi): 1) canica 2 ya en el suelo; 2) bolsa con 2 hilos; 3) dos cajones de subida.
+**Medición:** primero las zonas 0–3, con 2 o 3 personas, y después el recorrido completo. El objetivo es **10–12 minutos** (decisión 6); la tabla es una estimación. Si la medición pasa de 12 minutos, se aplican los **recortes** en el orden aprobado por Roi: 1) canica 2 ya en el suelo; 2) bolsa con 2 hilos; 3) dos cajones de subida.
 
 ---
 

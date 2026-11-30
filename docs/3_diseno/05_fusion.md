@@ -24,7 +24,7 @@ Los apartados 2 a 9 conservan la exploración original con todas las opciones; l
 2. [Cómo lo resuelven otros juegos VR](#2-cómo-lo-resuelven-otros-juegos-vr)
 3. [Qué tomamos de cada uno](#3-qué-tomamos-de-cada-uno)
 4. [Opciones para la fusión](#4-opciones-para-la-fusión)
-5. [Aplicación a nuestras dos recetas](#5-aplicación-a-nuestras-dos-recetas)
+5. [Aplicación a nuestras recetas](#5-aplicación-a-nuestras-recetas)
 6. [Fusión frente a encajar el proyectil en el arco](#6-fusión-frente-a-encajar-el-proyectil-en-el-arco)
 7. [Reglas de diseño y casos de fallo](#7-reglas-de-diseño-y-casos-de-fallo)
 8. [Implementación en React Three Fiber + @react-three/xr](#8-implementación-en-react-three-fiber--react-threexr)
@@ -121,11 +121,11 @@ La recomendación era A como regla común con duración según receta, y D como 
 
 ---
 
-## 5. Aplicación a nuestras dos recetas
+## 5. Aplicación a nuestras recetas
 
 ### 5.1 Arco: clip + goma elástica (zona 0)
 
-Hoy el flujo v2 tiene **dos pasos**: abrir el clip tirando de sus puntas con las dos manos y, después, estirar la goma entre las puntas. Con la fusión hay tres caminos:
+En la v2, el montaje tenía **dos pasos**: abrir el clip tirando de sus puntas con las dos manos y, después, estirar la goma entre las puntas. Con la fusión hay tres caminos:
 
 | Variante | Cómo queda | Comentario |
 |---|---|---|
@@ -180,7 +180,7 @@ Roi plantea que la fusión se parezca al gesto de encajar el proyectil. Tienen e
 **Cómo lo hacen los juegos de arco (resumen para nuestro arco):**
 1. **Zona de encaje** generosa (unos 6–8 cm) alrededor del centro de la goma. Cuando la parte trasera del proyectil entra, este **se alinea solo** con el arco ("snap"), con un "clic" y un pulso corto.
 2. Mientras mantienes el agarre, la distancia entre la mano y el arco es la **tensión**: la goma se deforma, la vibración y el sonido suben.
-3. **Al soltar el agarre**, se dispara con fuerza proporcional a la tensión (ya está así en `04_controles_confort_interfaz.md`).
+3. **Al soltar el agarre**, se dispara con fuerza proporcional a la tensión (ya está así en `04_controles_e_interfaz.md`).
 4. **Variante arcade (Longbow / Elven Assassin):** el proyectil aparece solo al acercar la mano a la goma, sin ir al carcaj del hombro. Sería una simplificación posible si el carcaj resulta incómodo en la fase 0.
 
 **Para no confundirlos:** el arco encaja proyectiles al instante; la fusión solo se activa con **parejas de una receta** (clip + goma, aguja + hilo del ovillo, clavo con chicle + canica). Como el arco nunca forma parte de una receta, no hay conflicto. La única excepción a cuidar es el clavo-canica: al acercarlo al arco **encaja como proyectil**, no se fusiona.
@@ -195,7 +195,7 @@ Roi plantea que la fusión se parezca al gesto de encajar el proyectil. Tienen e
 3. **Tolerancia a temblores.** Si las manos se separan durante menos de 0,3 s, no pasa nada. Si se separan más, el anillo **baja despacio** (no vuelve a cero de golpe), para que un fallo pequeño no castigue.
 4. **No se puede cancelar a medias por error:** soltar el agarre de cualquiera de las dos manos cancela la fusión y los objetos siguen como estaban.
 5. **Mano principal:** el resultado aparece en la mano que sostenía el objeto "base" (clip, aguja o clavo). En modo zurdo, igual.
-6. **Sin menús:** todo el feedback está en los objetos y en las manos (encaja con la interfaz diegética de la v2).
+6. **Sin menús:** todo el feedback está en los objetos y en las manos (encaja con la interfaz diegética del juego).
 7. **Estados claros:** un objeto montado no se desmonta a mano. No se crean copias. Excepción decidida por Roi: al recuperar un clavo-canica vuelve la **canica suelta**.
 8. **Cierre atómico:** al completarse, se consumen los dos objetos, el resultado aparece en la mano base y la otra mano queda vacía. Para volver a agarrar con ella hace falta pulsar de nuevo. El progreso pertenece a la pareja concreta: si cambia uno de los dos objetos, empieza de cero.
 9. **Interrupción:** abrir el menú o una ficha, o perder el seguimiento, cancela la fusión sin perder objetos.
@@ -341,7 +341,7 @@ Roi lo plantea como última consideración. Opciones de menor a mayor alcance:
 | **9.3 Munición nueva por fusión** | Usar la misma mecánica para crear munición especial. La **aguja con hilo** de la zona 1 ya es candidata natural: aguja + hilo del ovillo = fusión. | Medio: no añade objetos, pero cambia una interacción decidida (aguja con hilo de un solo uso). |
 | **9.4 Disparar objetos del escenario** | Cargar en el arco objetos grandes (la goma de borrar...) para resolver puzles de otra forma. | Alto: abre atajos y obliga a revisar todo el flujo. |
 
-**Recomendación:** dejarlo fuera del mínimo. Si sobra tiempo, **9.1 limitado a la zona 0** (para jugar mientras se aprende) y estudiar **9.3** con la aguja con hilo, porque reutiliza la fusión sin objetos nuevos.
+**Recomendación original** (superada por las decisiones del apartado 10): dejarlo fuera del mínimo. Si sobra tiempo, **9.1 limitado a la zona 0** (para jugar mientras se aprende) y estudiar **9.3** con la aguja con hilo, porque reutiliza la fusión sin objetos nuevos.
 
 ---
 
@@ -368,8 +368,8 @@ Aplicado en la v3: [flujo](01_flujo.md), [guía](02_objetos.md) y [controles](04
 - UploadVR, *Green Hell VR guide*: https://www.uploadvr.com/sponsored-green-hell-vr-guide/
 - Meta, *Object Interaction Part 2: Locomotion and Held Objects*: https://developers.meta.com/vr/blog/object-interaction-part-2-locomotion-and-held-objects/
 - Kodeco, *Advanced VR Mechanics With Unity and the HTC Vive – Part 2* (arco y flecha): https://www.kodeco.com/579-advanced-vr-mechanics-with-unity-and-the-htc-vive-part-2
-- Unity Learn, *Creating bow and arrow gameplay in VR*: https://learn.unity.com/course/creating-bow-and-arrow-gameplay-in-vr
+- Unity Learn, *Creating bow and arrow gameplay in VR* (curso retirado después de la consulta del 27/11/2026): https://learn.unity.com/course/creating-bow-and-arrow-gameplay-in-vr
 - Microsoft, *Head-gaze and dwell*: https://learn.microsoft.com/en-us/windows/mixed-reality/design/gaze-and-dwell-head
 - Meta, *Hands best practices*: https://developers.meta.com/horizon/design/hands-best-practices/
-- pmndrs, *@react-three/xr: all hooks* y *gamepad*: https://pmndrs.github.io/xr/docs/getting-started/all-hooks · https://pmndrs.github.io/xr/docs/tutorials/gamepad
+- pmndrs, *@react-three/xr: gamepad*: https://pmndrs.github.io/xr/docs/tutorials/gamepad (la página *all hooks*, consultada el 27/11/2026, ya no existe)
 - pmndrs, *Handles*: https://pmndrs.github.io/xr/docs/handles/introduction
