@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { useFrame, useThree } from '@react-three/fiber'
 import { BufferGeometry, Group, Line, LineBasicMaterial, Raycaster, Vector3 } from 'three'
-import { ALCANCE_RAYO, DISTANCIA_AGARRE_CON_RAYO, DISTANCIA_AGARRE_GRIS } from '../datos/cotas'
+import { DISTANCIA_AGARRE_CON_RAYO } from '../datos/cotas'
 import { OBJETOS_MINIMOS, type IdentificadorObjeto } from '../datos/objetos'
 import { usarEstado } from '../estado/almacen'
 import type { ReferenciasObjetos } from '../objetos/ObjetosMinimos'
@@ -28,7 +28,6 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
   const raycaster = useRef(new Raycaster())
   const origen = useRef(new Vector3())
   const direccion = useRef(new Vector3())
-  const posicion = useRef(new Vector3())
 
   useEffect(() => {
     const gestor = gl.xr
@@ -52,38 +51,20 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
 
     const alSeleccionar = (evento: XRInputSourceEvent) => {
       const control = controles.current.find((item) => item.indice === Array.from(sesion?.inputSources ?? []).indexOf(evento.inputSource))
-      if (control) control.gatillo = true
-    }
-    const alDejarDeSeleccionar = (evento: XRInputSourceEvent) => {
-      const control = controles.current.find((item) => item.indice === Array.from(sesion?.inputSources ?? []).indexOf(evento.inputSource))
-      if (control) control.gatillo = false
-    }
-    const alAgarrar = (evento: XRInputSourceEvent) => {
-      const control = controles.current.find((item) => item.indice === Array.from(sesion?.inputSources ?? []).indexOf(evento.inputSource))
-      if (!control || control.objeto) return
-      control.grip.updateWorldMatrix(true, false)
-      control.grip.getWorldPosition(posicion.current)
-      let candidato: IdentificadorObjeto | null = null
-      let distancia = DISTANCIA_AGARRE_GRIS
-      for (const { identificador } of OBJETOS_MINIMOS) {
-        const objeto = referenciasLocales[identificador].current
-        if (!objeto || controles.current.some((otro) => otro.objeto === identificador)) continue
-        const medida = posicion.current.distanceTo(objeto.getWorldPosition(origen.current))
-        if (medida < distancia) {
-          candidato = identificador
-          distancia = medida
-        }
-      }
-      if (!candidato && control.apuntado) {
-        const apuntado = referenciasLocales[control.apuntado].current
-        if (apuntado && !controles.current.some((otro) => otro.objeto === control.apuntado)) {
-          control.rayo.updateWorldMatrix(true, false)
-          control.rayo.getWorldPosition(posicion.current)
-          if (posicion.current.distanceTo(apuntado.getWorldPosition(origen.current)) <= DISTANCIA_AGARRE_CON_RAYO) {
-            candidato = control.apuntado
-          }
-        }
-      }
+      if (!control) return
+      control.gatillo = true
+      if (controles.current.some((otro) => otro.objeto)) return
+
+      control.rayo.updateWorldMatrix(true, false)
+      control.rayo.getWorldPosition(origen.current)
+      direccion.current.set(0, 0, -1).transformDirection(control.rayo.matrixWorld)
+      raycaster.current.set(origen.current, direccion.current)
+      raycaster.current.far = DISTANCIA_AGARRE_CON_RAYO
+      const grupos = OBJETOS_MINIMOS.map(({ identificador }) => referenciasLocales[identificador].current)
+        .filter((objeto): objeto is Group => !!objeto)
+      const impacto = raycaster.current.intersectObjects(grupos, true)[0]
+      const grupo = impacto && grupos.find((objeto) => objeto === impacto.object || objeto.getObjectById(impacto.object.id))
+      const candidato = (grupo?.userData.identificador ?? control.apuntado) as IdentificadorObjeto | null
       if (!candidato) return
       const objeto = referenciasLocales[candidato].current
       if (!objeto) return
@@ -94,9 +75,11 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
       control.objeto = candidato
       usarEstado.getState().registrarAgarre(control.mano, candidato)
     }
-    const alSoltar = (evento: XRInputSourceEvent) => {
+    const alDejarDeSeleccionar = (evento: XRInputSourceEvent) => {
       const control = controles.current.find((item) => item.indice === Array.from(sesion?.inputSources ?? []).indexOf(evento.inputSource))
-      if (control) soltar(control)
+      if (!control) return
+      control.gatillo = false
+      soltar(control)
     }
 
     const sincronizarControles = () => {
@@ -117,10 +100,10 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
         const rayo = gestor.getController(indice)
         const grip = gestor.getControllerGrip(indice)
         const linea = new Line(
-          new BufferGeometry().setFromPoints([new Vector3(), new Vector3(0, 0, -ALCANCE_RAYO)]),
+          new BufferGeometry().setFromPoints([new Vector3(), new Vector3(0, 0, -DISTANCIA_AGARRE_CON_RAYO)]),
           new LineBasicMaterial({ color: '#dddddd', transparent: true, opacity: 0.55 }),
         )
-        linea.visible = false
+        linea.visible = true
         rayo.add(linea)
         scene.add(rayo, grip)
         controles.current.push({ mano: entrada.handedness, indice, rayo, grip, linea, gatillo: false, apuntado: null, objeto: null })
@@ -132,8 +115,6 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
       if (!sesion) return
       sesion.addEventListener('selectstart', alSeleccionar)
       sesion.addEventListener('selectend', alDejarDeSeleccionar)
-      sesion.addEventListener('squeezestart', alAgarrar)
-      sesion.addEventListener('squeezeend', alSoltar)
       sesion.addEventListener('inputsourceschange', sincronizarControles)
       sincronizarControles()
     }
@@ -141,8 +122,6 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
       if (sesion) {
         sesion.removeEventListener('selectstart', alSeleccionar)
         sesion.removeEventListener('selectend', alDejarDeSeleccionar)
-        sesion.removeEventListener('squeezestart', alAgarrar)
-        sesion.removeEventListener('squeezeend', alSoltar)
         sesion.removeEventListener('inputsourceschange', sincronizarControles)
       }
       for (const control of controles.current) {
@@ -172,13 +151,13 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
     const actuales = new Set<IdentificadorObjeto>()
     const grupos = OBJETOS_MINIMOS.map(({ identificador }) => referencias[identificador].current).filter((objeto): objeto is Group => !!objeto)
     for (const control of controles.current) {
-      control.linea.visible = control.gatillo
+      control.linea.visible = !control.objeto
       control.apuntado = null
-      if (!control.gatillo) continue
+      if (controles.current.some((otro) => otro.objeto)) continue
       control.rayo.getWorldPosition(origen.current)
       direccion.current.set(0, 0, -1).transformDirection(control.rayo.matrixWorld)
       raycaster.current.set(origen.current, direccion.current)
-      raycaster.current.far = ALCANCE_RAYO
+      raycaster.current.far = DISTANCIA_AGARRE_CON_RAYO
       const impactos = raycaster.current.intersectObjects(grupos, true)
       for (const impacto of impactos) {
         const grupo = grupos.find((objeto) => objeto === impacto.object || objeto.getObjectById(impacto.object.id))

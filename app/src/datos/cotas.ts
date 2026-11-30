@@ -5,7 +5,6 @@ export const ANCHO_ARCO_ABIERTO = 1.35 // 03 §2: 9 cm reales ×15; referencia v
 // Concreciones de Codex para el gris del paso 2: 03 no da tamaño del acerico ni del clip cerrado.
 export const DIAMETRO_ACERICO_GRIS = 0.56
 export const ANCHO_CLIP_CERRADO_GRIS = 0.62
-export const DISTANCIA_AGARRE_GRIS = 0.62
 // Concreciones de Codex tras la primera prueba de Roi en Quest 3 (30/11/2026).
 export const ESCALA_VISUAL_MINIMO = 0.8
-export const DISTANCIA_AGARRE_CON_RAYO = 2.5
+export const DISTANCIA_AGARRE_CON_RAYO = 5
