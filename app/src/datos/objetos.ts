@@ -5,7 +5,7 @@ export const OBJETOS_MINIMOS: ReadonlyArray<{
   posicion: readonly [number, number, number]
   alturaEnSuelo: number
 }> = [
-  { identificador: 'Acerico', posicion: [-0.65, 1.08, -1.05], alturaEnSuelo: 0.12 },
-  { identificador: 'Goma', posicion: [0, 1.08, -1.05], alturaEnSuelo: 0.05 },
-  { identificador: 'Clip', posicion: [0.65, 1.08, -1.05], alturaEnSuelo: 0.04 },
+  { identificador: 'Acerico', posicion: [-0.65, 1.08, -1.05], alturaEnSuelo: 0.1 },
+  { identificador: 'Goma', posicion: [0, 1.08, -1.05], alturaEnSuelo: 0.04 },
+  { identificador: 'Clip', posicion: [0.65, 1.08, -1.05], alturaEnSuelo: 0.11 },
 ]

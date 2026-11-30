@@ -1,6 +1,6 @@
 import { useMemo, type RefObject } from 'react'
 import { CatmullRomCurve3, Group, Vector3 } from 'three'
-import { ANCHO_CLIP_CERRADO_GRIS, DIAMETRO_ACERICO_GRIS, LONGITUD_GOMA } from '../datos/cotas'
+import { ANCHO_CLIP_CERRADO_GRIS, DIAMETRO_ACERICO_GRIS, ESCALA_VISUAL_MINIMO, LONGITUD_GOMA } from '../datos/cotas'
 import { OBJETOS_MINIMOS, type IdentificadorObjeto } from '../datos/objetos'
 
 export type ReferenciasObjetos = Record<IdentificadorObjeto, RefObject<Group | null>>
@@ -54,6 +54,7 @@ export function ObjetosMinimos({ referencias }: { referencias: ReferenciasObjeto
       ref={referencias[identificador]}
       name={identificador}
       position={[...posicion]}
+      scale={ESCALA_VISUAL_MINIMO}
       userData={{ identificador }}
     >
       {identificador === 'Acerico' ? <FormaAcerico /> : identificador === 'Goma' ? <FormaGoma /> : <FormaClip />}

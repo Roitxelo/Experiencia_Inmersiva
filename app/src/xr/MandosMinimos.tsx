@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { useFrame, useThree } from '@react-three/fiber'
 import { BufferGeometry, Group, Line, LineBasicMaterial, Raycaster, Vector3 } from 'three'
-import { ALCANCE_RAYO, DISTANCIA_AGARRE_GRIS } from '../datos/cotas'
+import { ALCANCE_RAYO, DISTANCIA_AGARRE_CON_RAYO, DISTANCIA_AGARRE_GRIS } from '../datos/cotas'
 import { OBJETOS_MINIMOS, type IdentificadorObjeto } from '../datos/objetos'
 import { usarEstado } from '../estado/almacen'
 import type { ReferenciasObjetos } from '../objetos/ObjetosMinimos'
@@ -15,6 +15,7 @@ type Control = {
   grip: Group
   linea: Line
   gatillo: boolean
+  apuntado: IdentificadorObjeto | null
   objeto: IdentificadorObjeto | null
 }
 
@@ -73,6 +74,16 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
           distancia = medida
         }
       }
+      if (!candidato && control.apuntado) {
+        const apuntado = referenciasLocales[control.apuntado].current
+        if (apuntado && !controles.current.some((otro) => otro.objeto === control.apuntado)) {
+          control.rayo.updateWorldMatrix(true, false)
+          control.rayo.getWorldPosition(posicion.current)
+          if (posicion.current.distanceTo(apuntado.getWorldPosition(origen.current)) <= DISTANCIA_AGARRE_CON_RAYO) {
+            candidato = control.apuntado
+          }
+        }
+      }
       if (!candidato) return
       const objeto = referenciasLocales[candidato].current
       if (!objeto) return
@@ -112,7 +123,7 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
         linea.visible = false
         rayo.add(linea)
         scene.add(rayo, grip)
-        controles.current.push({ mano: entrada.handedness, indice, rayo, grip, linea, gatillo: false, objeto: null })
+        controles.current.push({ mano: entrada.handedness, indice, rayo, grip, linea, gatillo: false, apuntado: null, objeto: null })
       })
     }
 
@@ -162,6 +173,7 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
     const grupos = OBJETOS_MINIMOS.map(({ identificador }) => referencias[identificador].current).filter((objeto): objeto is Group => !!objeto)
     for (const control of controles.current) {
       control.linea.visible = control.gatillo
+      control.apuntado = null
       if (!control.gatillo) continue
       control.rayo.getWorldPosition(origen.current)
       direccion.current.set(0, 0, -1).transformDirection(control.rayo.matrixWorld)
@@ -173,6 +185,7 @@ export function MandosMinimos({ referencias }: { referencias: ReferenciasObjetos
         const id = grupo?.userData.identificador as IdentificadorObjeto | undefined
         if (id && !controles.current.some((otro) => otro.objeto === id)) {
           actuales.add(id)
+          control.apuntado = id
           break
         }
       }
