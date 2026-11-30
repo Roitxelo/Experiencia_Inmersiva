@@ -2,7 +2,7 @@
 
 Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemini](00_informe_gemini.md) y llegar a una versión final del flujo **antes de dibujar el mapa**.
 
-**No sustituye todavía a `docs/3_diseno/`.** Cuando Roi cierre la versión 2, el flujo y la guía corregidos pasarán a `docs/3_diseno/`, y los anteriores a `docs/4_historico/`.
+**No sustituye todavía a `docs/3_diseno/`.** La versión vigente en esta carpeta es la **v3** (archivos 10–14). Cuando Roi la cierre, el flujo y la guía corregidos pasarán a `docs/3_diseno/`, y los anteriores a `docs/4_historico/`.
 
 ## Estado
 
@@ -12,7 +12,10 @@ Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemin
 | 27/11/2026 | Claude | Valoración (real, parcial o malentendido), soluciones y versión 2 |
 | 27/11/2026 | Roi | Decide la cuerda de goma elástica (E03) |
 | 27/11/2026 | Codex | Revisión E01–E31 y 18 hallazgos nuevos; correcciones evidentes aplicadas; [informe 08](08_revision_codex.md) |
-| — | Roi | Cierre de la versión 2 |
+| 27/11/2026 | Gemini | Segunda auditoría de la v2 (G01–G13), [informe 09](09_segunda_auditor_a_de_coherencia_flujo_v2.md) |
+| 27/11/2026 | Claude | Une 08 y 09 en C01–C23 y redacta la **v3** (10–14); la v2 se conserva |
+| 30/11/2026 | Roi | El portal de canicas se apaga tras el salto (C07) |
+| — | Roi | Decisiones de `docs/6_mecanicas/fusion.md` §10, fase 0 y cierre de la v3 |
 
 **Estado tras Codex:** hay problemas abiertos de geometría, progresión y controles; consultar la reauditoría de 01 y el informe 08. La v2 no está certificada como libre de errores.
 
@@ -31,10 +34,16 @@ Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemin
 | 06 | [guia_objetos_corregida.md](06_guia_objetos_corregida.md) | **Guía de objetos v2** |
 | 07 | [prompt_para_codex.md](07_prompt_para_codex.md) | Encargo para que Codex revise y lleve la v2 a la versión final |
 | 08 | [revision_codex.md](08_revision_codex.md) | Reauditoría, correcciones aplicadas y preguntas para Roi |
+| 09 | [segunda_auditoría_gemini](09_segunda_auditor_a_de_coherencia_flujo_v2.md) | Segunda auditoría de Gemini sobre la v2 |
+| 10 | [lista_unificada_v3.md](10_lista_unificada_v3.md) | **Lista C01–C23**: 08 y 09 unidos, con valoración, estado y solución |
+| 11 | [flujo_v3.md](11_flujo_v3.md) | **Flujo v3** |
+| 12 | [guia_objetos_v3.md](12_guia_objetos_v3.md) | **Guía de objetos v3** |
+| 13 | [cotas_y_mapa_v3.md](13_cotas_y_mapa_v3.md) | Convenciones, salto, cotas, límites contra atajos, planta, péndulo y puntos seguros |
+| 14 | [controles_confort_interfaz_v3.md](14_controles_confort_interfaz_v3.md) | Mandos, confort, rendimiento, interfaz React y reinicio |
 
 ## Cómo se trabaja aquí
 
-1. Cada cambio se apunta en [01_lista_errores.md](01_lista_errores.md): se cambia el estado y se añade una nota.
+1. Cada cambio se apunta en [10_lista_unificada_v3.md](10_lista_unificada_v3.md): se cambia el estado y se añade una nota.
 2. Si un cambio toca una decisión de Roi, se le pregunta antes.
-3. El flujo (05) y la guía (06) se mantienen coherentes entre sí y con las cotas (03).
+3. El flujo (11) y la guía (12) se mantienen coherentes entre sí y con las cotas (13) y los controles (14).
 4. Cada paso se registra en `MEMORIA.md`.

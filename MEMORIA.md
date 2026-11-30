@@ -36,6 +36,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 22 | 27/11/2026 | Valoración del informe de Gemini, cuerda de goma elástica y flujo corregido (versión 2) | `docs/5_correcciones/` |
 | 23 | 27/11/2026 | Auditoría exhaustiva de Codex del flujo v2 y correcciones de coherencia | `docs/5_correcciones/08_revision_codex.md` |
 | 24 | 27/11/2026 | Mecánica de fusión a dos manos: investigación en otros juegos VR y opciones | `docs/6_mecanicas/fusion.md` |
+| 25 | 27–30/11/2026 | Unión de las revisiones de Codex y Gemini y flujo v3 | `docs/5_correcciones/10`–`14` |
 
 ---
 
@@ -424,3 +425,25 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **No se ha modificado** `docs/5_correcciones/` (en revisión por Codex y Gemini) ni `docs/3_diseno/`.
 
 **Pendiente de Roi:** las cinco decisiones del apartado 10 de `fusion.md` (base de la fusión, variante del arco, variante del clavo-canica, duraciones y lanzar otros objetos). El código es un esquema sin probar: hápticos, distancia de unión y duración se validan en la fase 0.
+
+---
+
+## Entrada 25 · 27–30/11/2026 · Revisiones de Codex y Gemini y flujo v3
+
+**Participan:** Roi + Codex + Gemini + Claude
+
+**Contexto:** Roi pidió a Codex (`08_revision_codex.md`, entrada 23) y a Gemini (`09_segunda_auditor_a_de_coherencia_flujo_v2.md`) revisar la v2. Después pidió a Claude unir los dos informes, corregir lo que no toca sus decisiones, preguntarle lo que sí y redactar una v3 sin sobrescribir la v2.
+
+**Decisión de Roi (30/11/2026):** el portal de canicas **se apaga al llegar arriba**: un solo salto, literal. Las caídas desde la mesa de trabajo devuelven a PS7.
+
+**Trabajo realizado:**
+- `10_lista_unificada_v3.md`: los hallazgos de Codex (N01–N18) y de Gemini (G01–G13) unidos en 23 puntos C01–C23, sin duplicados, con valoración y estado. Se corrigen las valoraciones de E02, E03 y E24 (pasan a reales) y de E04 y E10 (pasan a parciales). Gemini se equivocó en E30: el flujo definitivo sí decía 2 hilos en la zona 2.
+- `11_flujo_v3.md` y `12_guia_objetos_v3.md`: flujo y guía v3.
+- `13_cotas_y_mapa_v3.md`: física en metros percibidos (g normal), salto fijo de 1,0 m de altura y 1,8 m de alcance, tabla de desniveles frente a esos límites para descartar atajos, planta con el pasillo A–B–C, cálculo del péndulo y puntos seguros.
+- `14_controles_confort_interfaz_v3.md`: mandos (gatillo para confirmar, menú solo con Y, modo zurdo en espejo), límite de proyectiles, reinicio y pérdida de sesión.
+
+**Cambios principales de la v3:** abertura lateral a Z6, con el robot parado más allá de ella; tres cajones de 6 cm en columnas escalonadas y bajada por una pila de libros; calzo de la regla que asoma por un costado y se golpea de lado, con un hueco de 20 cm; aguja con hilo atada por el centro que se traba en un ojal; plomada de 6 cm sobre una bandeja de 4,5 m percibidos que la recoge siempre; botón que pide un peso sostenido; diana en un atril a 45°; antena luminosa visible desde el inicio.
+
+**No se ha modificado** la v2 (01–08) ni `docs/3_diseno/`. Las 5 decisiones de `docs/6_mecanicas/fusion.md` siguen abiertas: el montaje del arco y del clavo-canica se mantiene como en la v2 y aparece marcado como pendiente.
+
+**Pendiente:** decisiones de fusión, fase 0 en las Quest 3 (salto, arco, goma, clavo-canica) y cierre de la v3 por Roi. Fuera del flujo: investigación con sus palabras e idioma de la entrega.
