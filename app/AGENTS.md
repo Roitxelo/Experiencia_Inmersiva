@@ -24,7 +24,7 @@ Experiencia VR para el navegador de las **Meta Quest 3**: WebXR con React Three 
 
 **Demostración local de la compilación:** ejecutar `npm run build` y después `npm run preview` en `app/`. En las Quest 3, abrir la dirección `Network` que muestre Vite (HTTPS, puerto 4173; la IP puede cambiar), aceptar el certificado local y entrar en VR. Mac y gafas deben estar en la misma red con comunicación entre dispositivos. El servidor debe seguir abierto durante la prueba.
 
-**Enlace de entrega:** `https://roitxelo.github.io/Experiencia_Inmersiva/` cuando GitHub Pages esté habilitado y la acción `Publica la aplicación en GitHub Pages` termine correctamente. El flujo compila `app/` con la ruta base del proyecto y publica solo `app/dist`. Comprobar el enlace en las Quest 3 antes de darlo por validado.
+**Enlace de entrega:** `https://roitxelo.github.io/Experiencia_Inmersiva/`. GitHub Pages está habilitado con Actions; el primer despliegue terminó correctamente el 30/11/2026. El flujo compila `app/` con la ruta base del proyecto y publica solo `app/dist`. El HTML, JavaScript y CSS respondieron por HTTPS desde un Mac; Roi debe abrir también este enlace público en las Quest 3 antes de la entrega.
 
 **Emulador en escritorio:** `@react-three/xr` 6 trae un emulador de visor y mandos en `localhost`. Sirve para depurar, no para medir: lo que se mide va en las Quest 3.
 

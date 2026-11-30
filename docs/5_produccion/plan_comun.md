@@ -5,13 +5,13 @@
 
 **Referencia:** [diseño vigente](../3_diseno/README.md), [instrucciones comunes](../../AGENTS.md) y [auditoría de cierre](../4_historico/5_revision_3_cierre/21_auditoria_cierre_y_propuesta_produccion_codex.md).
 
-**Situación actual:** paso 1 completado el 30/11/2026 (MEMORIA 35). El siguiente encargo es el paso 2; el inventario del paso 4 puede avanzar en paralelo.
+**Situación actual:** pasos 1 y 2 completados el 30/11/2026. La aplicación mínima fue probada por Roi en las Quest 3 mediante HTTPS local y tiene evidencia en vídeo. GitHub Pages publica la compilación por HTTPS; la URL pública y sus recursos fueron comprobados desde un Mac. El siguiente encargo es el paso 3; el inventario del paso 4 puede avanzar en paralelo.
 
 ## Pasos hasta el final
 
 1. **✅ Completado · Cerrar la etapa de concepto y diseño.** Limpieza documental realizada, cierre registrado en MEMORIA 35 y cambios guardados y subidos con autorización de Roi. El commit de cierre es `f7914fd`. Queda cerrada esta etapa y disponible la base documental para construir la experiencia.
 
-2. **Conseguir el mínimo del enunciado en las Quest 3.** Codex crea `app/`, documenta sus comandos reales y prepara acceso por HTTPS, sesión inmersiva, mandos y tres objetos seleccionables con respuesta visual. Roi lo prueba en el visor. Se elige y comprueba el alojamiento HTTPS previsto para la entrega; el acceso local de desarrollo queda documentado si se utiliza. El resultado es una primera versión ejecutable que cumple la funcionalidad mínima, con sus evidencias; todavía quedan las demás entregas académicas.
+2. **✅ Completado · Conseguir el mínimo del enunciado en las Quest 3.** `app/` ofrece acceso HTTPS, sesión inmersiva, mandos y tres objetos seleccionables con respuesta visual. Roi lo probó en Quest 3 por la red local y guardó un vídeo. La compilación está publicada en GitHub Pages y la URL pública y sus recursos respondieron correctamente desde un Mac; la comprobación de esa URL en Quest queda para el ensayo de entrega. [Comandos, enlace y evidencia](alojamiento_https.md). Todavía quedan las demás entregas académicas.
 
 3. **Construir y medir los bancos de la fase 0.** Probar lo enumerado en `07_implementacion_fase0.md`: salto, arco y tiro, fusión, agarre, enfundado, lanzamiento a mano, reacción del robot, hápticos y rendimiento inicial. Roi prueba y aporta las mediciones de confort; el agente aplica y documenta los ajustes técnicos de los valores 🧪 conforme a AGENTS. Si hace falta cambiar lo que vive el jugador, se presentan a Roi la evidencia y las opciones. El rendimiento del taller completo se comprueba de nuevo cuando exista ese conjunto.
 
@@ -32,4 +32,4 @@
 - **Primer hito temporal propuesto:** tener el paso 2 funcionando antes de Navidad de 2026. Se empieza por él en cuanto se cierre el paso 1, para disponer pronto de una versión ejecutable. La fecha exacta de entrega de enero debe confirmarse para reservar tiempo de corrección y ensayo.
 - **Trabajo compartido:** programación y mapa escriben en `app/`. Antes de trabajar a la vez se reparten rutas y archivos compartidos. El inventario de recursos puede avanzar de forma independiente desde la documentación.
 - **Decisiones y pruebas:** las reglas vigentes se mantienen. Los problemas del visor se documentan y, si requieren cambiar la experiencia, Roi decide entre opciones concretas. Escritorio, emulación y Quest 3 se identifican como entornos de prueba distintos.
-- **Estado del plan:** el paso 1 está completado. Los pasos restantes se ejecutan mediante sus encargos correspondientes; el siguiente es el mínimo del enunciado en las Quest 3.
+- **Estado del plan:** los pasos 1 y 2 están completados. Los pasos restantes se ejecutan mediante sus encargos correspondientes; el siguiente son los bancos de la fase 0.

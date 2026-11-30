@@ -4,9 +4,9 @@
 
 ## Enlace de entrega
 
-La dirección prevista es `https://roitxelo.github.io/Experiencia_Inmersiva/`. El flujo [`.github/workflows/publica-app.yml`](../../.github/workflows/publica-app.yml) se ejecuta al subir cambios a `main` o manualmente en GitHub Actions. Usa Node 24, instala las dependencias de `app/`, compila con `npm run build:pages` y publica **solo** `app/dist`. La ruta base `/Experiencia_Inmersiva/` es necesaria porque la página pertenece a un repositorio, no a la raíz del dominio.
+La dirección publicada es **`https://roitxelo.github.io/Experiencia_Inmersiva/`**. El flujo [`.github/workflows/publica-app.yml`](../../.github/workflows/publica-app.yml) se ejecuta al subir cambios a `main` o manualmente en GitHub Actions. Usa Node 24, instala las dependencias de `app/`, compila con `npm run build:pages` y publica **solo** `app/dist`. La ruta base `/Experiencia_Inmersiva/` es necesaria porque la página pertenece a un repositorio, no a la raíz del dominio.
 
-La URL exacta se da por comprobada cuando la acción termine correctamente, se abra la página sin errores de recursos y Roi pueda pulsar **Entrar en VR** en las Quest 3 desde esa dirección. GitHub Pages usa HTTPS en el dominio predeterminado.
+El primer despliegue de `8bb8325` terminó con éxito el 30/11/2026 ([acción](https://github.com/Roitxelo/Experiencia_Inmersiva/actions/runs/46517259785)). La página, su JavaScript y su CSS respondieron con HTTP 200 por HTTPS desde un Mac. La prueba de **Entrar en VR** desde esta URL pública en las Quest 3 aún corresponde a Roi; la prueba en Quest ya realizada fue por la URL HTTPS local.
 
 ## Demostración local de la compilación
 
@@ -28,4 +28,4 @@ Vite muestra una dirección `Network` como `https://<IP-del-Mac>:4173/`. En las 
 - **Quest 3, red local de desarrollo:** Roi confirmó el 30/11/2026 que la escena mínima muestra acerico, goma y clip; el rayo los resalta y el gatillo permite sostener un objeto con cada mano y soltarlo. Esta prueba usó `npm run dev`, no la compilación `preview`.
 - **Grabación del visor:** `com.oculus.browser-20261130-220541-0.mp4.zip`, guardada en `/Users/roibl/Downloads/`. Contiene un MP4 de 43,68 s. SHA-256 del ZIP: `1ca8c81fbba569b6fb1c314b0464a7c7a866c033175771c47032be32fbb009b8`. No se añade el ZIP al repositorio.
 - **Mac, compilación local:** `npm run build` y `npm run build:pages` compilan. La segunda genera referencias a `/Experiencia_Inmersiva/assets/`; la primera, a `/assets/`.
-- **GitHub:** Pages tiene seleccionada la fuente GitHub Actions. El resultado del primer despliegue y la prueba de la URL pública en Quest se registran cuando ocurran; no se infieren de la prueba local.
+- **GitHub:** Pages tiene seleccionada la fuente GitHub Actions. El primer despliegue terminó con éxito para `8bb8325`; URL pública y recursos cargan desde un Mac. La prueba de esa URL en Quest no se infiere de la prueba local.
