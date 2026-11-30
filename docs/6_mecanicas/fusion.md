@@ -147,7 +147,7 @@ La fusión es de **dos objetos**, pero aquí intervienen tres (clavo, chicle y c
 
 **Cuidado con las manos:** para fusionar hacen falta las dos manos libres, así que el **arco tiene que estar en el cinto**. Luego se coge el arco y se encaja el clavo-canica como cualquier proyectil. La ficha del chicle puede decirlo: *"Chicle. Pégalo a la cabeza de un clavo y junta el clavo con una canica."*
 
-**Al soltar el clavo-canica** sin dispararlo: se conserva montado (no se deshace la fusión) y vuelve al cinto si cae fuera de alcance, como ya dice la v2 para las canicas sueltas.
+**Al soltar el clavo-canica** sin dispararlo: si queda al alcance, se conserva montado. **Si falla el anclaje, se lanza a mano, cae fuera de alcance o se retira con "Recoger canicas", el clavo se descarta y vuelve la canica suelta al cinto**, y hay que fusionarla otra vez (1 s) (decisión de Roi, 30/11/2026).
 
 ### 5.3 Aguja con hilo: aguja + hilo del ovillo (zona 1) ✅ *(añadida por Roi el 30/11/2026)*
 
@@ -159,7 +159,7 @@ Sustituye al paso "atas el hilo por el centro de una aguja", que no tenía gesto
 4. Resultado: la **aguja con hilo** en la mano de la aguja, todavía unida al ovillo. Coges el arco, la encajas y disparas al ojal.
 
 - **Sin arco:** el cabo se inspecciona pero no hay anillo (como antes: *"Atado a una aguja, podrías tirar de algo"* aparece solo con el arco montado).
-- **Si no entra en el ojal:** el hilo se recoge solo y la aguja con hilo vuelve a quedar junto al ovillo **ya montada**, para no repetir la fusión.
+- **Si falla, cae o se lanza (decisión de Roi, 30/11/2026):** si queda cerca, se vuelve a coger sin cortar el hilo. Si queda fuera de alcance, "Cortar hilo" (menú de muñeca) la hace desaparecer y deja un cabo nuevo en el ovillo para fusionar otra. Solo existe una aguja con hilo a la vez.
 - **Ficha del cabo (con arco):** *"Hilo del ovillo. Júntalo con una aguja y mantén las manos unidas."*
 
 ---
@@ -194,7 +194,9 @@ Roi plantea que la fusión se parezca al gesto de encajar el proyectil. Tienen e
 4. **No se puede cancelar a medias por error:** soltar el agarre de cualquiera de las dos manos cancela la fusión y los objetos siguen como estaban.
 5. **Mano principal:** el resultado aparece en la mano que sostenía el objeto "base" (clip, aguja o clavo). En modo zurdo, igual.
 6. **Sin menús:** todo el feedback está en los objetos y en las manos (encaja con la interfaz diegética de la v2).
-7. **Estados claros:** un objeto montado no se desmonta. No se crean copias (como ya exige la v2 para recuperar objetos).
+7. **Estados claros:** un objeto montado no se desmonta a mano. No se crean copias. Excepción decidida por Roi: al recuperar un clavo-canica vuelve la **canica suelta**.
+8. **Cierre atómico:** al completarse, se consumen los dos objetos, el resultado aparece en la mano base y la otra mano queda vacía. Para volver a agarrar con ella hace falta pulsar de nuevo. El progreso pertenece a la pareja concreta: si cambia uno de los dos objetos, empieza de cero.
+9. **Interrupción:** abrir el menú o una ficha, o perder el seguimiento, cancela la fusión sin perder objetos.
 
 **Casos de fallo**
 
@@ -237,7 +239,7 @@ export const RECETAS = [
     condicion: (s) => s.tieneArco },                                  // 5.3
   { a: 'clavo', b: 'canica', resultado: 'clavoCanica',
     duracion: (s) => (s.clavoCanicasMontados === 0 ? 2 : 1),          // 2 s la primera, 1 s después
-    condicion: (s) => s.clavoConChicle },                             // 5.2.a
+    condicion: (s, objA) => objA.tieneChicle },                       // 5.2.a: el chicle es de ESA instancia de clavo
 ] as const
 ```
 
@@ -282,7 +284,9 @@ function vibrar(izq, der, intensidad, ms = 50) {
 }
 ```
 
-`completarFusion` quita los dos objetos de las manos, pone el resultado en la mano principal, cambia el estado (por ejemplo, `tieneArco = true`) y lanza la animación final.
+`completarFusion` quita los dos objetos de las manos, pone el resultado en la mano principal, libera la otra mano (exige pulsar de nuevo), reinicia progreso y gracia, cambia el estado (por ejemplo, `tieneArco = true`) y lanza la animación final, todo en una sola transición.
+
+> **Corrección de la revisión v3 (Codex X17, R18):** el esquema anterior escribe el progreso en Zustand en cada fotograma (`s.setFusion(p)`), y eso provocaría renderizados de React continuos. En la implementación, el **progreso y la gracia van en `useRef`**, y los efectos (anillo, brillo) lo leen en `useFrame` mediante refs o uniformes, con geometría creada de antemano. Al almacén solo llegan eventos discretos: `fusionIniciada`, `fusionCancelada` y `fusionCompletada`. Además, `tieneChicle` es una propiedad de la **instancia** del clavo, no del jugador (Gemini G06).
 
 ### 8.4 Efectos visuales y sonido
 
@@ -320,15 +324,17 @@ Roi lo plantea como última consideración. Opciones de menor a mayor alcance:
 
 ---
 
-## 10. Decisiones pendientes de Roi
+## 10. Decisiones de Roi (30/11/2026)
 
-1. **Base de la fusión:** A (mantener), B (mantener + gesto), C (instantánea) o la mezcla recomendada (A con duración por receta y D como alternativa).
-2. **Arco:** 5.1.a (abrir clip + fusión), 5.1.b (solo fusión, recomendada) o 5.1.c (fusión + estirar).
-3. **Clavo-canica:** 5.2.a (chicle por toque + fusión, recomendada), 5.2.b o 5.2.c.
-4. **Duración:** 3 s en todas o 3 s para el arco y 2 s / 1 s para la canica.
-5. **Lanzar otros objetos:** fuera del mínimo, o 9.1 en la zona 0, o estudiar 9.3.
+1. **Base de la fusión:** solo la opción A (juntar y mantener).
+2. **Arco:** 5.1.b, solo fusión (3 s).
+3. **Clavo-canica:** 5.2.a, chicle por toque y después fusión (2 s la primera vez, 1 s las siguientes).
+4. **Duraciones:** arco 3 s, aguja con hilo 2 s, clavo-canica 2 s y luego 1 s.
+5. **Lanzar otros objetos:** sí a lanzar a mano (9.1), sin resolver puzles, y sí a la aguja con hilo como fusión (9.3).
 
-Cuando Roi decida, el cambio se llevará al flujo y a la guía de objetos de la versión que esté vigente.
+**Recuperación (decisiones de Roi tras la revisión de la v3):** el clavo-canica recuperado vuelve como canica suelta. Para la aguja con hilo perdida existe "Cortar hilo". El arco solo se enfunda si se suelta cerca de la cadera.
+
+Aplicado en la v3: [flujo](../5_correcciones/11_flujo_v3.md), [guía](../5_correcciones/12_guia_objetos_v3.md) y [controles](../5_correcciones/14_controles_confort_interfaz_v3.md).
 
 ---
 

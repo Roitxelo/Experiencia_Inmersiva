@@ -1,7 +1,7 @@
 # Lista unificada de las revisiones de Codex y Gemini
 
 **Fuentes:** [08_revision_codex.md](08_revision_codex.md) (Codex: E01–E31 + N01–N18) y [09_segunda_auditor_a_de_coherencia_flujo_v2.md](09_segunda_auditor_a_de_coherencia_flujo_v2.md) (Gemini: E01–E31 + G01–G13).
-**Revisión:** Claude, 27/11/2026. **Resultado:** [flujo v3](11_flujo_v3.md), [guía v3](12_guia_objetos_v3.md), [cotas v3](13_cotas_y_mapa_v3.md) y [controles v3](14_controles_confort_interfaz_v3.md). La v2 (03–06) no se modifica.
+**Revisión:** Claude, 27/11/2026 · actualizada el 30/11/2026. **Resultado:** [flujo v3](11_flujo_v3.md), [guía v3](12_guia_objetos_v3.md), [cotas v3](13_cotas_y_mapa_v3.md) y [controles v3](14_controles_confort_interfaz_v3.md). La v2 (03–06) no se modifica.
 
 Los dos informes coinciden en casi todo. Se unen aquí en 23 puntos **C01–C23**, sin duplicados. Cada punto indica de qué hallazgos viene.
 
@@ -63,3 +63,27 @@ E22 se mantiene como malentendido: los dos revisores lo aceptan.
 |---|---|---|
 | Fase 0 en las Quest 3: fusión (distancia, duraciones, hápticos), arco, saltos de 0,9 m, clavo-canica, lanzar a mano | Roi + desarrollo | El mapa medido |
 | E25 investigación · E28 idioma | Roi | Nada del diseño |
+
+---
+
+## 4. Segunda revisión de la v3 (30/11/2026)
+
+Gemini (G01–G10) y Codex ([X01–X19](15_informe_codex_v3.md)) revisaron la v3. Sus hallazgos se unen en **R01–R21** en [17_revision_v3_unificada.md](17_revision_v3_unificada.md) y se aplican en 11–14 y en `fusion.md`.
+
+Codex consideraba demasiado concluyentes los ✅ de esta lista. Tras R01–R19, el estado de estos puntos queda así:
+
+| Punto C | Completado con | Estado |
+|---|---|---|
+| C01 robot y abertura | R01, R02 | ✅ |
+| C02 cajones | R03 | ✅🧪 |
+| C03 regla | R20 (pista al fallar de frente) | ✅ |
+| C04 péndulo | R15 | ✅🧪 |
+| C05 atajos | R03, R05, R06 | ✅🧪 |
+| C08 botón | R15 | ✅ |
+| C10 diana | R04, R12 | ✅🧪 |
+| C14 controles | R07–R09, R14, R16 | ✅🧪 |
+| C15 caídas | R05, R06, R11 | ✅ |
+| C17 rendimiento | R10, R18 | ✅🧪 |
+| C18 reinicio y sesión | R11, R14 | ✅ |
+| C22 estados | R13, R17, R19 | ✅ |
+

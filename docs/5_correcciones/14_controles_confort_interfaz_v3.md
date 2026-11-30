@@ -1,6 +1,6 @@
 # Controles, confort, caídas e interfaz · v3
 
-Sustituye a [04_controles_confort_interfaz.md](04_controles_confort_interfaz.md) para la v3 (ese archivo se conserva, con las precisiones de Codex). Resuelve C14, C15, C17, C18 y C21. **Propuesta para validar en la fase 0.**
+Sustituye a [04_controles_confort_interfaz.md](04_controles_confort_interfaz.md) para la v3 (ese archivo se conserva, con las precisiones de Codex). Resuelve C14, C15, C17, C18 y C21. **Revisión del 30/11/2026:** incorpora R07–R10, R13, R14, R16 y R17 de la [revisión de la v3](17_revision_v3_unificada.md). **Propuesta para validar en la fase 0.**
 
 > **Montaje del arco, la aguja con hilo y el clavo-canica:** por **fusión**, según las decisiones de Roi del 30/11/2026 en [`docs/6_mecanicas/fusion.md`](../6_mecanicas/fusion.md). Ver la regla en el [flujo v3 §3.6](11_flujo_v3.md#36-fusión-decisión-de-roi-30112026) y el apartado *Fusión* de abajo.
 
@@ -19,8 +19,8 @@ Diestros. En modo zurdo, el mapa es un **espejo completo**: se intercambian mano
 | B | Inspeccionar lo apuntado o cerrar la ficha abierta |
 | X | Elegir el tipo del **siguiente** proyectil (solo los ya desbloqueados). No cambia el que está tensado ni un clavo-canica ya montado |
 | Y | Abrir o cerrar el menú de muñeca. **Solo con Y**: mirar la muñeca no lo abre |
-| Agarre (grip) | Agarrar o soltar objetos. Soltar solo dispara si hay un proyectil encajado y tensado. Soltar con la mano en movimiento lanza el objeto |
-| Gatillo | Señalar con el rayo de la **mano libre** (la que no lleva el arco) y **confirmar** en la interfaz |
+| Agarre (grip) | Agarrar o soltar objetos. Soltar solo dispara si hay un proyectil encajado y tensado. Soltar con la mano en movimiento lanza el objeto (salvo el arco). **El arco solo se enfunda si lo sueltas cerca de la cadera** (decisión de Roi); soltado en otro sitio cae y vuelve solo al cinto a los 2 s |
+| Gatillo | Señalar con el rayo y **confirmar** en la interfaz. El rayo sale de **la mano que pulsa el gatillo**, sea cual sea. La única excepción es la mano que sostiene el arco: su gatillo no hace nada, para no apuntar sin querer al tensar (R09) |
 
 **Prioridad de entrada:** menú o ficha abiertos → interfaz; después, el tiro en curso; después, el resto. Cerrar un menú no dispara, no salta y no cambia la munición.
 
@@ -28,9 +28,16 @@ Diestros. En modo zurdo, el mapa es un **espejo completo**: se intercambian mano
 
 **Clavo-canica:** se encaja y se dispara como cualquier proyectil. Vuela como **un único objeto** (licencia de juego, C13).
 
-**Fusión:** con un objeto agarrado en cada mano (grip en las dos), se juntan las manos a menos de 10 cm entre los puntos de unión y se mantienen. No hace falta ningún botón: basta con seguir agarrando. Duraciones: arco 3 s, aguja con hilo 2 s, clavo-canica 2 s la primera vez y 1 s las siguientes. Soltar el grip de cualquiera de las dos manos cancela. Los dos mandos vibran con intensidad creciente y dan un pulso fuerte al terminar. El arco debe estar colgado en el cinto. El resultado aparece en la mano del objeto base (clip, aguja o clavo); en modo zurdo, igual.
+**Fichas de inspección (E12, restaurado):** el rayo alcanza 20 m percibidos (desde PS5 llega a la base de carga y al robot). La ficha aparece **fija en el espacio** a ~1 m de la vista y no sigue al objeto. El robot, la plomada y las canicas en vuelo tienen un área de selección ampliada.
 
-**Lanzar a mano:** soltar el grip con la mano en movimiento (por encima de un umbral de velocidad que se ajusta en la fase 0) lanza el objeto con la velocidad media de la mano en los últimos fotogramas. Lo lanzado a mano **nunca resuelve un puzle**: no corta, no perfora, no pulsa y no empuja mecanismos. Canicas y clavo-canica lanzados vuelven al cinto a los 2 s.
+**Fusión:** con un objeto agarrado en cada mano (grip en las dos), se juntan las manos a menos de 10 cm entre los puntos de unión y se mantienen. No hace falta ningún botón: basta con seguir agarrando. Duraciones: arco 3 s, aguja con hilo 2 s, clavo-canica 2 s la primera vez y 1 s las siguientes. Soltar el grip de cualquiera de las dos manos cancela. Los dos mandos vibran con intensidad creciente y dan un pulso fuerte al terminar. El arco debe estar colgado en el cinto. El resultado aparece en la mano del objeto base (clip, aguja o clavo); en modo zurdo, igual.
+- **Al completarse (R07):** todo ocurre de una vez: se consumen los dos objetos, el resultado aparece en la mano base, la otra mano queda **vacía y libre**, y el progreso y la gracia vuelven a cero. Para agarrar algo con la mano liberada hay que **volver a pulsar** el grip.
+- **Cada intento es de una pareja concreta:** si cambias uno de los dos objetos, el progreso empieza de cero.
+- **El chicle es del clavo, no del jugador (R08):** la bolita rosa pertenece al clavo que tocó el paquete. Si ese clavo se suelta, se dispara o se lanza sin fusionar, el chicle se va con él, y el siguiente clavo del carcaj sale sin chicle.
+
+**Lanzar a mano:** soltar el grip con la mano en movimiento (por encima de un umbral de velocidad que se ajusta en la fase 0) lanza el objeto con la velocidad media de la mano en los últimos fotogramas. Lo lanzado a mano **nunca resuelve un puzle**: no corta, no perfora, no pulsa y no empuja mecanismos. Canicas y clavo-canica lanzados vuelven al cinto a los 2 s (como canica suelta, ver §4).
+- **Colisiones decorativas (R13):** lo lanzado rebota y suena, pero no transmite impulso a los mecanismos (calzo, cajones, OFF, pestillo, botón). No se puede pisar: no sirve de apoyo para saltar. Cada mecanismo comprueba que el impacto venga de un proyectil disparado con el arco.
+- **El arco no se lanza:** soltarlo lejos de la cadera lo deja caer, y vuelve al cinto a los 2 s.
 
 ## 2. Confort
 
@@ -45,13 +52,32 @@ Los saltos del recorrido son de 0,9 m percibidos (C02). Cambiar los saltos por u
 
 ## 3. Caídas
 
-Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-y-caídas). Se considera caída aterrizar fuera del recorrido o bajar más de 6,5 cm de golpe. Hay un fundido de 0,5 s y se vuelve al último punto seguro. Tocar el robot en marcha devuelve a PS5.
+Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-superficies-y-caídas). Es caída aterrizar en una superficie no autorizada o bajar más de 6,5 cm entre la superficie de despegue y la de aterrizaje (no desde el punto más alto del salto). Hay un fundido de 0,5 s y se vuelve al último punto seguro conquistado. Tocar el robot en marcha, o cruzar el umbral de la abertura mientras se mueve, devuelve también al último punto seguro conquistado (normalmente PS5).
 
 ## 4. Rendimiento y estados
 
 - **Proyectiles:** como máximo 24 visibles en la escena. Al pasar de ahí, el más antiguo se desvanece. Los que han tenido efecto en un puzle (los clavados en la goma, los cajones, el OFF o el pestillo) cumplen su función en el instante del impacto, y su desaparición no deshace nada.
 - **Lluvia de clavos:** dura 2 s y se convierte en una montañita estática.
-- **Objetos fuera de alcance:** clip, goma y canicas (también los lanzados a mano) vuelven a una posición accesible conservando su estado, sin copias. Los proyectiles lanzados a mano cuentan para el límite de 24.
+- **Excepciones al límite de 24 (R10):** el clavo-canica anclado y la aguja con hilo nunca se reciclan mientras sigan activos. Los proyectiles lanzados a mano sí cuentan.
+- **Objetos fuera de alcance:** clip y goma vuelven a una posición accesible conservando su estado, sin copias. El **arco** vuelve al cinto a los 2 s (R16).
+
+### 4.1 Recuperar recursos especiales (decisiones de Roi, 16 y 30/11/2026)
+
+| Recurso | Qué pasa |
+|---|---|
+| **Clavo-canica** que falla el anclaje, se lanza a mano o se retira con "Recoger canicas" | **El clavo se descarta** (los clavos son ilimitados) y **vuelve la canica suelta** al cinto. Hay que fusionarla otra vez (1 s). Cada canica conserva su identidad: nunca hay más de dos |
+| Clavo-canica soltado sin disparar, dentro del alcance | Sigue montado en el suelo y se puede volver a coger |
+| **Aguja con hilo** (solo existe una a la vez y sigue unida al ovillo) | Si falla el ojal, cae o se lanza **cerca**, se vuelve a coger sin cortar el hilo. Si queda **fuera de alcance**, el menú de muñeca ofrece **"Cortar hilo"**: la aguja abandonada **desaparece** y vuelve a haber un cabo suelto en el ovillo para fusionar otra aguja (2 s). Mientras exista una aguja con hilo, el cabo no está disponible y no se puede crear otra (R17) |
+
+### 4.2 Interrupciones (R14)
+
+Abrir el menú o una ficha, perder el seguimiento de un mando o perder la sesión **interrumpe** cualquier acción en curso:
+- La fusión se cancela y los objetos siguen como estaban.
+- El proyectil tensado se desencaja sin disparar y vuelve a la mano.
+- El tirón del hilo se suelta y el hilo queda colgando.
+- Ningún recurso se pierde.
+
+Al reanudar, las acciones exigen **entradas nuevas**: un grip que se soltó durante la interrupción nunca dispara.
 
 ## 5. Interfaz React
 
@@ -59,13 +85,13 @@ Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-y-caídas). Se considera ca�
 |---|---|---|
 | Inicio | 2D | Título, comprobación de `immersive-vr`, **Entrar en VR** y opciones |
 | Opciones | Inicio y menú de muñeca | Confort, modo zurdo, volumen |
-| Menú de muñeca | VR (Y) | Libreta, "Recoger canicas" (solo antes del salto; bloqueado durante el fundido), "Volver al último punto seguro", opciones, salir |
+| Menú de muñeca | VR (Y) | Libreta, "Recoger canicas" (solo antes del salto; bloqueado durante el fundido; cancela también las canicas en vuelo), "Cortar hilo" (solo mientras existe la aguja con hilo), "Volver al último punto seguro", opciones, salir |
 | Final | VR y 2D | Tiempo total y "Jugar otra vez" |
 | Depuración | Solo en desarrollo | FPS, ir a una zona, ver colisionadores y puntos seguros |
 
-**Estado:** un único almacén (Zustand) para los eventos discretos: zona, desbloqueos, puntos seguros, inventario y opciones. Las poses y animaciones van en refs y `useFrame`, no en el estado de React.
+**Estado:** un único almacén (Zustand) para los eventos discretos: zona, desbloqueos, puntos seguros, inventario y opciones. Las poses, las animaciones y el **progreso de la fusión** van en refs, uniformes y `useFrame`, no en el estado de React. Solo se publican eventos discretos, como "fusión completada" (R18).
 
 **Reinicio y sesión (C18):**
 - "Jugar otra vez" restablece de una vez el estado, el inventario, los anclajes, los mecanismos y la escala del jugador (12 cm).
-- Si se pierde la sesión XR o el seguimiento: pausa de la simulación. Al volver, el jugador aparece en el último punto seguro.
+- Si se pierde la sesión XR o el seguimiento: interrupción (§4.2) y pausa de la simulación. Al volver, el jugador aparece en el último punto seguro. Si ocurre durante el salto de canicas, ver [13 §7.2](13_cotas_y_mapa_v3.md#72-caídas-y-recuperación-r05-r06).
 - El final ("vuelves a tu tamaño") es solo una animación de cámara. No cambia la escala guardada.

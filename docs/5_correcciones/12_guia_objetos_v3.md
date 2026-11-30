@@ -1,6 +1,6 @@
 # Guía de objetos · versión 3
 
-**Complementa a:** [flujo v3](11_flujo_v3.md) · **Fecha:** 27/11/2026 · **Estado:** propuesta, pendiente de cierre por Roi. La [guía v2](06_guia_objetos_corregida.md) se conserva.
+**Complementa a:** [flujo v3](11_flujo_v3.md) · **Fecha:** 30/11/2026 (revisión R01–R20, [17](17_revision_v3_unificada.md)) · **Estado:** propuesta, pendiente de cierre por Roi. La [guía v2](06_guia_objetos_corregida.md) se conserva.
 Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión de Roi. Las fusiones siguen las decisiones de Roi del 30/11/2026 en [`fusion.md`](../6_mecanicas/fusion.md): un objeto en cada mano, juntar y mantener.
 
 ---
@@ -17,7 +17,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 | Clavos | Munición | 2 | Al caer la bolsa | Carcaj (ilimitados) |
 | Canica 1 | Recurso | 5 | Al recogerla tras parar el robot | Cinto |
 | Canica 2 | Recurso | 6 | Al recogerla tras cortar la bandejita | Cinto |
-| Clavo-canica | Munición especial | 6 | Fusión clavo con chicle + canica (2 s; después 1 s) | Mano o arco |
+| Clavo-canica | Munición especial | 6 | Fusión clavo con chicle + canica (2 s; después 1 s) | En la mano o encajado en el arco; si se recupera, vuelve la canica suelta al cinto |
 | Carrete vacío | Escenario (práctica) | 0 | — | — |
 | Ovillo | Escenario (material fijo) | 1 | — | No |
 | Cartón | Escenario | 1 | — | — |
@@ -48,7 +48,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Montaje (fusión, 3 s):** el clip cerrado en una mano y la goma en la otra. Juntas las manos y mantienes: aparece el contorno del arco, el clip se abre solo y la goma se engancha en sus puntas, ya pretensada. El arco aparece en la mano del clip. Si separas las manos o sueltas uno, ver [reglas de fusión del flujo](11_flujo_v3.md#36-fusión-decisión-de-roi-30112026).
 - **Disparar:** una mano sujeta el arco. Con la otra acercas un proyectil a la goma, que encaja solo; tensas y sueltas el agarre.
 - **Fichas:** clip: *"Clip. Júntalo con la goma y mantén las manos unidas."* · goma: *"Goma elástica. Júntala con el clip y mantén las manos unidas."* · arco: *"Arco. Dispara lo que lleves en el carcaj."*
-- **Si fallas:** si caen fuera de alcance, vuelven a su sitio sin duplicarse. Se pueden lanzar a mano, sin efecto en ningún puzle.
+- **Si fallas:** clip y goma, si caen fuera de alcance, vuelven a su sitio sin duplicarse, y se pueden lanzar a mano sin efecto en ningún puzle. **El arco** se enfunda solo si lo sueltas cerca de la cadera (decisión de Roi). Soltado en otro sitio cae, no se lanza, y vuelve al cinto a los 2 s.
 
 ### Aguja con hilo
 - **Qué es:** una aguja con el hilo del ovillo atado **por el centro**. Funciona como un pasador.
@@ -56,7 +56,8 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Montaje (fusión, 2 s):** con el arco colgado, una mano saca una aguja del carcaj y la otra agarra el **cabo suelto** del ovillo. Juntas las manos y mantienes: el hilo se anuda en el centro de la aguja, que queda unida al ovillo.
 - **Uso:** la disparas al **ojal** del cartón. Al tensarse el hilo, gira y se traba de través. Después **agarras el hilo y tiras** con un gesto firme (umbral de gesto, sin física de cuerda).
 - **Ficha:** *"Aguja con hilo. Pásala por un ojal y tira."*
-- **Si fallas:** si no entra, el hilo se recoge solo y la aguja con hilo vuelve junto al ovillo, ya montada (no hay que repetir la fusión). Si sueltas el hilo, queda colgando para retomarlo. Al formarse la rampa, desaparece.
+- **Una sola a la vez:** mientras exista, el ovillo no ofrece otro cabo. No cuenta para el límite de 24 proyectiles.
+- **Si fallas o la lanzas (decisión de Roi):** si queda **cerca**, la vuelves a coger sin cortar el hilo. Si queda **fuera de alcance**, "Cortar hilo" (menú de muñeca) la hace desaparecer y deja un cabo nuevo en el ovillo para fusionar otra aguja (2 s). Si sueltas el hilo durante el tirón, queda colgando para retomarlo. Al formarse la rampa, desaparece.
 
 ### Clavos
 - **Qué son:** clavos de la bolsa, como estacas.
@@ -71,7 +72,8 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Montaje (toque + fusión):** con el arco colgado, tocas el paquete de chicles con un clavo y le queda una bolita rosa en la cabeza. Con la otra mano coges una canica del cinto, juntas las manos y mantienes **2 s** la primera vez y **1 s** las siguientes: el chicle envuelve la canica. El clavo-canica aparece en la mano del clavo, se encaja como cualquier proyectil y vuela como **un solo objeto** (licencia de juego). Si lo sueltas sin dispararlo, sigue montado.
 - **Uso:** uno a la **pata de madera** de la mesa y otro a la **diana**, en cualquier orden. Con los dos se enlazan y caminas hacia el disco de la pata.
 - **Ficha:** *"Canicas enlazadas. Junta una con un clavo con chicle y dispáralas a una pata de la mesa y a la diana de arriba. Con una abajo y otra arriba, se abre un paso."*
-- **Si fallas:** si no se anclan (o si las lanzas a mano), vuelven al cinto a los 2 s. Si quedan en el mismo nivel: *"Necesitas una canica en la pata y otra en la diana."* "Recoger canicas" las devuelve antes del salto, también las que están en vuelo, sin duplicarlas. Tras el salto, el portal se apaga (decisión de Roi).
+- **Dónde se anclan:** abajo, solo en la **franja de veta clara** de las patas (de 0,3 a 1,2 m percibidos), y el disco aparece apoyado en el suelo. Arriba, en toda la cara de la diana.
+- **Si fallas (decisión de Roi):** si un clavo-canica no se ancla, se lanza a mano o se retira con "Recoger canicas", **el clavo se descarta y vuelve la canica suelta** al cinto (a los 2 s si cayó). Hay que fusionarla otra vez (1 s). Si se suelta sin disparar y queda al alcance, sigue montado. Si quedan en el mismo nivel: *"Necesitas una canica en la pata y otra en la diana."* "Recoger canicas" cancela también las que están en vuelo, y nunca hay más de dos canicas. El salto guarda PS7 y después apaga el portal. Si se interrumpe antes, vuelves a PS6 con el enlace intacto.
 
 ---
 
@@ -97,7 +99,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Zona 3.** Regla de pie en la repisa, al otro lado de un hueco de 20 cm, inclinada hacia ti y frenada por un **calzo de goma de borrar que asoma por su costado**.
 - **Solución:** desde la esquina de la mesa baja, un **clavo al costado de la goma** la saca de lado. La regla cae y forma el puente. Una aguja se clava sin moverla.
 - **Fichas:** goma: *"Goma de borrar. Frena la regla. Demasiado pesada para una aguja; quizá se pueda sacar de lado."* · regla: *"Regla de madera. Si cayera, llegaría hasta aquí."*
-- **Si fallas:** si el clavo da en la regla o de frente en la goma, la regla solo tiembla.
+- **Si fallas:** si el clavo da en la regla o de frente en la goma, la regla solo tiembla y el costado de la goma brilla un instante como pista.
 
 ### Cajonera de tornillería y pila de libros
 - **Zona 4.** Un módulo bajo cuyo techo es la **repisa** y, encima, tres **cajones de presión** en columnas escalonadas en la cara de la mesa baja. Cada cajón abierto saca una tapa que es un peldaño de 0,9 m percibidos.
@@ -106,16 +108,17 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 
 ### Robot aspirador y base de carga
 - **Zona 5.** Patrulla un pasillo de su mismo ancho, de A a B (delante de la abertura a Z6). No se puede rodear ni saltar. Deja una franja limpia. Su base de carga, quieta, lleva la pegatina.
-- **Solución:** clavo al **OFF** (modo descontrolado, recorrido de A a C) → aguja a la botella → charco en C → cortocircuito **más allá de la abertura**, que queda libre. Rueda fuera la canica 1.
+- **Solución:** clavo al **OFF** (modo descontrolado, recorrido alargado hasta la botella) → aguja a la botella → charco → cortocircuito **más allá de la abertura**, que queda libre. La canica 1 sale despedida **hacia la abertura**, al alcance del jugador. El charco se puede pisar.
+- **No se puede colar nadie:** en patrulla normal el robot tapa siempre la abertura. En modo descontrolado, cruzar su umbral cuenta como ser alcanzado.
 - **Ficha:** *"Robot aspirador. Botón OFF arriba. ¡No usar sobre superficies mojadas!"*
-- **Si fallas:** si te toca en marcha, vuelves a lo alto de la cajonera.
+- **Si fallas:** si te toca en marcha, vuelves al último punto seguro conquistado (lo alto de la cajonera).
 
 ### Botella y charco
 - **Zona 5.** Botellín en una balda sobre C, con un punto frágil. Solo la perfora una aguja.
 - **Fichas:** botella: *"Botella de plástico. Su pared es fina por un lado."* · charco: *"El recorrido normal no llega al charco; en el modo descontrolado sí."*
 
 ### Chicle
-- **Zona 6.** Paquete abierto junto a una pata. Es fijo. Se toca con un clavo y le deja una bolita rosa en la cabeza. Ficha: *"Chicle. Pégalo a la cabeza de un clavo y junta el clavo con una canica."*
+- **Zona 6.** Paquete abierto junto a una pata. Es fijo. Se toca con un clavo y le deja una bolita rosa en la cabeza. Ficha: *"Chicle. Pégalo a la cabeza de un clavo y junta el clavo con una canica."* La bolita pertenece a **ese** clavo: si lo sueltas, lo disparas o lo lanzas sin fusionar, se va con él, y el siguiente clavo del carcaj sale sin chicle.
 
 ### Diana de corcho
 - **Zona 6.** En un **atril inclinado 45°** en el borde del tablero, mirando a la base de la mesa. Ficha: *"Diana de corcho. Un clavo se queda bien clavado aquí."*
@@ -124,6 +127,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 - **Zona 7.** Plomada de latón de 6 cm y 200 g, colgada de un hilo del brazo de un flexo. Un **pestillo** la retiene levantada a un lado.
 - **Solución:** clavo al pestillo → oscila despacio sobre la bandeja → aguja al hilo. Cae siempre dentro, rueda al centro y pulsa con su peso.
 - **Fichas:** plomada: *"Plomada. Pesa diez veces más que tú."* · pestillo: *"Pestillo. Retiene la plomada."*
+- **Al caer:** entra siempre en la bandeja y un asentamiento controlado la deja quieta sobre el pulsador el segundo que hace falta (aprobado por Roi).
 - **Si fallas:** antes del pestillo, el hilo no se corta. Si fallas el hilo, sigue oscilando.
 
 ### La máquina

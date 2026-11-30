@@ -10,7 +10,7 @@ Despiertas diminuto en el taller de un inventor. Con un arco hecho de un clip y 
 
 ## Estado
 
-- **Diseño del flujo: cerrado** (27/11/2026) y **en corrección**: **versión 3** tras dos rondas de revisión de Gemini y Codex en [`docs/5_correcciones/`](docs/5_correcciones/README.md), pendiente de las decisiones de fusión, la fase 0 y el cierre de Roi.
+- **Diseño del flujo: cerrado** (27/11/2026) y **en corrección**: **versión 3** tras dos rondas de revisión de Gemini y Codex en [`docs/5_correcciones/`](docs/5_correcciones/README.md), con la fusión decidida y la segunda revisión aplicada (R01–R21), pendiente de la fase 0 y del cierre de Roi.
 - Siguiente fase: prueba técnica en el visor (fase 0), mapa con medidas, lista de modelos 3D y guion técnico.
 
 ## Índice

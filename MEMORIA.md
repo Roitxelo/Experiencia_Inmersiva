@@ -40,6 +40,7 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 | 26 | 30/11/2026 | Decisiones de Roi sobre la fusión y aplicación en la v3 | `docs/6_mecanicas/fusion.md`, `docs/5_correcciones/10`–`12`, `14`, `README.md` |
 | 27 | 30/11/2026 | Recuperación de canicas e hilo, asentamiento de plomada y bloqueo de acceso a Z6 | `docs/5_correcciones/10`–`14`, `docs/6_mecanicas/fusion.md` |
 | 28 | 30/11/2026 | Reversión de la aplicación de decisiones y archivo del informe de Codex | `docs/5_correcciones/15_informe_codex_v3.md`, `16_decisiones_roi_revision_v3.md` |
+| 29 | 30/11/2026 | Unión de las revisiones de la v3 (Gemini y Codex) y aplicación con las decisiones de Roi | `docs/5_correcciones/17_revision_v3_unificada.md`, 10–14, `docs/6_mecanicas/fusion.md` |
 
 ---
 
@@ -503,3 +504,31 @@ Registro paso a paso de todo el trabajo. Cada entrada indica fecha, quién parti
 **Trabajo realizado:** se revirtieron los cambios de `9fa19dc` en los archivos 10–14 y `docs/6_mecanicas/fusion.md`, devolviéndolos al estado anterior a ese commit. Se conserva el historial Git y la entrada 27, señalada como revertida. Se guardó `docs/5_correcciones/15_informe_codex_v3.md` con el texto original del informe enviado en el chat (veredicto, X01–X19 y cuatro preguntas), y `16_decisiones_roi_revision_v3.md` con las respuestas literales de Roi y su alcance, separadas de las concreciones técnicas que había añadido Codex.
 
 **Estado:** las respuestas quedan documentadas, sin aplicarse al flujo, guía, cotas, controles ni documento de fusión. Los restantes hallazgos técnicos siguen abiertos. Commit local como Roitxelo, sin push.
+
+---
+
+## Entrada 29 · 30/11/2026 · Revisión unificada de la v3 y aplicación
+
+**Participan:** Roi + Gemini + Codex + Claude
+
+**Contexto:** Gemini (G01–G10, "listo con ajustes") y Codex (X01–X19 en `15_informe_codex_v3.md`, "no listo") revisaron la v3. Roi respondió a Codex en `16_decisiones_roi_revision_v3.md` (aplicación revertida en la entrada 28) y a Gemini por chat. Pidió unir los dos informes, aplicar las correcciones respetando sus decisiones y preguntarle solo lo imprescindible.
+
+**Decisiones de Roi:**
+- Clavo-canica recuperado (al fallar, lanzarlo o "Recoger canicas"): el clavo se descarta y vuelve la canica suelta, que hay que fusionar de nuevo.
+- Aguja con hilo: si queda cerca se recoge; si no, se corta el hilo y queda un cabo nuevo para fusionar otra.
+- Asentamiento final controlado de la plomada.
+- No debe poder colarse nadie a Z6 con el robot en marcha.
+- El arco solo se enfunda al soltarlo cerca de la cadera.
+- El rayo sin arco lo decide Claude.
+
+**Trabajo realizado:** `17_revision_v3_unificada.md` une los dos informes en R01–R21 (todos reales o parciales; X16 corrige un cálculo de Claude) y se aplican en:
+- `13`: velocidad de los proyectiles (8–25 m/s); alcance del salto al subir (≈ 1,19 m) y separaciones de ≤ 4 cm entre cajones; posiciones del pasillo (el robot tapa siempre la abertura, umbral en modo descontrolado, parada con 1,75 m de margen, canica 1 hacia la abertura); superficies autorizadas por progreso; medición de caídas entre superficies; el salto como transacción; anclajes del disco y de la diana; ≥ 40 cm libres en Z7; péndulo recalculado (≈ 1,84 m < 2,25 m) y asentamiento.
+- `14`: arco que se enfunda en la cadera y vuelve a los 2 s; rayo desde la mano que pulsa el gatillo (salvo la del arco); fichas fijas restauradas (E12); cierre atómico de la fusión; chicle propio de cada clavo; colisiones decorativas de lo lanzado; excepciones al límite de 24; recuperación de recursos especiales; "Cortar hilo" en el menú de muñeca; interrupciones comunes; progreso de la fusión fuera de Zustand.
+- `11` y `12`: las mismas reglas en el recorrido, la tabla de fallos y las fichas, más la pista del costado de la goma y las fechas actualizadas.
+- `docs/6_mecanicas/fusion.md`: §10 con las decisiones cerradas, reglas 8 y 9 (cierre atómico e interrupción), chicle por instancia y nota sobre el estado por fotograma.
+- `10`: estado de los puntos C tras la revisión.
+
+**Concreciones de Claude que Roi puede cambiar:** "Cortar hilo" como opción del menú de muñeca; la aguja abandonada desaparece; el umbral de la abertura en modo descontrolado; el arco soltado lejos de la cadera cae y no se lanza.
+
+**Pendiente:** fase 0 en las Quest 3 (salto y separaciones, velocidad hasta la diana, fusión, arco, clavo-canica, lanzar a mano, CPU/GPU) y cierre de la v3 por Roi. Fuera del flujo: investigación e idioma. No se ha modificado la v2 (01–09) ni `docs/3_diseno/`.
+

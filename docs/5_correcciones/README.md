@@ -16,6 +16,8 @@ Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemin
 | 27/11/2026 | Claude | Une 08 y 09 en C01–C23 y redacta la **v3** (10–14); la v2 se conserva |
 | 30/11/2026 | Roi | El portal de canicas se apaga tras el salto (C07) |
 | 30/11/2026 | Roi | Cierra las 5 decisiones de [`fusion.md`](../6_mecanicas/fusion.md): fusión a dos manos para el arco (3 s), la aguja con hilo (2 s) y el clavo-canica (2 s y luego 1 s), y lanzar a mano sin resolver puzles. Claude las aplica en 10–12 y 14 |
+| 30/11/2026 | Gemini · Codex | Revisión de la v3: G01–G10 (por chat) y [X01–X19](15_informe_codex_v3.md); [respuestas de Roi](16_decisiones_roi_revision_v3.md) |
+| 30/11/2026 | Claude | Une las dos revisiones en R01–R21 ([17](17_revision_v3_unificada.md)) y las aplica en 11–14 y `fusion.md` |
 | — | Roi | Fase 0 y cierre de la v3 |
 
 **Estado tras Codex:** hay problemas abiertos de geometría, progresión y controles; consultar la reauditoría de 01 y el informe 08. La v2 no está certificada como libre de errores.
@@ -41,6 +43,9 @@ Carpeta de trabajo para corregir los errores del [informe de coherencia de Gemin
 | 12 | [guia_objetos_v3.md](12_guia_objetos_v3.md) | **Guía de objetos v3** |
 | 13 | [cotas_y_mapa_v3.md](13_cotas_y_mapa_v3.md) | Convenciones, salto, cotas, límites contra atajos, planta, péndulo y puntos seguros |
 | 14 | [controles_confort_interfaz_v3.md](14_controles_confort_interfaz_v3.md) | Mandos, confort, rendimiento, interfaz React y reinicio |
+| 15 | [informe_codex_v3.md](15_informe_codex_v3.md) | Revisión de Codex de la v3 (X01–X19) |
+| 16 | [decisiones_roi_revision_v3.md](16_decisiones_roi_revision_v3.md) | Respuestas de Roi a esa revisión |
+| 17 | [revision_v3_unificada.md](17_revision_v3_unificada.md) | **Revisión R01–R21**: Gemini y Codex unidos, con las decisiones de Roi aplicadas |
 
 ## Cómo se trabaja aquí
 
