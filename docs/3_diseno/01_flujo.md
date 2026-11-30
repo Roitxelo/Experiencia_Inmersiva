@@ -1,11 +1,10 @@
-# Flujo del juego · versión 3
+# Flujo del juego
 
-**Proyecto:** Experiencia inmersiva · Meta Quest 3 · WebXR + React
-**Fecha:** 30/11/2026 (revisión tras los informes v3 de Gemini y Codex)
-**Estado:** **propuesta, pendiente de cierre por Roi.** Parte de la [v2](05_flujo_corregido.md) (que se conserva) e incorpora las revisiones de Codex ([08](08_revision_codex.md)) y Gemini ([09](09_segunda_auditor_a_de_coherencia_flujo_v2.md)), unificadas en la [lista C01–C23](10_lista_unificada_v3.md), y la segunda ronda (Gemini G01–G10, Codex [X01–X19](15_informe_codex_v3.md)), unificada en la [revisión R01–R20](17_revision_v3_unificada.md) con las [respuestas de Roi](16_decisiones_roi_revision_v3.md). Sustituirá a `docs/3_diseno/flujo_definitivo.md` cuando Roi la cierre.
-**Documentos de apoyo:** [guía v3](12_guia_objetos_v3.md) · [cotas v3](13_cotas_y_mapa_v3.md) · [controles v3](14_controles_confort_interfaz_v3.md).
+**Proyecto:** Experiencia inmersiva · Meta Quest 3 · WebXR + React  
+**Versión:** 3 · **congelada el 30/11/2026** · vigente. **Historial:** las versiones anteriores y las revisiones están en [`4_historico`](../4_historico/README.md).  
+**Documentos del diseño:** [flujo](01_flujo.md) · [objetos](02_objetos.md) · [cotas y mapa](03_cotas_y_mapa.md) · [controles e interfaz](04_controles_e_interfaz.md) · [fusión](05_fusion.md) · [decisiones](06_decisiones.md) · [implementación y fase 0](07_implementacion_fase0.md) · [índice](README.md)
 
-**Marcas:** 👤 pendiente de una decisión de Roi · 🧪 se valida en la fase 0. La mecánica de **fusión** sigue las decisiones de Roi del 30/11/2026 en [`fusion.md`](../6_mecanicas/fusion.md).
+**Marcas:** 👤 pendiente de una decisión de Roi · 🧪 se valida en la fase 0. La mecánica de **fusión** sigue las decisiones de Roi del 30/11/2026 en [fusión](05_fusion.md).
 
 ---
 
@@ -48,7 +47,7 @@ Para llegar a ella fabricarás un **arco** fusionando lo que encuentres en el su
 ### 3.2 Movimiento
 - **Caminar** con el joystick izquierdo, **girar por pasos** con el derecho y **saltar** con A. El salto es fijo: 1,0 m de altura y 1,8 m de alcance percibidos (C05).
 - **No hay teletransporte** hasta enlazar las dos canicas.
-- Viñeta y giro por pasos por defecto. Saltos asistidos, giro suave y modo sentado como opciones ([14](14_controles_confort_interfaz_v3.md)). 🧪
+- Viñeta y giro por pasos por defecto. Saltos asistidos, giro suave y modo sentado como opciones ([14](04_controles_e_interfaz.md)). 🧪
 
 ### 3.3 Inventario
 - **Munición ilimitada** en un **carcaj** detrás del hombro. **X** elige el tipo del siguiente proyectil. Como máximo hay 24 proyectiles visibles a la vez, y los antiguos se desvanecen (C17). El clavo-canica anclado y la aguja con hilo nunca se reciclan mientras estén activos (R10).
@@ -66,7 +65,7 @@ Para llegar a ella fabricarás un **arco** fusionando lo que encuentres en el su
 - Abrir el menú o perder el seguimiento **interrumpe** la fusión, el tensado o el tirón sin perder nada. Al volver hacen falta entradas nuevas (R14).
 
 ### 3.6 Fusión (decisión de Roi, 30/11/2026)
-Los objetos combinados se crean **fusionando**: agarras un objeto con cada mano, **juntas las manos** (a menos de 10 cm entre los puntos de unión, sin chocar los mandos) y **mantienes**. Un anillo se llena entre las manos, los objetos brillan, saltan chispas y la vibración sube en los dos mandos. Al completarse, destello y el resultado aparece en la mano del objeto base. Detalle en [`fusion.md`](../6_mecanicas/fusion.md).
+Los objetos combinados se crean **fusionando**: agarras un objeto con cada mano, **juntas las manos** (a menos de 10 cm entre los puntos de unión, sin chocar los mandos) y **mantienes**. Un anillo se llena entre las manos, los objetos brillan, saltan chispas y la vibración sube en los dos mandos. Al completarse, destello y el resultado aparece en la mano del objeto base. Detalle en [fusión](05_fusion.md).
 
 | Receta | Zona | Duración | Condición |
 |---|---|---|---|
@@ -99,7 +98,7 @@ MESA DE TRABAJO (90)                          ABERTURA       PASILLO  A ····
 [7 Máquina y plomada] <== portal == [6 Base de la mesa] <──── B      [5 Robot: patrulla delante de B; descontrolado hasta el charco]
 ```
 
-Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
+Medidas y reglas de conexión en [cotas y mapa](03_cotas_y_mapa.md).
 
 ---
 
@@ -146,7 +145,7 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 4. Llegas a **lo alto de la cajonera** (PS5): desde ahí se domina el pasillo del robot.
 
 ### Zona 5 · El robot aspirador (Objetivo 3)
-1. Abajo, el **robot** patrulla un **pasillo** justo de su ancho, yendo y viniendo **delante de una abertura** lateral (B) que da a la base de la mesa de trabajo. No se puede rodear ni saltar (1,35 m). Deja una **franja limpia** en el polvo, de pared a pared, que cubre la abertura: es su territorio. La pila de libros llega al pasillo en A, fuera de su alcance (posiciones en [13 §5.1](13_cotas_y_mapa_v3.md#51-pasillo-del-robot-r01-r02)).
+1. Abajo, el **robot** patrulla un **pasillo** justo de su ancho, yendo y viniendo **delante de una abertura** lateral (B) que da a la base de la mesa de trabajo. No se puede rodear ni saltar (1,35 m). Deja una **franja limpia** en el polvo, de pared a pared, que cubre la abertura: es su territorio. La pila de libros llega al pasillo en A, fuera de su alcance (posiciones en [cotas §5.1](03_cotas_y_mapa.md#51-pasillo-del-robot-r01-r02)).
 2. Más allá del final de la franja, hacia el fondo del pasillo, hay una **botella** con líquido de color en una balda. Junto a la pared, la **base de carga**, quieta, lleva la pegatina *"¡No usar sobre superficies mojadas!"*, que también está en el robot.
 3. **Clavo al botón OFF:** es una **trampa**. Luces rojas y ruido: el robot acelera y **alarga su recorrido** hasta pasar bajo la botella.
 4. **Aguja al punto frágil de la botella** (el clavo rebota): chorro y **charco** bajo la balda.
@@ -167,7 +166,7 @@ Medidas y reglas de conexión en [13](13_cotas_y_mapa_v3.md).
 1. La máquina tiene un **pulsador de seta** en el centro de una **bandeja en embudo** de 4,5 m percibidos. Ficha: *"Botón de seguridad. Necesita un peso de 150 g apoyado un segundo. Tú pesas unos 20."* Ni un empujón ni un clavo lo activan (C08).
 2. Del brazo de un **flexo** cuelga una **plomada** de 200 g, que un **pestillo** retiene **levantada a un lado**.
 3. **Clavo al pestillo:** la plomada oscila despacio (3,5 s por vaivén), siempre sobre la bandeja. Ahora el hilo se puede cortar.
-4. **Aguja al hilo.** El botón se ilumina cuando la plomada pasa por el centro, como ayuda. Cortes cuando cortes, la plomada cae **dentro** (cálculo en [13 §6](13_cotas_y_mapa_v3.md#6-péndulo-c04-r15)). Un **asentamiento controlado** la lleva rodando al centro y la deja quieta sobre el pulsador el segundo que necesita (aprobado por Roi, R15).
+4. **Aguja al hilo.** El botón se ilumina cuando la plomada pasa por el centro, como ayuda. Cortes cuando cortes, la plomada cae **dentro** (cálculo en [cotas §6](03_cotas_y_mapa.md#6-péndulo-c04-r15)). Un **asentamiento controlado** la lleva rodando al centro y la deja quieta sobre el pulsador el segundo que necesita (aprobado por Roi, R15).
 5. **Final:** destello blanco, el taller "encoge" y vuelves a tu tamaño. Pantalla final con tu tiempo.
 
 ---
@@ -251,14 +250,12 @@ El chicle no se desbloquea: es material fijo de la zona 6.
 | Seleccionar o activar | Resalte, inspección y agarre |
 | Respuesta visual | Resalte, ficha y consecuencias de cada puzle |
 | Respuesta visual o sonora | Fusiones (anillo, chispas, vibración), lluvia de clavos, chispas del robot, destello final |
-| Interfaz React | Inicio, opciones, menú de muñeca y final ([14 §5](14_controles_confort_interfaz_v3.md#5-interfaz-react)) |
+| Interfaz React | Inicio, opciones, menú de muñeca y final ([controles §5](04_controles_e_interfaz.md#5-interfaz-react)) |
 
 ---
 
-## 10. Pendiente para cerrar la v3
+## 10. Estado y siguiente paso
 
-1. ✅ **C07:** el portal se apaga tras el salto (decidido por Roi).
-2. ✅ **`fusion.md` §10:** decidido por Roi (30/11/2026) y aplicado: fusión A, arco 5.1.b (3 s), clavo-canica 5.2.a (2 s y luego 1 s), aguja con hilo como fusión (2 s) y lanzar a mano sin resolver puzles.
-3. ✅ **Segunda revisión de la v3** (Gemini G01–G10 y Codex X01–X19): unificada y aplicada en [17](17_revision_v3_unificada.md).
-4. 🧪 **Fase 0** en las Quest 3: fusión (distancia de unión, duraciones, hápticos), arco, saltos de 0,9 m con su separación, velocidad de los proyectiles hasta la diana, clavo-canica, lanzar a mano y medición de CPU/GPU. Después, el mapa medido.
-5. 👤 Fuera del flujo: investigación con tus palabras e idioma de la entrega.
+1. ✅ **Versión 3 congelada (30/11/2026).** Incluye todas las decisiones de Roi ([registro](06_decisiones.md)) y tres rondas de revisión de Gemini y Codex, archivadas en [`4_historico`](../4_historico/README.md). No se harán más revisiones en papel.
+2. 🧪 **Fase 0** en las Quest 3: salto, bajada por los libros, velocidad de los proyectiles y tiro a la diana, fusión (distancia, duraciones, hápticos), enfundado del arco, lanzar a mano, reacción del robot y CPU/GPU. Lista completa en [implementación y fase 0](07_implementacion_fase0.md). Después, el mapa medido.
+3. 👤 Fuera del flujo: investigación con tus palabras e idioma de la entrega.

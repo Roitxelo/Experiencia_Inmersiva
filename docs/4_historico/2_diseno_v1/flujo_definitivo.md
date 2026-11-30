@@ -1,12 +1,12 @@
 # Flujo definitivo del juego
 
-> ⚠️ **Desactualizado (30/11/2026).** Este documento es la versión 1, cerrada el 27/11/2026. Tras tres rondas de revisión, la versión en curso es la **v3** de [`docs/5_correcciones/`](../5_correcciones/README.md): [flujo v3](../5_correcciones/11_flujo_v3.md). Esta carpeta se actualizará cuando Roi cierre la v3; entonces este archivo pasará a `docs/4_historico/`.
+> ⚠️ **Histórico: versión 1 (cerrada el 27/11/2026), no vigente.** El diseño vigente es la versión 3, congelada el 30/11/2026, en [`docs/3_diseno`](../../3_diseno/README.md).
 
 **Proyecto:** Experiencia inmersiva · Meta Quest 3 · WebXR + React
 **Fecha de cierre:** 27/11/2026
 **Estado:** **definitivo** (cerrado por Roi). Cualquier cambio posterior se registrará en `MEMORIA.md` y en este documento.
 **Documento complementario:** [Guía de objetos](guia_objetos.md): qué es cada objeto, dónde está, cuándo se desbloquea, cómo se usa y qué pasa si fallas.
-**Historial del debate:** [`docs/4_historico/`](../4_historico/README.md).
+**Historial del debate:** [`docs/4_historico/`](../README.md).
 
 > Sigue siendo una versión de diseño: el mapa con medidas, la lista de modelos 3D y el guion técnico vendrán después. Los tiempos y la comodidad se validarán en las Quest 3.
 

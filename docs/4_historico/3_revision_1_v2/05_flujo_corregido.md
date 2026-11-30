@@ -2,7 +2,7 @@
 
 **Proyecto:** Experiencia inmersiva · Meta Quest 3 · WebXR + React
 **Fecha:** 27/11/2026
-**Estado:** **propuesta corregida, pendiente de revisión de Roi y Codex.** Sustituirá a [`docs/3_diseno/flujo_definitivo.md`](../3_diseno/flujo_definitivo.md) cuando Roi la cierre. Hasta entonces, el definitivo no se toca.
+**Estado:** **propuesta corregida, pendiente de revisión de Roi y Codex.** Sustituirá a [`docs/3_diseno/flujo_definitivo.md`](../2_diseno_v1/flujo_definitivo.md) cuando Roi la cierre. Hasta entonces, el definitivo no se toca.
 **Corrige:** los errores de la [lista de errores](01_lista_errores.md). Cada cambio lleva su código (E01…E31).
 **Documentos de apoyo:** [guía de objetos corregida](06_guia_objetos_corregida.md) · [cotas y mapa](03_cotas_y_mapa.md) · [controles, confort e interfaz](04_controles_confort_interfaz.md).
 
@@ -265,4 +265,4 @@ El chicle no se desbloquea: es material fijo de la zona 6 (E20).
 - Antes del salto, “Recoger canicas” retira ambos anclajes y cualquier canica en vuelo de forma atómica, sin producir duplicados. Durante el fundido se bloquean lanzamientos y recuperación; al terminar se registra PS7. Sigue pendiente de Roi si el enlace permite volver: la revisión no redefine “un solo salto” como viajes ilimitados.
 - Hilo de la plomada: su estado retenido impide físicamente la acción de corte del juego, no solo el resalte. Tras accionar el pestillo se habilita el corte. Acertar termina el balanceo y activa una sola secuencia final. El volumen de recepción tras el corte sigue pendiente de verificar (E06).
 - Estado de objetos: la botella perforada no vuelve a perforarse; el charco permanece inspeccionable. El texto del charco es *"El recorrido normal no llega al charco; en el modo descontrolado sí."* Los mecanismos ya resueltos se pueden inspeccionar sin ofrecer otra activación.
-- Esta versión no cierra todavía el paso tras el robot detenido ni las cotas de saltos. Consultar [08_revision_codex.md](08_revision_codex.md) antes de declararla libre de errores.
+- Esta versión no cierra todavía el paso tras el robot detenido ni las cotas de saltos. Consultar [08_revision_codex.md](../4_revision_2_v3/08_revision_codex.md) antes de declararla libre de errores.

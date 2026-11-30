@@ -72,7 +72,7 @@ Gemini contó 24 hallazgos. Aquí se separan los que mezclaban varios problemas 
 
 ## Reauditoría de Codex · 27/11/2026
 
-Los ✅ de la tabla anterior describen la valoración original de Claude. **No certifican la v2 actual.** El estado actualizado es el siguiente; el informe completo y los hallazgos nuevos están en [08_revision_codex.md](08_revision_codex.md).
+Los ✅ de la tabla anterior describen la valoración original de Claude. **No certifican la v2 actual.** El estado actualizado es el siguiente; el informe completo y los hallazgos nuevos están en [08_revision_codex.md](../4_revision_2_v3/08_revision_codex.md).
 
 | ID | Estado actualizado | Motivo / cambio aplicado |
 |---|---|---|

@@ -1,7 +1,9 @@
-# Guía de objetos · versión 3
+# Guía de objetos
 
-**Complementa a:** [flujo v3](11_flujo_v3.md) · **Fecha:** 30/11/2026 (revisión R01–R20, [17](17_revision_v3_unificada.md)) · **Estado:** propuesta, pendiente de cierre por Roi. La [guía v2](06_guia_objetos_corregida.md) se conserva.
-Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión de Roi. Las fusiones siguen las decisiones de Roi del 30/11/2026 en [`fusion.md`](../6_mecanicas/fusion.md): un objeto en cada mano, juntar y mantener.
+**Versión:** 3 · **congelada el 30/11/2026** · vigente. **Historial:** las versiones anteriores y las revisiones están en [`4_historico`](../4_historico/README.md).  
+**Documentos del diseño:** [flujo](01_flujo.md) · [objetos](02_objetos.md) · [cotas y mapa](03_cotas_y_mapa.md) · [controles e interfaz](04_controles_e_interfaz.md) · [fusión](05_fusion.md) · [decisiones](06_decisiones.md) · [implementación y fase 0](07_implementacion_fase0.md) · [índice](README.md)
+
+Escala, medidas y física en [cotas y mapa](03_cotas_y_mapa.md). Marcas: 👤 decisión de Roi. Las fusiones siguen las decisiones de Roi del 30/11/2026 en [fusión](05_fusion.md): un objeto en cada mano, juntar y mantener.
 
 ---
 
@@ -45,7 +47,7 @@ Escala, medidas y física en [13](13_cotas_y_mapa_v3.md). Marcas: 👤 decisión
 ### Clip, goma y arco
 - **Qué son:** un clip grande caído del banco y una cinta elástica de mercería del costurero (7 cm sin tensar).
 - **Dónde están:** zona 0, junto al costurero.
-- **Montaje (fusión, 3 s):** el clip cerrado en una mano y la goma en la otra. Juntas las manos y mantienes: aparece el contorno del arco, el clip se abre solo y la goma se engancha en sus puntas, ya pretensada. El arco aparece en la mano del clip. Si separas las manos o sueltas uno, ver [reglas de fusión del flujo](11_flujo_v3.md#36-fusión-decisión-de-roi-30112026).
+- **Montaje (fusión, 3 s):** el clip cerrado en una mano y la goma en la otra. Juntas las manos y mantienes: aparece el contorno del arco, el clip se abre solo y la goma se engancha en sus puntas, ya pretensada. El arco aparece en la mano del clip. Si separas las manos o sueltas uno, ver [reglas de fusión del flujo](01_flujo.md#36-fusión-decisión-de-roi-30112026).
 - **Disparar:** una mano sujeta el arco. Con la otra acercas un proyectil a la goma, que encaja solo; tensas y sueltas el agarre.
 - **Fichas:** clip: *"Clip. Júntalo con la goma y mantén las manos unidas."* · goma: *"Goma elástica. Júntala con el clip y mantén las manos unidas."* · arco: *"Arco. Dispara lo que lleves en el carcaj."*
 - **Si fallas:** clip y goma, si caen fuera de alcance, vuelven a su sitio sin duplicarse, y se pueden lanzar a mano sin efecto en ningún puzle. **El arco** se enfunda solo si lo sueltas cerca de la cadera (decisión de Roi). Soltado en otro sitio cae, no se lanza, y vuelve al cinto a los 2 s.

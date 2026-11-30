@@ -2,7 +2,7 @@
 
 **Fecha:** 30/11/2026 · **Revisión:** Claude.
 **Fuentes:** el informe de Gemini sobre la v3 (G01–G10; veredicto "listo con ajustes"; se recibió por chat y no está en el repositorio), el [informe de Codex](15_informe_codex_v3.md) (X01–X19; veredicto "no listo") y las [respuestas de Roi](16_decisiones_roi_revision_v3.md). Se añaden las tres respuestas de Roi a las preguntas de Gemini del 30/11/2026.
-**Aplicado en:** [11 flujo](11_flujo_v3.md), [12 guía](12_guia_objetos_v3.md), [13 cotas](13_cotas_y_mapa_v3.md), [14 controles](14_controles_confort_interfaz_v3.md) y [`fusion.md`](../6_mecanicas/fusion.md). No se toca nada de 01–09 ni `docs/3_diseno/`.
+**Aplicado en:** [11 flujo](../../3_diseno/01_flujo.md), [12 guía](../../3_diseno/02_objetos.md), [13 cotas](../../3_diseno/03_cotas_y_mapa.md), [14 controles](../../3_diseno/04_controles_e_interfaz.md) y [`fusion.md`](../../3_diseno/05_fusion.md). No se toca nada de 01–09 ni `docs/3_diseno/`.
 
 ---
 

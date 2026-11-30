@@ -1,6 +1,8 @@
-# Mecánica de fusión (exploración)
+# Mecánica de fusión
 
-> **Estado:** **decidido por Roi el 30/11/2026** (ver [apartado 10](#10-decisiones-de-roi-30112026)). Las decisiones ya están aplicadas en la v3: [flujo](../5_correcciones/11_flujo_v3.md), [guía de objetos](../5_correcciones/12_guia_objetos_v3.md) y [controles](../5_correcciones/14_controles_confort_interfaz_v3.md).
+**Documentos del diseño:** [flujo](01_flujo.md) · [objetos](02_objetos.md) · [cotas y mapa](03_cotas_y_mapa.md) · [controles e interfaz](04_controles_e_interfaz.md) · [fusión](05_fusion.md) · [decisiones](06_decisiones.md) · [implementación y fase 0](07_implementacion_fase0.md) · [índice](README.md)
+
+> **Estado:** **decidido por Roi el 30/11/2026** (ver [apartado 10](#10-decisiones-de-roi-30112026)). Las decisiones están aplicadas en el diseño: [flujo](01_flujo.md), [guía de objetos](02_objetos.md) y [controles](04_controles_e_interfaz.md).
 > **Fecha:** 27/11/2026 (exploración) · 30/11/2026 (decisiones) · **Participan:** Roi (idea y decisiones) + Claude (investigación y opciones).
 
 ### Lo decidido, en breve
@@ -353,7 +355,7 @@ Roi lo plantea como última consideración. Opciones de menor a mayor alcance:
 
 **Recuperación (decisiones de Roi tras la revisión de la v3):** el clavo-canica recuperado vuelve como canica suelta. Para la aguja con hilo perdida existe "Cortar hilo", apuntando al ovillo o en el menú de muñeca. El arco solo se enfunda si se suelta cerca de la cadera.
 
-Aplicado en la v3: [flujo](../5_correcciones/11_flujo_v3.md), [guía](../5_correcciones/12_guia_objetos_v3.md) y [controles](../5_correcciones/14_controles_confort_interfaz_v3.md).
+Aplicado en la v3: [flujo](01_flujo.md), [guía](02_objetos.md) y [controles](04_controles_e_interfaz.md).
 
 ---
 

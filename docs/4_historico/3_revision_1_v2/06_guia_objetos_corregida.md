@@ -1,7 +1,7 @@
 # Guía de objetos · versión 2 (corregida)
 
 **Complementa a:** [flujo corregido](05_flujo_corregido.md)
-**Fecha:** 27/11/2026 · **Estado:** propuesta corregida, pendiente de revisión de Roi y Codex. Sustituirá a [`docs/3_diseno/guia_objetos.md`](../3_diseno/guia_objetos.md) cuando Roi la cierre. Los textos de las fichas son provisionales y se ajustarán al probarlos en el visor.
+**Fecha:** 27/11/2026 · **Estado:** propuesta corregida, pendiente de revisión de Roi y Codex. Sustituirá a [`docs/3_diseno/guia_objetos.md`](../2_diseno_v1/guia_objetos.md) cuando Roi la cierre. Los textos de las fichas son provisionales y se ajustarán al probarlos en el visor.
 
 Escala: el jugador mide 12 cm y pesa unos 20 g; todo se ve **15 veces más grande** ([tabla de escala](03_cotas_y_mapa.md#1-escala)).
 

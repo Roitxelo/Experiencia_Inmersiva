@@ -1,8 +1,9 @@
-# Controles, confort, caídas e interfaz · v3
+# Controles, confort, caídas e interfaz
 
-Sustituye a [04_controles_confort_interfaz.md](04_controles_confort_interfaz.md) para la v3 (ese archivo se conserva, con las precisiones de Codex). Resuelve C14, C15, C17, C18 y C21. **Revisión del 30/11/2026:** incorpora R07–R10, R13, R14, R16 y R17 de la [revisión de la v3](17_revision_v3_unificada.md). **Propuesta para validar en la fase 0.**
+**Versión:** 3 · **congelada el 30/11/2026** · vigente. **Historial:** las versiones anteriores y las revisiones están en [`4_historico`](../4_historico/README.md).  
+**Documentos del diseño:** [flujo](01_flujo.md) · [objetos](02_objetos.md) · [cotas y mapa](03_cotas_y_mapa.md) · [controles e interfaz](04_controles_e_interfaz.md) · [fusión](05_fusion.md) · [decisiones](06_decisiones.md) · [implementación y fase 0](07_implementacion_fase0.md) · [índice](README.md)
 
-> **Montaje del arco, la aguja con hilo y el clavo-canica:** por **fusión**, según las decisiones de Roi del 30/11/2026 en [`docs/6_mecanicas/fusion.md`](../6_mecanicas/fusion.md). Ver la regla en el [flujo v3 §3.6](11_flujo_v3.md#36-fusión-decisión-de-roi-30112026) y el apartado *Fusión* de abajo.
+> **Montaje del arco, la aguja con hilo y el clavo-canica:** por **fusión**, según las decisiones de Roi del 30/11/2026 en [fusión](05_fusion.md). Ver la regla en el [flujo §3.6](01_flujo.md#36-fusión-decisión-de-roi-30112026) y el apartado *Fusión* de abajo.
 
 ---
 
@@ -52,7 +53,7 @@ Los saltos del recorrido son de 0,9 m percibidos (C02). Cambiar los saltos por u
 
 ## 3. Caídas
 
-Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-superficies-y-caídas). Es caída aterrizar en una superficie no autorizada o bajar más de 6,5 cm entre la superficie de despegue y la de aterrizaje (no desde el punto más alto del salto). Hay un fundido de 0,5 s y se vuelve al último punto seguro conquistado. Pisar la franja limpia del robot en marcha hace que se gire, pite y se abalance (~0,4 s), y devuelve también al último punto seguro conquistado (normalmente PS5).
+Ver [cotas §7](03_cotas_y_mapa.md#7-puntos-seguros-superficies-y-caídas). Es caída aterrizar en una superficie no autorizada o bajar más de 6,5 cm entre la superficie de despegue y la de aterrizaje (no desde el punto más alto del salto). Hay un fundido de 0,5 s y se vuelve al último punto seguro conquistado. Pisar la franja limpia del robot en marcha hace que se gire, pite y se abalance (~0,4 s), y devuelve también al último punto seguro conquistado (normalmente PS5).
 
 ## 4. Rendimiento y estados
 
@@ -67,7 +68,7 @@ Ver [13 §7](13_cotas_y_mapa_v3.md#7-puntos-seguros-superficies-y-caídas). Es c
 |---|---|
 | **Clavo-canica** que falla el anclaje, se lanza a mano o se retira con "Recoger canicas" | **El clavo se descarta** (los clavos son ilimitados) y **vuelve la canica suelta** al cinto. Hay que fusionarla otra vez (1 s). Cada canica conserva su identidad: nunca hay más de dos |
 | Clavo-canica soltado sin disparar, dentro del alcance | Sigue montado en el suelo y se puede volver a coger |
-| Clavo-canica soltado sin disparar, **fuera de alcance** | Como si fallara: el clavo se descarta y vuelve la canica suelta al cinto a los 2 s (igual que en `fusion.md` §5.2) |
+| Clavo-canica soltado sin disparar, **fuera de alcance** | Como si fallara: el clavo se descarta y vuelve la canica suelta al cinto a los 2 s (igual que en `05_fusion.md` §5.2) |
 | **Aguja con hilo** (solo existe una a la vez y sigue unida al ovillo) | Si falla el ojal, cae o se lanza **cerca**, se vuelve a coger sin cortar el hilo. Si queda **fuera de alcance**, **el ovillo brilla** y ofrece **"Cortar hilo"** al apuntarlo y pulsar el gatillo (también está en el menú de muñeca; decisión de Roi, 30/11/2026): la aguja abandonada **desaparece** y vuelve a haber un cabo suelto en el ovillo para fusionar otra aguja (2 s). Mientras exista una aguja con hilo, el cabo no está disponible y no se puede crear otra (R17) |
 
 ### 4.2 Interrupciones (R14)
@@ -94,5 +95,5 @@ Al reanudar, las acciones exigen **entradas nuevas**: un grip que se soltó dura
 
 **Reinicio y sesión (C18):**
 - "Jugar otra vez" restablece de una vez el estado, el inventario, los anclajes, los mecanismos y la escala del jugador (12 cm).
-- Si se pierde la sesión XR o el seguimiento: interrupción (§4.2) y pausa de la simulación. Al volver, el jugador aparece en el último punto seguro. Si ocurre durante el salto de canicas, ver [13 §7.2](13_cotas_y_mapa_v3.md#72-caídas-y-recuperación-r05-r06).
+- Si se pierde la sesión XR o el seguimiento: interrupción (§4.2) y pausa de la simulación. Al volver, el jugador aparece en el último punto seguro. Si ocurre durante el salto de canicas, ver [cotas §7.2](03_cotas_y_mapa.md#72-caídas-y-recuperación-r05-r06).
 - El final ("vuelves a tu tamaño") es solo una animación de cámara. No cambia la escala guardada.

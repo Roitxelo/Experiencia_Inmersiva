@@ -1,6 +1,7 @@
-# Cotas y bases para el mapa · v3
+# Cotas y bases para el mapa
 
-Sustituye a [03_cotas_y_mapa.md](03_cotas_y_mapa.md) para la v3 (ese archivo se conserva). Resuelve C01–C05, C09–C11, C15, C16 y C20 de la [lista unificada](10_lista_unificada_v3.md). **Revisión del 30/11/2026:** incorpora R01–R20 de la [revisión de la v3](17_revision_v3_unificada.md) (Gemini G01–G10 y Codex X01–X19).
+**Versión:** 3 · **congelada el 30/11/2026** · vigente. **Historial:** las versiones anteriores y las revisiones están en [`4_historico`](../4_historico/README.md).  
+**Documentos del diseño:** [flujo](01_flujo.md) · [objetos](02_objetos.md) · [cotas y mapa](03_cotas_y_mapa.md) · [controles e interfaz](04_controles_e_interfaz.md) · [fusión](05_fusion.md) · [decisiones](06_decisiones.md) · [implementación y fase 0](07_implementacion_fase0.md) · [índice](README.md)
 
 Las medidas van en **cm reales** y, entre paréntesis, en **metros percibidos** (×15). Esto es un **croquis**: el mapa medido se dibuja tras la fase 0. Las **relaciones y los límites** (apartados 4 y 5) son obligatorios. Las cifras exactas se pueden ajustar si los respetan.
 

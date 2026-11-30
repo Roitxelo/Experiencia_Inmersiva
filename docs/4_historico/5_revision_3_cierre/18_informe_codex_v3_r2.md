@@ -97,12 +97,12 @@ El resto de las propuestas son precisiones técnicas que conservan las decisione
 
 ## Documentos revisados
 
-- [17 · Revisión unificada](17_revision_v3_unificada.md).
-- [16 · Respuestas de Roi](16_decisiones_roi_revision_v3.md).
-- [13 · Cotas y mapa](13_cotas_y_mapa_v3.md).
-- [14 · Controles y estados](14_controles_confort_interfaz_v3.md).
-- [11 · Flujo](11_flujo_v3.md).
-- [12 · Guía de objetos](12_guia_objetos_v3.md).
-- [F · Fusión](../6_mecanicas/fusion.md), §§7,8,10 y contraste de su regla específica de recuperación §5.2.
-- [10 · Lista C, §4](10_lista_unificada_v3.md).
-- [MEMORIA.md](../../MEMORIA.md), entradas 25–29.
+- [17 · Revisión unificada](../4_revision_2_v3/17_revision_v3_unificada.md).
+- [16 · Respuestas de Roi](../4_revision_2_v3/16_decisiones_roi_revision_v3.md).
+- [13 · Cotas y mapa](../../3_diseno/03_cotas_y_mapa.md).
+- [14 · Controles y estados](../../3_diseno/04_controles_e_interfaz.md).
+- [11 · Flujo](../../3_diseno/01_flujo.md).
+- [12 · Guía de objetos](../../3_diseno/02_objetos.md).
+- [F · Fusión](../../3_diseno/05_fusion.md), §§7,8,10 y contraste de su regla específica de recuperación §5.2.
+- [10 · Lista C, §4](../4_revision_2_v3/10_lista_unificada_v3.md).
+- [MEMORIA.md](../../../MEMORIA.md), entradas 25–29.

@@ -10,8 +10,8 @@ Despiertas diminuto en el taller de un inventor. Con un arco hecho de un clip y 
 
 ## Estado
 
-- **Diseño del flujo: cerrado** (27/11/2026) y **en corrección**: **versión 3** tras dos rondas de revisión de Gemini y Codex en [`docs/5_correcciones/`](docs/5_correcciones/README.md), con la fusión decidida y la segunda revisión aplicada (R01–R21), pendiente de la fase 0 y del cierre de Roi.
-- Siguiente fase: prueba técnica en el visor (fase 0), mapa con medidas, lista de modelos 3D y guion técnico.
+- **Diseño: versión 3, congelada el 30/11/2026**, tras tres rondas de revisión de Gemini y Codex. Está en [`docs/3_diseno/`](docs/3_diseno/README.md).
+- **Siguiente fase:** prueba técnica en el visor (fase 0), mapa con medidas, lista de modelos 3D y guion técnico.
 
 ## Índice
 
@@ -19,11 +19,15 @@ Despiertas diminuto en el taller de un inventor. Con un arco hecho de un clip y 
 |---|---|
 | Enunciado del reto | [`docs/1_enunciado/`](docs/1_enunciado/) |
 | Investigación guiada (Reto 5) | [`docs/2_investigacion/reto5_investigacion_guiada.md`](docs/2_investigacion/reto5_investigacion_guiada.md) |
-| **Flujo definitivo del juego** | [`docs/3_diseno/flujo_definitivo.md`](docs/3_diseno/flujo_definitivo.md) |
-| **Guía de objetos** | [`docs/3_diseno/guia_objetos.md`](docs/3_diseno/guia_objetos.md) |
-| **Correcciones y flujo v3** | [`docs/5_correcciones/`](docs/5_correcciones/README.md) |
-| Mecánica de fusión a dos manos (exploración) | [`docs/6_mecanicas/fusion.md`](docs/6_mecanicas/fusion.md) |
-| Histórico de borradores y propuestas | [`docs/4_historico/`](docs/4_historico/README.md) |
+| **Diseño vigente (índice)** | [`docs/3_diseno/README.md`](docs/3_diseno/README.md) |
+| Flujo del juego | [`docs/3_diseno/01_flujo.md`](docs/3_diseno/01_flujo.md) |
+| Guía de objetos | [`docs/3_diseno/02_objetos.md`](docs/3_diseno/02_objetos.md) |
+| Cotas y mapa | [`docs/3_diseno/03_cotas_y_mapa.md`](docs/3_diseno/03_cotas_y_mapa.md) |
+| Controles e interfaz | [`docs/3_diseno/04_controles_e_interfaz.md`](docs/3_diseno/04_controles_e_interfaz.md) |
+| Mecánica de fusión | [`docs/3_diseno/05_fusion.md`](docs/3_diseno/05_fusion.md) |
+| Decisiones de Roi | [`docs/3_diseno/06_decisiones.md`](docs/3_diseno/06_decisiones.md) |
+| Implementación y fase 0 | [`docs/3_diseno/07_implementacion_fase0.md`](docs/3_diseno/07_implementacion_fase0.md) |
+| Histórico (concepto, v1, v2 y revisiones) | [`docs/4_historico/`](docs/4_historico/README.md) |
 | Registro paso a paso | [`MEMORIA.md`](MEMORIA.md) |
 
 Código y recursos: se incorporarán en la fase de desarrollo.

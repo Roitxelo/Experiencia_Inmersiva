@@ -1,12 +1,12 @@
 # Lista unificada de las revisiones de Codex y Gemini
 
 **Fuentes:** [08_revision_codex.md](08_revision_codex.md) (Codex: E01–E31 + N01–N18) y [09_segunda_auditor_a_de_coherencia_flujo_v2.md](09_segunda_auditor_a_de_coherencia_flujo_v2.md) (Gemini: E01–E31 + G01–G13).
-**Revisión:** Claude, 27/11/2026 · actualizada el 30/11/2026. **Resultado:** [flujo v3](11_flujo_v3.md), [guía v3](12_guia_objetos_v3.md), [cotas v3](13_cotas_y_mapa_v3.md) y [controles v3](14_controles_confort_interfaz_v3.md). La v2 (03–06) no se modifica.
+**Revisión:** Claude, 27/11/2026 · actualizada el 30/11/2026. **Resultado:** [flujo v3](../../3_diseno/01_flujo.md), [guía v3](../../3_diseno/02_objetos.md), [cotas v3](../../3_diseno/03_cotas_y_mapa.md) y [controles v3](../../3_diseno/04_controles_e_interfaz.md). La v2 (03–06) no se modifica.
 
 Los dos informes coinciden en casi todo. Se unen aquí en 23 puntos **C01–C23**, sin duplicados. Cada punto indica de qué hallazgos viene.
 
 **Valoración:** *Real*, *Parcial* (algo real, pero exagerado o ya resuelto en parte) o *Malentendido*.
-**Estado:** ✅ resuelto en v3 · 🧪 resuelto en diseño, falta probarlo en el visor · 👤 decisión o tarea de Roi. Las 5 decisiones de [`docs/6_mecanicas/fusion.md`](../6_mecanicas/fusion.md) las cerró Roi el 30/11/2026 y ya están aplicadas.
+**Estado:** ✅ resuelto en v3 · 🧪 resuelto en diseño, falta probarlo en el visor · 👤 decisión o tarea de Roi. Las 5 decisiones de [`docs/6_mecanicas/fusion.md`](../../3_diseno/05_fusion.md) las cerró Roi el 30/11/2026 y ya están aplicadas.
 
 ---
 

@@ -1,5 +1,7 @@
 # Notas de implementación y pruebas de la fase 0
 
+**Documentos del diseño:** [flujo](01_flujo.md) · [objetos](02_objetos.md) · [cotas y mapa](03_cotas_y_mapa.md) · [controles e interfaz](04_controles_e_interfaz.md) · [fusión](05_fusion.md) · [decisiones](06_decisiones.md) · [implementación y fase 0](07_implementacion_fase0.md) · [índice](README.md)
+
 **Versión:** 3 (congelada el 30/11/2026) · **Para:** quien programe el prototipo en React Three Fiber + `@react-three/xr` y lo pruebe en las Meta Quest 3.
 
 Este documento no cambia el diseño. Reúne las instrucciones técnicas que salieron de las revisiones de Codex (sobre todo, el informe de la ronda 3, Y04–Y12) para que **no estén mezcladas con el flujo**. Cada regla de juego está en el documento de diseño correspondiente; aquí solo se explica cómo programarla sin errores y qué hay que medir en el visor.
